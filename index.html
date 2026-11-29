@@ -2413,18 +2413,9 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "29. Nov. 2026, 05:01 Uhr";
+const SNAP_DATE = "29. Nov. 2026, 05:28 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
-  {
-    journal:"Cancer Med", year:"2026", pmid:"43099895",
-    author:"Van Pelt DW et al.", pubdate:"Dez. 2026",
-    added:"27.11.2026",
-    title:"Wartezeiten und Zugangshürden zur genetischen Krebsberatung: 56 % Termine wahrgenommen",
-    sum:"Retrospektive Kohortenstudie zu Faktoren, die die Teilnahme an genetischen Beratungsterminen nach Überweisung beeinflussen (10.589 Patienten, USA).",
-    result:"Von 10.589 Überwiesenen wurden 62 % terminiert und 56 % nahmen teil. Prädiktoren für geringere Teilnahmequote: männliches Geschlecht (OR 0,72), nicht-weiße Ethnizität (OR 0,59), Nicht-Englischsprachigkeit (OR 0,35), Selbstzahler (OR 0,55), höhere Komorbiditätenlast (OR 0,86 pro Erkrankung). Erhöhte Teilnahmequote: Alter &gt;53 Jahre (OR 1,17), Krebsanamnese (OR 1,43), dringende Überweisung (OR 3,77). Das zeigt erhebliche Zugangsbarrieren für präzisions-onkologische Beratung.",
-    transfer:"USA-Daten; deutsche Situation durch Beratungspflicht nach GenDiagStV und Kapazitätsgrenzen vergleichbar"
-  },
   {
     journal:"Eur J Pediatr Surg", year:"2026", pmid:"43103451",
     author:"Irvine WFE et al.", pubdate:"27.11.2026",
@@ -2433,6 +2424,15 @@ const STUDIES = [
     sum:"Europäische Audit-Studie zur Messbarkeit von ERNICA-Leitlinienempfehlungen (Hirschsprung, Ösophagusatresie, Omphatozele, Gastroschisis, Nekrotisierende Enterokolitis) in der EPSA-Datenerfassung.",
     result:"Von 212 Leitlinienempfehlungen: 27 (12,7 %) vollständig mit aktuellen EPSA-Datensätzen messbar (Kategorie A), 76 (35,9 %) mit zusätzlichen Variablen möglich (Kategorie B), 109 (51,4 %) erfordern alternative oder externe Datenquellen (Kategorie C). Zeigt Potenzial, aber auch Lücke zwischen Leitlinien und Registerdaten.",
     transfer:"Europäische Pädiatrische Chirurgie; Registerdaten vergleichbar mit deutschen Standards"
+  },
+  {
+    journal:"Cancer Med", year:"2026", pmid:"43099895",
+    author:"Van Pelt DW et al.", pubdate:"Dez. 2026",
+    added:"27.11.2026",
+    title:"Wartezeiten und Zugangshürden zur genetischen Krebsberatung: 56 % Termine wahrgenommen",
+    sum:"Retrospektive Kohortenstudie zu Faktoren, die die Teilnahme an genetischen Beratungsterminen nach Überweisung beeinflussen (10.589 Patienten, USA).",
+    result:"Von 10.589 Überwiesenen wurden 62 % terminiert und 56 % nahmen teil. Prädiktoren für geringere Teilnahmequote: männliches Geschlecht (OR 0,72), nicht-weiße Ethnizität (OR 0,59), Nicht-Englischsprachigkeit (OR 0,35), Selbstzahler (OR 0,55), höhere Komorbiditätenlast (OR 0,86 pro Erkrankung). Erhöhte Teilnahmequote: Alter &gt;53 Jahre (OR 1,17), Krebsanamnese (OR 1,43), dringende Überweisung (OR 3,77). Das zeigt erhebliche Zugangsbarrieren für präzisions-onkologische Beratung.",
+    transfer:"USA-Daten; deutsche Situation durch Beratungspflicht nach GenDiagStV und Kapazitätsgrenzen vergleichbar"
   },
   {
     journal:"Clin Pharmacol Ther", year:"2026", pmid:"43098984",
@@ -2461,6 +2461,15 @@ const STUDIES = [
     result:"Leitliniempefehlungen für Ciclosporin A, Methotrexat und Carvedilol. Stärkste Evidenz für Methotrexat mit Varianten in Folatstoffwechsel- und Transportergenen, assoziiert mit Ansprechen und Toxizität. Schwache oder fehlende Daten für Secukinumab und Isotretinoin. Viele Therapien explorativ oder inkonsistent. Konklusio: Pharmakogenetik in der Dermatologie bleibt überwiegend experimentell; robuste Validierung erforderlich.",
     transfer:"Deutsche Fachdaten zu Methotrexat in Dermatologie limitiert; internationale Evidenz anwendbar"
   },
+  {
+    journal:"Eur J Cancer", year:"2026", pmid:"42976409",
+    author:"Galot R et al.", pubdate:"09.12.2026",
+    added:"03.11.2026",
+    title:"Biomarker-gesteuerte Präzisionstherapie bei Kopf-Hals-Karzinom: UPSTREAM-Studie mit 152 Patienten",
+    sum:"Europäische Multizenterstudie der EORTC, die Patienten mit platinumrefraktärem Kopf-Hals-Karzinom anhand von Tumorprofilen fünf Biomarker-definierten Kohorten zuwies und gezielt Therapien testete.",
+    result:"Von 250 eingeschlossenen Patienten wurden 152 einer Biomarker-Kohort zugewiesen. Nur Kohort B1 (afatinib bei EGFR/HER2-Amplifikation, n=38) erreichte den primären Endpunkt mit 34,2% 16-Wochen-progressionsfreier Überlebensrate. B2 (n=8): 12,5%, B3 (n=12): 16,7%, niraparib in B4/B5 (n=28/33): je 3,6% und 6,1% objektive Ansprechrate. Die Studie demonstrierte Machbarkeit von Biomarker-umbrellas, aber bescheidene klinische Aktivität der getesteten Einzelwirkstofftherapien.",
+    transfer:"Europäische Klinikdaten, vergleichbare Studiendurchführung mit deutschem NHS-Standard möglich"
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
@@ -2474,7 +2483,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-1
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "28.11.2026";
+const ZUL_STAND = "29.11.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
