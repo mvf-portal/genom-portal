@@ -1,5 +1,18 @@
 [
  {
+  "pmid": "43115029",
+  "journal": "Child Care Health Dev",
+  "year": "2027",
+  "author": "Anacleto PZ et al.",
+  "pubdate": "Jan. 2027",
+  "added": "01.12.2026",
+  "transfer": "Brasilien; grundsätzliche Versorgungsprobleme international, Counseling-Kapazität zentral",
+  "title": "Pränatale und postnatale Kommunikation bei Trisomie 13: Lücken in Beratung",
+  "sum": "Querschnittstudie mit 47 Eltern von Kindern mit Trisomie 13 zu Diagnostic-Pathway, Kommunikation und Shared Decision-Making.",
+  "result": "Nur 2,1% waren vor Diagnose über Trisomie 13 informiert. Pränatale Befunde in 42,6% (Trimester 1) und 72,3% (Trimester 2), aber die meisten Diagnosen postnatal. 70,2% bewerteten Kommunikation als respektvoll; aber 29,8% berichteten unzureichende Unterstützung, 23,4% unzureichende prognostische Information, 59,6% keine Selbsthilfegruppen-Vermittlung.",
+  "aufgenommen": "2026-12-02"
+ },
+ {
   "pmid": "43114583",
   "journal": "Alzheimers Res Ther",
   "year": "2026",
@@ -10,6 +23,58 @@
   "title": "Präsymptomatische genetische Testung bei dominanter Alzheimer-Erkrankung: 80% befürworten Therapie",
   "sum": "Umfrage unter 73 Patienten und 73 Partnern aus deutschen DIAN-Zentren zu genetischer Offenbarung und Therapiewunsch angesichts neu verfügbarer amyloid-gerichteter Behandlungen.",
   "result": "40% der Teilnehmer kannten ihre Mutationsstatus nicht; bei ~50% war mangelnde Therapieoption der Grund. >70% würden Testung überdenken, wenn biologisch gezielte Therapien verfügbar wären. ~80% aller Teilnehmer befürworteten amyloid-gerichtete Behandlung in Studien (Cochrane's Q und McNemar-Tests durchgeführt).",
+  "aufgenommen": "2026-12-02"
+ },
+ {
+  "pmid": "43114581",
+  "journal": "Genome Med",
+  "year": "2026",
+  "author": "Montgomery KA et al.",
+  "pubdate": "09.09.2026",
+  "added": "01.12.2026",
+  "transfer": "Großbritannien, NHS-basiertes Zentrum, Implementierung in Routinediagnostik praktikabel",
+  "title": "Langzeit-RNA-Sequenzierung löst Spleißvarianten bei 6 seltenen neurologischen Erkrankungen",
+  "sum": "In 6 ungelösten Fällen mit verdächtigen Monogenen Erkrankungen wurde eine gezielte Langzeit-RNA-Sequenzierung durchgeführt, um Varianten unsicherer Bedeutung zu klären.",
+  "result": "Bei allen 6 Probanden ergaben sich verwertbare Befunde: pathogene Spleißunterbrechung in 2 Fällen bestätigt, 1 Gen ausgeschlossen, 3 Fälle mit prioritäten RNA-Hinweisen für weitere DNA-Untersuchung. Der Workflow lieferte direkte Mechanismus-Evidenz innerhalb klinisch relevanter Frist.",
+  "aufgenommen": "2026-12-02"
+ },
+ {
+  "pmid": "43114519",
+  "journal": "J Genet Couns",
+  "year": "2026",
+  "author": "Ahimaz P et al.",
+  "pubdate": "Dez. 2026",
+  "added": "01.12.2026",
+  "transfer": "USA-Studie; Frage zur Dokumentation in deutschem Kontext andere Dynamik",
+  "title": "Genetische Beratung: 46,7% positiv zu Fragen über Ethnizität, aber 11,4% sehen fehlende Medizinische Berechtigung",
+  "sum": "Querschnittsstudie mit 201 Patienten aus 6 Zentren in New York zur Wahrnehmung von Fragen zu Rasse, Ethnizität und Abstammung in genetischer Beratung.",
+  "result": "46,7% positiv, 44,7% neutral, 8,4% negativ. BIPOC-Patienten zeigten positivere Gefühle als Weiße (p = 0,01). 82% dachten, die Frage habe medizinische Begründung; 11,4% kritisierten fehlende Nützlichkeit und befürchteten Missbrauch. BIPOC bevorzugten direktere Formulierung (p = 0,009).",
+  "aufgenommen": "2026-12-02"
+ },
+ {
+  "pmid": "43112218",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Wanyama MN et al.",
+  "pubdate": "30.11.2026",
+  "added": "30.11.2026",
+  "transfer": "Subsahara-Afrika; andere Ressourcenlage und Prävalenz als Deutschland",
+  "title": "Neugeborenenscreening auf Sichelzellkrankheit in Kenia: 99,7% Akzeptanz, 0,3% Prävalenz",
+  "sum": "Krankenhaus-basierte Querschnittsstudie zum diagnostischen Ertrag und zur Akzeptanz eines Neugeborenenscreenings auf Sichelzellanämie in Westkenia mit 2.941 Mutter-Kind-Paaren.",
+  "result": "Sichelzellkrankheit-Prävalenz 0,3%, Merkmalträger 7,8%. Akzeptanz 99,7%. 8 Fälle mit Sichelzellkrankheit identifiziert, 100% in Sichelzell-Klinik angemeldet, alle Penicillin und Folsäure-Prophylaxe gestartet. Screening in Level-IV-Klinik machbar und hochgradig akzeptiert.",
+  "aufgenommen": "2026-12-02"
+ },
+ {
+  "pmid": "43108018",
+  "journal": "J Transl Med",
+  "year": "2026",
+  "author": "Liu Z et al.",
+  "pubdate": "07.09.2026",
+  "added": "29.11.2026",
+  "transfer": "Mechanismus-Review ohne klinische Endpunkte; erfordert prospektive Kohorten vor Klinik",
+  "title": "CAR-Tregs bei Vaskulitis: Mechanismen validieren vor klinischen Trials",
+  "sum": "Narrative Übersicht über regulatorische T-Zell-Defekte in Vaskulitiden und Evidenz für endogene Treg-Expansion, polyklonale Treg-Transfer und antigen-spezifische CAR-Tregs.",
+  "result": "Menschliche Vaskulitis-Studien belegen Treg-Abnormalitäten; Evidenz für niedrig-dosiertes Interleukin-2 begrenzt. Keine publizierten Studien demonstrieren therapeutische CAR-Treg-Effizienz in Vaskulitis-Modellen oder Patienten. CAR-Tregs bleiben Designhypothesen, die Zielvalidierung in Krankheits-relevanten Modellen erfordern.",
   "aufgenommen": "2026-12-02"
  },
  {
