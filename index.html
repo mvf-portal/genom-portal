@@ -2414,62 +2414,71 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "4. Dez. 2026, 05:02 Uhr";
+const SNAP_DATE = "5. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Eur J Endocrinol", year:"2026", pmid:"43130383",
-    author:"Rothenbuhler A et al.", pubdate:"03.12.2026",
+    journal:"JCO Oncol Pract", year:"2026", pmid:"43138532",
+    author:"Jazieh KA et al.", pubdate:"04.12.2026",
+    added:"04.12.2026",
+    title:"EHR-Alert erhöht DPYD-Testungen vor Fluoropyrimidin-Therapie auf 11,6%",
+    sum:"Qualitätsstudie zur Erhöhung der prätherapeutischen DPYD-Genotypisierung mittels klinischer Entscheidungsunterstützung in der EHR bei Patienten mit geplanter Fluoropyrimidin-Chemotherapie.",
+    result:"Nach EHR-Alert-Implementierung stieg die DPYD-Testquote von 4,9 % auf 11,6 % (n=760; p=0,026). Von 95,5 % der betroffenen Anbieter (21/22) fanden den Alert nützlich; 84,2 % (16/19) berichteten erhöhte Testdiskussionen. Häufigste Barrieren: Bedenken vor Dosisreduktion und mangelndes Wissen.",
+    transfer:"USA-Klinikdaten; deutsches System hat weniger zentrale EHR-Integration"
+  },
+  {
+    journal:"JCO Oncol Pract", year:"2026", pmid:"43138518",
+    author:"Siskin M et al.", pubdate:"04.12.2026",
+    added:"04.12.2026",
+    title:"Point-of-Care-Testung erhöht erbliche Krebsgenetik-Tests bei Prostatakrebs von 8,4 % auf 55 %",
+    sum:"Vor-Nach-Interventionsstudie zum Effekt eines POC-Genotypisierungsprogramms auf Testquoten bei hochrisiko- oder metastasiertem Prostatakarzinom, mit Fokus auf Zugangsparität.",
+    result:"Nach POC-Programm stieg erfolgreiche Testquote von 8,4 % (9/107) auf 55 % (133/240; p&lt;0,001). Bei hispanohonen Patienten: 0 % auf 64 %, bei Nichtweißen: 0 % auf 59 %. POC-Pfad verantwortlich für 102/133 zusätzliche Tests. Verbesserte Zugangsparität über Sprachgruppen und geografische Regionen.",
+    transfer:"USA; Modell für dezentralisierte Zugänge, begrenzt auf deutsches Kassensystem übertragbar"
+  },
+  {
+    journal:"medRxiv", year:"2026", pmid:"43134688",
+    author:"Pilson OG et al.", pubdate:"23.11.2026",
+    added:"04.12.2026",
+    title:"Kurzvideo erhöht Provider-Empfehlung für Autismus-Genetiktesting von 23 % auf 86 %",
+    sum:"Evaluationsstudie bei 100 US-Fachleuten und 99 autistischen Erwachsenen: animierte Videos zu Autismus-Genetik, Testoptionen und Kommunikationsstrategien; Effekt auf Testempfehlungs- und Nachverfolgungsintention.",
+    result:"Vor Intervention: 23 % der Anbieter besprachen Genetiktesting häufig. Nach Videos: 86 % (n=100) berichteten erhöhte Testempfehlungs-Wahrscheinlichkeit; 88 % berichteten verändertes Kommunikationsverhalten. Autistische Erwachsene: 71 % (71/99) berichteten erhöhte Testbefolgungswahrscheinlichkeit. Kurze, kommunikationsfokussierte Ressourcen wirksam.",
+    transfer:"USA; Modell für Beratungs-Skill-Gaps in Deutschland (Gendiagnostikgesetz verpflichtet Beratung)"
+  },
+  {
+    journal:"Front Med (Lausanne)", year:"2026", pmid:"43128665",
+    author:"Walton NA et al.", pubdate:"18.11.2026",
     added:"03.12.2026",
-    title:"Ganzgenomsequenzierung findet 8 kryptische PHEX-Varianten bei bisher ungeklärter X-linked Hypophosphatämie",
-    sum:"Patienten mit FGF23-mediierter Hypophosphatämie und negativer Standardgenetik wurden durch WGS untersucht, um die diagnostische Ausbeute intronischer und struktureller Varianten zu bewerten.",
-    result:"WGS identifizierte bei 8 von 9 Patienten (88,9 %) eine pathogene oder wahrscheinlich pathogene PHEX-Variante. Alle waren intronic oder strukturell und entzogen sich der bisherigen Testung: 4 komplexe Umlagerungen (2 balancierte reziproke Translokationen, 2 komplexe Inversionen), 3 tiefe intronic Varianten, 1 Tandemduplication (50 bp). Die Befunde unterstützen die systematische WGS-Nutzung bei genetisch ungeklärten XLH-Verdachtsfällen nach negativer Standardtestung.",
-    transfer:"Frankreich, vergleichbare Zentrumsstruktur für Seltene Erkrankungen"
+    title:"Federated Genomik-Dateninfrastruktur mit Standards statt Zentralisierung empfohlen",
+    sum:"Konsensusbericht eines NHGRI-Workshops zur Infrastruktur für klinische Genomdatennutzung über die Lebensdauer; evaluiert zentralisierte vs. föderierte Modelle und Standards-APIs.",
+    result:"Panel-Konsens (n=25 Informatikinstitutionen, Patienten): Föderiertes Modell bewahrt lokale Datenkontrolle und Patientensouveränität; Standards-basierte APIs als primär; Real-Time-CDS erforderlich; Polygenic-Risk-Scores versprechen, aber Fallstricke. Zentralisierte Modelle bergen Datenschutzrisiken; dezentral skaliert schlecht. Federated Architecture als \"credible path to durable infrastructure\".",
+    transfer:"USA; Modell-Prinzipien auf EU-DSGVO-konforme deutsche Systeme übertragbar"
   },
   {
-    journal:"J Genet Couns", year:"2026", pmid:"43128154",
-    author:"Alimohamed MZ et al.", pubdate:"Dez. 2026",
+    journal:"Front Genet", year:"2026", pmid:"43128457",
+    author:"Caldwell JL et al.", pubdate:"18.11.2026",
     added:"03.12.2026",
-    title:"Erste kontinentale African Genetic Counsellors Association gegründet – Kapazitätslücke in der Genomik-Versorgung",
-    sum:"Gründung und Beschreibung der inaugural African Genetic Counsellors Association (AGCA) 2025 als erste kontinentale Berufsorganisation für genetische Beratung in Afrika, mit Analyse der Registrierungsdaten und des Versorgungsumfelds.",
-    result:"Erste kontinentale Berufsorganisation formalisiert. Genomische Medizin expandiert in Afrika, aber genetische Beratungsservices entwickeln sich nicht im gleichen Tempo. Erhebliche Lücken in Personalkapazität, beruflicher Anerkennung und ethischer Genomik-Versorgung. AGCA als kritischer Schritt zur Stärkung der Kapazität, beruflichen Identität und gerechter Versorgung über den Kontinent.",
-    transfer:"Afrika – kein direktes Modell für Deutschland, aber Kapazitätserkenntnis global"
+    title:"Fünf-Stufen-Framework für gerechte Genommedizin in Gemeinwesen statt bloße Variantenmeldung",
+    sum:"Qualitative Feasibility-Studie mit 60 afrikanisch-amerikanischen Erwachsenen in Baton Rouge, Louisiana zur Integration von Genomtestung mit 14-Session-Verhaltensintervention; Übersetzungsrahmen für unterrepräsentierte Gemeinschaften.",
+    result:"16/60 Teilnehmer (27 %) absolvierten dokumentierte genetische Beratung; alle 5 mit genetischem Befund berieten sich (100 %). Framework identifiziert fünf Phasen: (1) Vertrauen/Orientierung, (2) gerechter Zugang/Return, (3) Beratung/Bedeutung, (4) klinische Aktion, (5) Integration/Governance. Unterscheidung zwischen Zugang, Testabholung, Beratungsteilnahme und Verständnis zentral.",
+    transfer:"USA-Gemeinwesen; Rahmen prinzipiell auf deutsche Zentren für Seltene Erkrankungen übertragbar"
   },
   {
-    journal:"Intractable Rare Dis Res", year:"2026", pmid:"43129568",
-    author:"Han Y et al.", pubdate:"30.11.2026",
-    added:"03.12.2026",
-    title:"Japan verbindet Versicherungsschutz, Diagnostik und Therapeutikentwicklung für Seltene Erkrankungen strukturiert",
-    sum:"Policy-Forum zum japanischen Rare-Disease-Governance-System: Verflechtung von Fachkolleg-Rahmenbedingungen, diagnostischen Netzwerken, Forschungsregistern, Genomik-Initiativen und Pharmaregulation.",
-    result:"Japan hat Finanzierung und administrative Unterstützung gestärkt, gesetzliche Regelungen für Sekundärdatennutzung etabliert und Genomforschungsgelegenheiten für kleine Populationen ausgebaut. FY2026-Forschungsmittel zeigen Anstrengungen zur Verbindung diagnostischer Ressourcen mit Therapeutikentwicklung. Drei Prioritäten: (1) Datensynchronisation über Institutsgrenzen; (2) Forschungsinfrastruktur für Therapeutikentwicklung; (3) Bewertung von Zugang, Versorgungskontinuität und patienten-relevanten Ergebnissen. Japans Erfahrung zeigt, wie bestehende Institutionen Koordination unterstützen können.",
-    transfer:"Japan – Modell für vernetzte Versorgung und Datennutzung in Seltenen Erkrankungen"
+    journal:"Res Sq", year:"2026", pmid:"43060132",
+    author:"Kim HK et al.", pubdate:"10.11.2026",
+    added:"20.11.2026",
+    title:"Entscheidungshilfe identifiziert 77 % der Non-Responder nach 4 Wochen Antidepressiva-Therapie",
+    sum:"Sekundäranalyse der pragmatischen RCT PRIME (n=1.944 Veteranen, randomisiert zu üblicher Versorgung ± Pharmakogenetik) zur Entwicklung eines Decision-Tree-Tools für Therapiewechsel nach Partial-/Non-Response in Woche 4.",
+    result:"Bei 1.307 Non-Respondern nach Woche 4 identifizierten vier Faktoren Therapiewechsel-Kandidaten: symptomatische Besserung Woche 4 (ja/nein), bessere somatische Gesundheit, verfügbare Pharmakogenetik-Ergebnisse, kein PTBS. Tool klassifizierte 77 % als Wechsel-Kandidaten; Responserate Woche 12: höchste 39,9±10,5 %, niedrigste 11,1±3,0 %.",
+    transfer:"USA VA-System; deutsches Modell ohne standardisierte Pharmakogenetik, aber Beratungskapazitäts-Barriere ähnlich"
   },
   {
-    journal:"Pituitary", year:"2026", pmid:"43050034",
-    author:"Puig-Domingo M et al.", pubdate:"18.11.2026",
-    added:"18.11.2026",
-    title:"Pegvisomant und Pasireotid in EU/UK restriktiver als USA – Beratung statt Trial-and-Error gefordert",
-    sum:"Narrative Übersichtsarbeit zu regulatorischen Unterschieden bei Pegvisomant- und Pasireotid-Zulassungen zwischen EU/UK (Anforderung von Vortherapieversagen) und USA sowie zur biomarkergesteuerten Behandlungsauswahl bei Akromegalie.",
-    result:"EU/UK-Marktzulassungen verlangen unzureichende Kontrolle unter Somatostatinanaloga als Vorbedingung; USA-Labeling ist weniger restriktiv. Validierte klinische, bildgebende, funktionale und pathologische Prädiktoren identifizieren Patienten mit niedriger Wahrscheinlichkeit für erste-Generation-Liganden-Ansprechrate. Konsensusrichtlinien empfehlen zunehmend biomarkergesteuerter Therapie statt Trial-and-Error. Patienten und Kliniker fordern Label-Harmonisierung für frühere individualisierte Behandlung.",
-    transfer:"EU-Regulierung, aber auch Deutschland betroffen; Harmonisierung würde Zugang verbessern"
-  },
-  {
-    journal:"BMC Med Educ", year:"2026", pmid:"43127546",
-    author:"Maginnis H et al.", pubdate:"12.09.2026",
-    added:"02.12.2026",
-    title:"Medizinstudierende im UK kennen Seltene Erkrankungen schlecht – 79 % erreichen nur 9/15 Punkte",
-    sum:"Online-Befragung von Medizinstudierenden an 35 britischen Medizinschulen zur Selbsteinschätzung und objektivem Wissen über Seltene Erkrankungen sowie zur Ausbildungserfahrung.",
-    result:"126 auswertbare Antworten: Mediane Selbsteinschätzung 3/10, medianer objektiver Wissensscore 9/15. Kein konsistenter Wissenszuwachs über Studienjahre. Nur 1 von 5 Studierenden fühlte sich vorbereitet, eine Seltene Erkrankung zu erkennen. 73,8 % interessiert an weiterer Ausbildung, Vorlesungen als bevorzugtes Format. Klinische Exposition allein reichte nicht aus. Strukturierte Lernprogramme kombiniert mit Erfahrungslernen könnten nötig sein.",
-    transfer:"Großbritannien, aber Curriculum-Defizite bestehen international, auch in Deutschland"
-  },
-  {
-    journal:"BMC Med Ethics", year:"2026", pmid:"43127518",
-    author:"Peter M et al.", pubdate:"12.09.2026",
-    added:"02.12.2026",
-    title:"Schwarze Frauen im UK verlangen Kontrolle über genetische Daten und Mitsprache in der Forschung",
-    sum:"Leitfadeninterviews mit 39 schwarzen Frauen in England, die nach erhöhtem Screeningrisiko pränataldiagnostische Optionen erhielten, zur Wahrnehmung von Testnut, Datenspeicherung und Forschungsbeteiligung.",
-    result:"Drei Themen: (1) Vertrauen beruht auf Zuverlässigkeit, Transparenz und institutionaler Integrität; (2) Frauen verhandelten, welche Zusatzbefunde sie annehmen wollen, und äußerten Kontrollsorgen nach Datenweitergabe; (3) Forschungsbeteiligung als Advocacy gegen Systemungleichheiten, aber auch Ermüdung durch erwartete Kompensation. Forderung: transparente Kommunikation, rechenschaftspflichtige Datenverwaltung, echte Gemeindebeteiligung jenseits Diversifizierung von Datensammlungen.",
-    transfer:"Großbritannien, aber Fragen zu Vertrauen und Repräsentation gelten global"
+    journal:"BMC Med Ethics", year:"2026", pmid:"43133466",
+    author:"Smith HS et al.", pubdate:"15.09.2026",
+    added:"04.12.2026",
+    title:"Ethische Prioritäten bei genomischem Neugeborenenscreening: Zugang, Folgediagnostik, genetische Beratung",
+    sum:"Umfrage unter 82 Forschern des International Consortium on Newborn Sequencing (ICoNS) zu ethischen Herausforderungen und Verpflichtungen bei Design, Implementierung und Evaluation von gNBS-Programmen.",
+    result:"Höchste ethische Prioritäten: (1) Rückgabeentscheidungen für Genomvarianten, (2) Zugang zu Folgediagnostik, (3) Outcomes des Neugeborenen. Starker Konsens (&gt;95 %): gNBS-Programme haben Verpflichtung zu gerechtem Zugang zu Sequenzierung, Folgedienstleistungen, genetischer Beratung, Kaskadenscreening. Klare Kommunikation über formale Community-Advisory-Strukturen bevorzugt. Klinische Neugeborenen-Outcomes prioritär vs. psychosoziale/Kostenaspekte.",
+    transfer:"Internationale Perspektive; für Deutschland zentral: Kaskadenscreening-Kapazität und Gendiagnostikgesetz-Anforderungen"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2494,7 +2503,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "04.12.2026";
+const NEWS_STAND = "05.12.2026";
 const NEWS = [
   {titel:"Erbliche Krebsrisiken und Liquid Biopsy: Med Uni Graz zur Männergesundheit", datum:"2026-11-03", url:"https://www.monitor-versorgungsforschung.de/news/erbliche-krebsrisiken-und-liquid-biopsy-med-uni-graz-zur-maennergesundheit/"},
   {titel:"Versorgung von Frauen mit Seltenen Erkrankungen: Chiesi-Fachdialog", datum:"2026-10-26", url:"https://www.monitor-versorgungsforschung.de/news/versorgung-von-frauen-mit-seltenen-erkrankungen-chiesi-fachdialog/"},
