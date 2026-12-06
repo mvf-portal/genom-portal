@@ -2414,71 +2414,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "5. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "6. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JCO Oncol Pract", year:"2026", pmid:"43138532",
-    author:"Jazieh KA et al.", pubdate:"04.12.2026",
-    added:"04.12.2026",
-    title:"EHR-Alert erhöht DPYD-Testungen vor Fluoropyrimidin-Therapie auf 11,6%",
-    sum:"Qualitätsstudie zur Erhöhung der prätherapeutischen DPYD-Genotypisierung mittels klinischer Entscheidungsunterstützung in der EHR bei Patienten mit geplanter Fluoropyrimidin-Chemotherapie.",
-    result:"Nach EHR-Alert-Implementierung stieg die DPYD-Testquote von 4,9 % auf 11,6 % (n=760; p=0,026). Von 95,5 % der betroffenen Anbieter (21/22) fanden den Alert nützlich; 84,2 % (16/19) berichteten erhöhte Testdiskussionen. Häufigste Barrieren: Bedenken vor Dosisreduktion und mangelndes Wissen.",
-    transfer:"USA-Klinikdaten; deutsches System hat weniger zentrale EHR-Integration"
+    journal:"Int J Biol Sci", year:"2027", pmid:"43121947",
+    author:"Chen J et al.", pubdate:"01.01.2027",
+    added:"02.12.2026",
+    title:"Kolorektales Karzinom: Patient-derived Organoids vorhersagen Therapieansprechen zu 76% Genauigkeit",
+    sum:"Funktionales Drug-Screening mit patientenabgeleiteten Darmorganoids (n=19 retrospektiv verfolgt) mit verschiedenen Mutationen (APC, KRAS, SMAD4, TP53) zur Vorhersage individueller Therapieansprechen.",
+    result:"TP53-Mutationen gehäuft in Stadium III und sigmoid. PDOs rekapitulieren Tumorcharakteristika. Therapieantworten variieren nach Mutations-Profil. Retrospektive Validierung: 76,3% Genauigkeit, 100% Sensitivität. Vier Patienten mit PDO-vorgeschlagenen Drugs mit stabiler Response.",
+    transfer:"Mittlere Übertragbarkeit; organoid-basierte Präzisionsonkologie in spezialisierten deutschen Zentren pilotierbar"
   },
   {
-    journal:"JCO Oncol Pract", year:"2026", pmid:"43138518",
-    author:"Siskin M et al.", pubdate:"04.12.2026",
-    added:"04.12.2026",
-    title:"Point-of-Care-Testung erhöht erbliche Krebsgenetik-Tests bei Prostatakrebs von 8,4 % auf 55 %",
-    sum:"Vor-Nach-Interventionsstudie zum Effekt eines POC-Genotypisierungsprogramms auf Testquoten bei hochrisiko- oder metastasiertem Prostatakarzinom, mit Fokus auf Zugangsparität.",
-    result:"Nach POC-Programm stieg erfolgreiche Testquote von 8,4 % (9/107) auf 55 % (133/240; p&lt;0,001). Bei hispanohonen Patienten: 0 % auf 64 %, bei Nichtweißen: 0 % auf 59 %. POC-Pfad verantwortlich für 102/133 zusätzliche Tests. Verbesserte Zugangsparität über Sprachgruppen und geografische Regionen.",
-    transfer:"USA; Modell für dezentralisierte Zugänge, begrenzt auf deutsches Kassensystem übertragbar"
+    journal:"Clin Pharmacol Ther", year:"2026", pmid:"43140342",
+    author:"Elchynski AL et al.", pubdate:"05.12.2026",
+    added:"05.12.2026",
+    title:"Pharmakogenomik-Implementation weltweit: 43 Zentren berichten Teststrategien und Workflows",
+    sum:"Globale Umfrage unter 43 Einrichtungen in Implementation oder Verstetigung von Pharmakogenomik-Programmen zu Testzugang, getesteten Genen, Spezialisierungen und Schulungsansätzen.",
+    result:"Meist nordamerikanische Zentren (79%). Häufigste Gene: CYP2C19 (100%), CYP2D6 (91%), TPMT (88%), CYP2C9 (88%). Hämato-Onkologie (74%) und Psychiatrie (70%) zeigen etablierteste Infrastruktur. 93% schulen Verschreiber, 79% schulen Patienten. Interne Labs 35%, externe 28%, beide 37%.",
+    transfer:"Implementierungserfahrungen übertragbar auf Deutschland; Vergleich mit nationalen Programmen zur Effizienzsteigerung"
   },
   {
-    journal:"medRxiv", year:"2026", pmid:"43134688",
-    author:"Pilson OG et al.", pubdate:"23.11.2026",
-    added:"04.12.2026",
-    title:"Kurzvideo erhöht Provider-Empfehlung für Autismus-Genetiktesting von 23 % auf 86 %",
-    sum:"Evaluationsstudie bei 100 US-Fachleuten und 99 autistischen Erwachsenen: animierte Videos zu Autismus-Genetik, Testoptionen und Kommunikationsstrategien; Effekt auf Testempfehlungs- und Nachverfolgungsintention.",
-    result:"Vor Intervention: 23 % der Anbieter besprachen Genetiktesting häufig. Nach Videos: 86 % (n=100) berichteten erhöhte Testempfehlungs-Wahrscheinlichkeit; 88 % berichteten verändertes Kommunikationsverhalten. Autistische Erwachsene: 71 % (71/99) berichteten erhöhte Testbefolgungswahrscheinlichkeit. Kurze, kommunikationsfokussierte Ressourcen wirksam.",
-    transfer:"USA; Modell für Beratungs-Skill-Gaps in Deutschland (Gendiagnostikgesetz verpflichtet Beratung)"
+    journal:"Sci Transl Med", year:"2026", pmid:"43124247",
+    author:"Siegel JS et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Präzisions-Bildgebung für ZNS-Wirkstoffe: fMRI-Methode reduziert Variabilität und verbessert Power in kleinen Kohorten",
+    sum:"Methodische Studie zu Precision Imaging Drug Trials (PIDTs): Kombiniert individuelle funktionelle Netzwerk-Kartierung mit wiederholten prä-/post-Scans zur Kontrolle von inter- und intraindividueller Variabilität in pharmako-fMRI.",
+    result:"PIDTs ermöglichen Detektion von Hirnaktivitäts- und Konnektivitätsänderungen in kleinen Kohorten durch Kontrolle von Einzelunterschieds- und Tages-zu-Tages-Varianz. Höhere Sensibilität als konventionelle fMRI; Vergleiche mit etablierten translationalen Bildgebungsmodalitäten liegen vor.",
+    transfer:"USA, Hirn-Imaging-Zentren; Methode reduziert Fallzahlen in ZNS-Medikamenten-Entwicklung"
   },
   {
-    journal:"Front Med (Lausanne)", year:"2026", pmid:"43128665",
-    author:"Walton NA et al.", pubdate:"18.11.2026",
+    journal:"J Crohns Colitis", year:"2026", pmid:"43121091",
+    author:"Fousekis F et al.", pubdate:"01.12.2026",
+    added:"02.12.2026",
+    title:"Risikostratifizierung in IBD: Biomarker und molekulare Profile verbessern Behandlungswahl",
+    sum:"Narrative Übersichtsarbeit zu etablierten und neuen molekularen Markern für Risikostratifizierung und Behandlungsvorhersage bei Morbus Crohn und Colitis ulcerosa.",
+    result:"C-reaktives Protein, fäkales Calprotectin, genetische Varianten, Mikrobiom-Marker und multi-omics-Signaturen ermöglichen Identifikation von Patienten mit aggressivem Verlauf oder schlechtem therapeutischem Ansprechen. Machine Learning integriert klinische und molekulare Daten zur Prognoseverbessierung; klinische Validierung und Standardisierung stehen noch aus.",
+    transfer:"Deutschland, vergleichbare Universitätsklinika; Implementierung erfordert Validierungsstudien"
+  },
+  {
+    journal:"J Genet Couns", year:"2026", pmid:"43128241",
+    author:"Ours H et al.", pubdate:"Dez. 2026",
     added:"03.12.2026",
-    title:"Federated Genomik-Dateninfrastruktur mit Standards statt Zentralisierung empfohlen",
-    sum:"Konsensusbericht eines NHGRI-Workshops zur Infrastruktur für klinische Genomdatennutzung über die Lebensdauer; evaluiert zentralisierte vs. föderierte Modelle und Standards-APIs.",
-    result:"Panel-Konsens (n=25 Informatikinstitutionen, Patienten): Föderiertes Modell bewahrt lokale Datenkontrolle und Patientensouveränität; Standards-basierte APIs als primär; Real-Time-CDS erforderlich; Polygenic-Risk-Scores versprechen, aber Fallstricke. Zentralisierte Modelle bergen Datenschutzrisiken; dezentral skaliert schlecht. Federated Architecture als \"credible path to durable infrastructure\".",
-    transfer:"USA; Modell-Prinzipien auf EU-DSGVO-konforme deutsche Systeme übertragbar"
+    title:"Exzellente genetische Beratung: Was macht gute Supervision aus – qualitative Studie mit 21 Fachleuten",
+    sum:"Qualitative Studie mit semi-strukturierten Interviews bei 21 ausgezeichneten genetischen Beratern über Supervisionsansätze, Herausforderungen und Best Practices.",
+    result:"Vier Themen: persönliche Erfahrung als Vorbereitung, Klarheit und Adaptabilität im Prozess, durchdachte Feedbackgabe, Empathie mit professionellen Grenzen. Mittlere Supervisionszeit vor Award: 4 Jahre (IQR 3–6). Schüler-Betreuer-Beziehung zentral für Trainee-Entwicklung.",
+    transfer:"Deutschland, genetische Beratungspraxen; identifiziert Erfolgsfaktoren für Supervisionsqualität in Ausbildung"
   },
   {
-    journal:"Front Genet", year:"2026", pmid:"43128457",
-    author:"Caldwell JL et al.", pubdate:"18.11.2026",
-    added:"03.12.2026",
-    title:"Fünf-Stufen-Framework für gerechte Genommedizin in Gemeinwesen statt bloße Variantenmeldung",
-    sum:"Qualitative Feasibility-Studie mit 60 afrikanisch-amerikanischen Erwachsenen in Baton Rouge, Louisiana zur Integration von Genomtestung mit 14-Session-Verhaltensintervention; Übersetzungsrahmen für unterrepräsentierte Gemeinschaften.",
-    result:"16/60 Teilnehmer (27 %) absolvierten dokumentierte genetische Beratung; alle 5 mit genetischem Befund berieten sich (100 %). Framework identifiziert fünf Phasen: (1) Vertrauen/Orientierung, (2) gerechter Zugang/Return, (3) Beratung/Bedeutung, (4) klinische Aktion, (5) Integration/Governance. Unterscheidung zwischen Zugang, Testabholung, Beratungsteilnahme und Verständnis zentral.",
-    transfer:"USA-Gemeinwesen; Rahmen prinzipiell auf deutsche Zentren für Seltene Erkrankungen übertragbar"
-  },
-  {
-    journal:"Res Sq", year:"2026", pmid:"43060132",
-    author:"Kim HK et al.", pubdate:"10.11.2026",
-    added:"20.11.2026",
-    title:"Entscheidungshilfe identifiziert 77 % der Non-Responder nach 4 Wochen Antidepressiva-Therapie",
-    sum:"Sekundäranalyse der pragmatischen RCT PRIME (n=1.944 Veteranen, randomisiert zu üblicher Versorgung ± Pharmakogenetik) zur Entwicklung eines Decision-Tree-Tools für Therapiewechsel nach Partial-/Non-Response in Woche 4.",
-    result:"Bei 1.307 Non-Respondern nach Woche 4 identifizierten vier Faktoren Therapiewechsel-Kandidaten: symptomatische Besserung Woche 4 (ja/nein), bessere somatische Gesundheit, verfügbare Pharmakogenetik-Ergebnisse, kein PTBS. Tool klassifizierte 77 % als Wechsel-Kandidaten; Responserate Woche 12: höchste 39,9±10,5 %, niedrigste 11,1±3,0 %.",
-    transfer:"USA VA-System; deutsches Modell ohne standardisierte Pharmakogenetik, aber Beratungskapazitäts-Barriere ähnlich"
-  },
-  {
-    journal:"BMC Med Ethics", year:"2026", pmid:"43133466",
-    author:"Smith HS et al.", pubdate:"15.09.2026",
-    added:"04.12.2026",
-    title:"Ethische Prioritäten bei genomischem Neugeborenenscreening: Zugang, Folgediagnostik, genetische Beratung",
-    sum:"Umfrage unter 82 Forschern des International Consortium on Newborn Sequencing (ICoNS) zu ethischen Herausforderungen und Verpflichtungen bei Design, Implementierung und Evaluation von gNBS-Programmen.",
-    result:"Höchste ethische Prioritäten: (1) Rückgabeentscheidungen für Genomvarianten, (2) Zugang zu Folgediagnostik, (3) Outcomes des Neugeborenen. Starker Konsens (&gt;95 %): gNBS-Programme haben Verpflichtung zu gerechtem Zugang zu Sequenzierung, Folgedienstleistungen, genetischer Beratung, Kaskadenscreening. Klare Kommunikation über formale Community-Advisory-Strukturen bevorzugt. Klinische Neugeborenen-Outcomes prioritär vs. psychosoziale/Kostenaspekte.",
-    transfer:"Internationale Perspektive; für Deutschland zentral: Kaskadenscreening-Kapazität und Gendiagnostikgesetz-Anforderungen"
+    journal:"Ann Hematol", year:"2026", pmid:"43126995",
+    author:"Galani V et al.", pubdate:"12.09.2026",
+    added:"02.12.2026",
+    title:"Hämochromatose-Diagnostik: gezieltes NGS mit ultraseltenem ERFE-Variant und Strukturmodellierung",
+    sum:"Zielgerichtetes NGS-Panel (12 Gene) an 158 Patienten zur Identifikation pathogener Varianten bei hereditärer Hämochromatose (HH), Varianten-Interpretation nach ACMG und Strukturanalyse unklarer Varianten.",
+    result:"Häufige HJV-p.Gly320Val bei juveniler HH, ultraselten ERFE-c.478G&gt;A mit AlphaFold3-Strukturmodellierung, etabliertes SLC40A1-p.Arg178Gln in Kontrolle. Alle Varianten durch Sanger sequenziert. NGS verbessert Genauigkeit und ermöglicht Präzisionsmedizin-Ansätze.",
+    transfer:"Deutschland, genetische Labore; Methodenvalidierung für seltene Varianten und personalisierte Stratifizierung"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2503,7 +2494,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "05.12.2026";
+const NEWS_STAND = "06.12.2026";
 const NEWS = [
   {titel:"Erbliche Krebsrisiken und Liquid Biopsy: Med Uni Graz zur Männergesundheit", datum:"2026-11-03", url:"https://www.monitor-versorgungsforschung.de/news/erbliche-krebsrisiken-und-liquid-biopsy-med-uni-graz-zur-maennergesundheit/"},
   {titel:"Versorgung von Frauen mit Seltenen Erkrankungen: Chiesi-Fachdialog", datum:"2026-10-26", url:"https://www.monitor-versorgungsforschung.de/news/versorgung-von-frauen-mit-seltenen-erkrankungen-chiesi-fachdialog/"},

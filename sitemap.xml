@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://genom.m-vf.de/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://genom.m-vf.de/studie/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://genom.m-vf.de/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://genom.m-vf.de/studie/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://genom.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://genom.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://genom.m-vf.de/ueber.html</loc></url>
+<url><loc>https://genom.m-vf.de/studie/43140342/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://genom.m-vf.de/studie/43128241/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://genom.m-vf.de/studie/43126995/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://genom.m-vf.de/studie/43124247/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://genom.m-vf.de/studie/43121947/</loc><lastmod>2026-12-06</lastmod></url>
+<url><loc>https://genom.m-vf.de/studie/43121091/</loc><lastmod>2026-12-06</lastmod></url>
 <url><loc>https://genom.m-vf.de/studie/43138532/</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://genom.m-vf.de/studie/43138518/</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://genom.m-vf.de/studie/43134688/</loc><lastmod>2026-12-05</lastmod></url>
