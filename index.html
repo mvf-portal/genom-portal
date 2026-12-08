@@ -2414,62 +2414,17 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "7. Dez. 2026, 05:27 Uhr";
+const SNAP_DATE = "8. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Cancer Treat Res Commun", year:"2026", pmid:"43138864",
-    author:"Rivera M et al.", pubdate:"01.12.2026",
-    added:"04.12.2026",
-    title:"USA: Germline-Genetik bei metastasiertem Prostatakarzinom untergenutzt – 51% getestet, Barrier sind Dokumentationslücken",
-    sum:"Retrospektive Kohortenstudie bei 200 Patienten mit metastasiertem kastrationsempfindlichem Prostatakarzinom zur Nutzung von Keimbahntest-Angeboten und Hürden in der Durchführung.",
-    result:"102 von 200 Patienten (51 %) erhielten Keimbahn-Test. Bei 98 Ungetesteten fehlte Dokumentation zu Test-Diskussionen (n=77), nur 2 lehnten ab. Höheres Alter bei metastasierter Diagnose assoziiert mit niedrigerer Test-Wahrscheinlichkeit (aOR 0,95 pro Jahr, 95%-KI 0,91–0,99, p=0,010). Positive Familienanamnese (aOR 1,82, 95%-KI 1,01–3,31) und Medicare-Versicherung (aOR 2,04, 95%-KI 1,10–3,85) erhöhten Test-Wahrscheinlichkeit.",
-    transfer:"USA-Kontext mit anderer Versicherungsstruktur; Erkenntnisse zu Dokumentations- und Workflow-Barrieren teilweise übertragbar auf deutsche Versorgung."
-  },
-  {
-    journal:"JAMA Netw Open", year:"2026", pmid:"43131045",
-    author:"Groeneveld J et al.", pubdate:"01.12.2026",
-    added:"03.12.2026",
-    title:"Niederländische Demenz-Biobank: 830 Probanden, Biomarker-Unterschiede zwischen Erkrankten und Kontrollen",
-    sum:"Querschnittstudie einer familiengestützten Biobank in den Niederlanden zur Untersuchung genetischer und biologischer Faktoren bei neurodegenerativen Erkrankungen mit Plasma-Biomarker-Analysen.",
-    result:"830 Teilnehmer aus 403 Familien (27–70 % Alzheimer, 7 % Frontotemporale Demenz, 6,2 % Lewy-Body-Erkrankung). Positive Familiengeschichte assoziiert mit kognitiven Beeinträchtigungen (Odds Ratio 1,82, 95%-KI 1,28–2,58, p&lt;0,001). Erkrankte zeigten signifikant erhöhte Plasmamarker: gliale fibrillär saure Proteine (Foldchange 1,72), Neurofilament Light Chain (1,75), phosphoryliertes Tau217 (2,41; alle p&lt;0,001). 93,7 % der Teilnehmer erklärten sich für zukünftige Forschung bereit.",
-    transfer:"Vergleichbare Sozialversicherungsstruktur und Dokumentationspflichten wie Deutschland; Multiplex-Biomarker-Strategie übertragbar."
-  },
-  {
-    journal:"J Cell Mol Med", year:"2026", pmid:"43129924",
-    author:"Barone A et al.", pubdate:"Dez. 2026",
-    added:"03.12.2026",
-    title:"Nicht-invasive Pränataldiagnostik 2025: von Trisomien zu Einzelgen-Störungen und Interpretationsgrenzen",
-    sum:"Übersichtsarbeit zum aktuellen Stand der NIPT-Technologie, klinischer Performance, ethischen Fragen und Anforderungen an Beratung bei erweiterten Testumfang (CNVs, Monogene).",
-    result:"NIPT transformierte pränatales Screening durch cfDNA-Analyse mit verbesserter Sicherheit. Technische Fortschritte ermöglichen erweiterte Testung über Trisomien hinaus (CNVs, Monogene), aber Sensitivität/Spezifität variieren stark. Genomische Faktoren (fetale Fraktion, Mosaizismus, maternale Zustände) beeinflussen Genauigkeit. Fragmentomik, cfRNA-Profiling und Long-Read-Sequenzierung sind emergierende Techniken.",
-    transfer:"Pränataldiagnostik mit genetischer Beratung ist regulatorischer Standard in Deutschland; Evidence-Anforderungen und Reporting-Standards entsprechen aktueller Praxis."
-  },
-  {
-    journal:"J Genet Couns", year:"2026", pmid:"43127835",
-    author:"Pretorius WJS et al.", pubdate:"Dez. 2026",
-    added:"03.12.2026",
-    title:"Südafrika: Private Ärzte nutzen genetische Beratung – Barrieren und Rollen von Genetikern",
-    sum:"Qualitative Studie mit 12 privaten Fachleuten in Kapstadt zu deren Nutzung von Genetiker-Beratung bei komplexen Fällen und Barrieren in der Integration.",
-    result:"Ärzte bezeichneten Genetiker als unverzichtbar für komplexe genetische Information und Patientenbegleitung. Identifizierte Barrieren: begrenzte Verfügbarkeit von Genetikern (n.d. quantifiziert), finanzielle Einschränkungen, Fehlen lokaler Leitlinien. Berufsbezeichnung ‚Genetiker' war teilweise unzureichend; insbesondere afrikaanssprachige Teilnehmer mussten Rolle selbst erklären. Ressourcenlimitierungen waren zentral.",
-    transfer:"Ressourcenbegrenzter Kontext vergleichbar mit Entwicklungs-/Schwellenländern; deutsche Beratungskapazität ebenfalls kritisches Engpass-Thema."
-  },
-  {
-    journal:"Eur J Med Genet", year:"2026", pmid:"42977076",
-    author:"Eggermann T et al.", pubdate:"03.11.2026",
-    added:"03.11.2026",
-    title:"Deutsche Leitlinie für Hochdurchsatz-Sequenzierung: nationale Anpassung internationaler Standards",
-    sum:"Deutsche Gesellschaft für Humangenetik hat Leitlinie zur diagnostischen Nutzung von Massively Parallel Sequencing (MPS) überarbeitet und an nationale Regulierung angepasst, basierend auf europäischen EGT- und ACMG-Empfehlungen.",
-    result:"Leitlinie deckt Präanalytik, Geräteausstattung, Personalanforderungen, Qualitätssicherung und Berichtslegung ab. Sie adressiert neben EGT-Empfehlungen zusätzliche Aspekte für technische Entwicklungen (Long-Read-Sequenzierung) und nationale Regulationen. Konkrete Anforderungen für WGS, Exom und Panel-Diagnostik definiert.",
-    transfer:"Unmittelbar anwendbar für deutsches Gesundheitswesen; regulatorischer Bezug zum GenDiagnostikG und Modellvorhaben SGB V."
-  },
-  {
-    journal:"Front Pharmacol", year:"2026", pmid:"43135089",
-    author:"Damy L et al.", pubdate:"19.11.2026",
-    added:"04.12.2026",
-    title:"CFTR-Modulator F1078S: Funktionale Restitution bei ultra-seltener Variante",
-    sum:"Funktionelle Charakterisierung eines ultra-seltenen CFTR-Variante mittels Zellsystem und Test auf Modulatoransprache zur Vorbereitung individualisierter Therapie.",
-    result:"F1078S zeigte Class-II-Phänotyp mit gestörter Proteinverarbeitung und fehlender Kanalfunktion; beide Defekte wurden durch Elexacaftor/Tezacaftor und Vanzacaftor/Tezacaftor wiederhergestellt, was therapeutische Optionen für Patienten mit dieser Variante eröffnet.",
-    transfer:"Mukoviszidose-Zentren; Theratyping-Ansatz vor Patiententherapie übertragbar"
+    journal:"J Patient Rep Outcomes", year:"2026", pmid:"43147485",
+    author:"Parger AM et al.", pubdate:"08.10.2026",
+    added:"07.12.2026",
+    title:"German Cancer Worry Scale validiert: Psychische Belastung bei genetischer Testung messbaren",
+    sum:"Österreichische Studie validierte die deutsche Version der 8-Item Cancer Worry Scale an 202 Personen, die sich genetischer Testung auf hereditäres Krebsrisiko unterzogen.",
+    result:"Cronbachs α = 0,87 (hohe innere Konsistenz), Test-Retest-ICC = 0,86 (95%-KI 0,73–0,93), positive Korrelation mit Angst (τ=0,44) und Depression (τ=0,27), inverse mit psychischem Wohlbefinden (τ=−0,29). Faktorielle Validität teilweise gestützt, Konstruktvalidität für known-groups inklusiv.",
+    transfer:"Österreich, deutschsprachig, direkt auf deutsche Kliniken übertragbar, Beratungssetting identisch"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2494,7 +2449,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "07.12.2026";
+const NEWS_STAND = "08.12.2026";
 const NEWS = [
   {titel:"Erbliche Krebsrisiken und Liquid Biopsy: Med Uni Graz zur Männergesundheit", datum:"2026-11-03", url:"https://www.monitor-versorgungsforschung.de/news/erbliche-krebsrisiken-und-liquid-biopsy-med-uni-graz-zur-maennergesundheit/"},
   {titel:"Versorgung von Frauen mit Seltenen Erkrankungen: Chiesi-Fachdialog", datum:"2026-10-26", url:"https://www.monitor-versorgungsforschung.de/news/versorgung-von-frauen-mit-seltenen-erkrankungen-chiesi-fachdialog/"},
