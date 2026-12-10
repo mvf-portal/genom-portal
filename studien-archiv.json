@@ -1,5 +1,44 @@
 [
  {
+  "pmid": "43158751",
+  "journal": "Eur J Pediatr",
+  "year": "2026",
+  "author": "Karaman B et al.",
+  "pubdate": "09.12.2026",
+  "added": "09.12.2026",
+  "transfer": "Deutsche pädiatrische Kliniken, comparable Versorgungsstruktur, direkter therapeutischer Impact",
+  "title": "Genetische Diagnostik bei idiopathischer Kleinwüchsigkeit: 3,2% chromosomale Aberrationen, 1,2% SHOX-Defekte",
+  "sum": "Tiered genetische Workup (Karyotyping, SHOX-FISH, Microarray, Panel-NGS) bei 250 Kindern mit idiopathischer Kleinwüchsigkeit (Größen-SDS −3,9±1,6).",
+  "result": "Chromosomale Aberrationen bei 8/250 Patienten (3,2%, davon 4 Mosaik-Turner-Syndrom), SHOX-Defekte bei 3/250 (1,2%), pathogene NGS-Variante in SHOX bei 1/51 (2,0%). Therapeutisch relevant: SHOX-Defizienz und GH-Insensitivität erfordern spezifische Behandlung, nicht nur Ausschlussdiagnose.",
+  "aufgenommen": "2026-12-10"
+ },
+ {
+  "pmid": "43157989",
+  "journal": "Genet Med",
+  "year": "2026",
+  "author": "Wilson RJ et al.",
+  "pubdate": "09.12.2026",
+  "added": "09.12.2026",
+  "transfer": "US-Daten, aber Screening-Schwellenwerte sind epidemiologie-invariant übertragbar",
+  "title": "Neugeborenenscreening Duchenne: optimierte Alters- und Gewichtsgrenzen senken Wiederholungsrate um 50%",
+  "sum": "Analyse von 152.414 Neugeborenenscreenings in Ohio (April 2024–Juni 2025) zur Optimierung der CK-MM-Grenzwerte für DMD-Screening nach Gestationsalter und Geburtsgewicht.",
+  "result": "Bisherige Strategie (Wiederholung wenn ≤2000 g): 3,7% Wiederholungsquote. Neue Schwellenwerte (99,75. Perzentil): 2.658 ng/mL für >2000 g, 1.919 ng/mL für 1800–2000 g. Von 77.867 getesteten Jungen: 6 DMD-Fälle, alle >2000 g und über Schwellenwert. Wiederholungsrate deutlich gesenkt, keine diagnostischen Fälle verpasst.",
+  "aufgenommen": "2026-12-10"
+ },
+ {
+  "pmid": "43157964",
+  "journal": "Acta Oncol",
+  "year": "2026",
+  "author": "Olsson E et al.",
+  "pubdate": "09.12.2026",
+  "added": "09.12.2026",
+  "transfer": "Schweden (Uppsala), europäisches Versicherungssystem, direkter Bezug zu deutschem Standard",
+  "title": "Reflex-Tumortesting auf BRCA1/2: Wartezeit zur Diagnose um 75% verkürzt, mehr BRCA-Therapie",
+  "sum": "Vergleich Brustkrebs-Patienten mit prädefinierten Risikofaktoren: Reflex-Tumortesting (2018–2020, n=148) vs. Familienanamnese-Kriterien allein (2011–2017, n=268).",
+  "result": "Germline-Testungsrate höher mit Reflex-Testing (58% vs. 41%, p=0,001). Detektionsrate ähnlich (8,1% vs. 6,3%, p=0,634). Mediane Wartezeit zur Diagnose: 99 Tage (Reflex) vs. 439 Tage (FAC). BRCA-gelenkte Therapie bei 75% vs. 12% (p=0,001). Reflex-Testing beschleunigt Diagnose und therapeutische Intervention, ohne Detektionsrate zu erhöhen.",
+  "aufgenommen": "2026-12-10"
+ },
+ {
   "pmid": "43156810",
   "journal": "Front Public Health",
   "year": "2026",
@@ -10,6 +49,32 @@
   "title": "Italien: 263.817 Seltene-Erkrankungen-Diagnosen, Nord-Süd-Gradient bei Meldequoten",
   "sum": "Auswertung des italienischen Nationalen Seltene-Erkrankungen-Registers über diagnostische Meldungen 2017–2023 zur Kartierung räumlicher und zeitlicher Muster.",
   "result": "Insgesamt 263.817 Diagnosen erfasst; höchste Melderate 2018 (7,7 pro 10.000 Einwohner), niedrigste 2020 (5,0 pro 10.000). Neurologische Seltene Erkrankungen 17,7%, Entwicklungsdefekte 12,0%, systemisch-rheumatologisch 10,8%. Deutlicher geografischer Gradient: Nord 54,8, Mitte 51,7, Süd/Inseln 26,7 Diagnosen pro 10.000 Einwohner – zeigt Ungleichheit in diagnostischer Kapazität.",
+  "aufgenommen": "2026-12-10"
+ },
+ {
+  "pmid": "43156187",
+  "journal": "J Mov Disord",
+  "year": "2026",
+  "author": "Gowda N et al.",
+  "pubdate": "09.12.2026",
+  "added": "09.12.2026",
+  "transfer": "International, aber genetische Ausbeute übertragbar; heterogene Kohorten",
+  "title": "Genetische Testung bei Dystonie: Diagnostische Ausbeute 20,6%, generalisierte Form stärkster Prädiktor",
+  "sum": "Metaanalyse von 23 Studien (7.707 Patienten, 20 Studien mit 6.787 für Ausbeute-Analyse) zur genetischen Testungsausbeute und klinischen Prädiktoren bei Dystonie.",
+  "result": "Gepoolte diagnostische Ausbeute 20,6% (95% KI 15,4–26,9%). Exom-basierte Testung höhere Ausbeute als Panel (22,5% vs. 13,9%). Generalisierte/nicht-fokale Dystonie assoziiert mit Diagnose (OR 8,88, 95% KI 6,30–12,52). Familienanamnese kein Prädiktor (OR 1,13, 95% KI 0,81–1,59). Etwa 1 von 5 Patienten erhält molekulare Diagnose.",
+  "aufgenommen": "2026-12-10"
+ },
+ {
+  "pmid": "43155782",
+  "journal": "BMC Med Genomics",
+  "year": "2026",
+  "author": "Raesi HM et al.",
+  "pubdate": "17.09.2026",
+  "added": "09.12.2026",
+  "transfer": "Iran, aber Screening-Strategie übertragbar; Deutschland hätte ähnliche Alloimmunisierungsrisiken",
+  "title": "Thalassämie-Screening im Iran: 659 (8,9%) Mikrozytose, davon 474 (6,4%) resistent gegen Eisentherapie",
+  "sum": "Screening 7.440 Präehe-Kandidaten auf Thalassämie mittels ARMS-PCR und GAP-PCR bei persistierender Mikrozytose nach Eisengabe (Birjand Health Center, Östiran).",
+  "result": "8,9% (n=659) mit mikrozytärer Hypochromie. Nach Eisengabe persistierend: 6,4% (n=474). α-Thalassämie: HBA2 NG_000006.1 (-α³·⁷)-Deletion 34,3%, HBA2 c.-2 A>G 16,2%. β-Thalassämie: HBB c.92+5G>C (IVS-I-5) 43,3%, HBB c.135delC 13,3%. Sequenzanalyse essentiell, da routinemäßiges Screening allein Thalassämie übersieht.",
   "aufgenommen": "2026-12-10"
  },
  {
