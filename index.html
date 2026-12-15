@@ -2414,62 +2414,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "14. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "15. Dez. 2026, 02:32 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Clin Ter", year:"2027", pmid:"43170614",
-    author:"Giang PTT et al.", pubdate:"Jan. 2027",
+    journal:"J Hum Immun", year:"2027", pmid:"43184076",
+    author:"Mendonça LO et al.", pubdate:"01.02.2027",
+    added:"14.12.2026",
+    title:"DIRA in Brasilien: Zwei häufige IL1RN-Varianten, Langzeitergebnisse, sichere Immunisierung",
+    sum:"Kohortenstudie mit 8 brasilianischen Patienten mit Deficiency of IL-1 Receptor Antagonist (DIRA), ultraseltene autoinflammatorische Erkrankung, diagnostiziert mittels Exomsequenzierung.",
+    result:"Beide Allele (c.213_227del in 81,3%, c.133C&gt;T in 18,8%) lagen in 95-Nukleotid-Intervall. 5 Patienten klassischer Phänotyp, ein Fall 6 Jahre diagnostische Verzögerung. 2 unbehandelte Patienten starben. 6 mit IL-1-Blockade behandelte Patienten: anhaltende Remission (2 mit Folgeschäden). Alle abgeschlossenen Patienten: nationale Impfungen ohne unerwünschte Ereignisse. Gezielter IL1RN-Test würde alle 8 Patienten diagnostiziert haben.",
+    transfer:"Brasilien, Konsanguinität und Founder-Effekte wie in Deutschland nicht vorhanden, aber Modell für ultra-rare-Disease-Diagnostik"
+  },
+  {
+    journal:"Hematology Am Soc Hematol Educ Program", year:"2026", pmid:"43171209",
+    author:"Fu Y et al.", pubdate:"11.12.2026",
     added:"11.12.2026",
-    title:"SNP-Array erkennt 31 % mehr Chromosomen-Aberrationen als Karyotyp pränatale",
-    sum:"Retrospektive Vergleichsstudie von 274 Hochrisiko-Schwangerschaften ohne fetale Ultraschall-Anomalien, untersucht mit Karyotyp und SNP-Array.",
-    result:"SNP-Array detektierte Aberrationen in 42 Fällen (15,32 %), Karyotyp nur in 29 Fällen (10,58 %). SNP-Array identifizierte zusätzlich 31,2 % pathogene CNVs (58,3 % vs. 27,1 % bei Karyotyp), die Karyotyp verpasste. 8,3 % Variants of Uncertain Significance. Karyotyp detektierte nur balanced translocations besser.",
-    transfer:"Vietnam-Daten; Pränatale Diagnostik mit übertragbarem diagnostischem Mehrwert"
+    title:"Beta-Thalassämie: Gentherapie mit reduzierter Toxizität, 67 Patienten transfusionsunabhängig",
+    sum:"Lentiviral-Vektorbasierte Gentherapie (KL003) mit optimierter Konditionierung zur Behandlung transfusionsabhängiger Beta-Thalassämie; Real-World-Daten aus China nach klinischer Zulassung.",
+    result:"67 Patienten erhielten KL003-Infusion. Ergebnis: Transfusionsunabhängigkeit erreicht, verkürzter Neutrophilen- und Thrombozytenerholung (Engraftment), Erhalt der Ovarienfunktion bei den meisten Frauen. Die Nansha-Konditionierung zeigte besseres Toxizitätsprofil als Busulfan bei erhaltener therapeutischer Effizienz.",
+    transfer:"China, Real-World-Daten, aber methodische Probleme (kleine Fallzahl, keine Vergleichsgruppe)"
   },
   {
-    journal:"Hepatol Int", year:"2026", pmid:"43180988",
-    author:"Lee MH et al.", pubdate:"13.12.2026",
-    added:"13.12.2026",
-    title:"PheWAS: Hepatische und extrahepatische Folgen genetischer MASLD-Varianten",
-    sum:"Narrative Übersichtsarbeit zur Integration von GWAS und PheWAS (Phenome-Wide Association Studies) zur Charakterisierung hepatischer und systemischer Folgen genetischer Variationen bei metabolischer Lebererkrankung.",
-    result:"PheWAS zeigt konkordante, divergente oder kontext-abhängige Assoziationen genetischer Loci mit Leberschädigung, kardiometabolischen Merkmalen, Zirrhose und anderen Erkrankungen. Varianten können heterogene Phänotypen erzeugen; Pleiotropie erfordert sorgfältige Interpretation. Integration mit Feinmapping, funktioneller Genomik, Multi-Omics und longitudinalen Daten kann Precision Prevention und personalisierte Versorgung verbessern.",
-    transfer:"Internationale Kohorten; konzeptionell übertragbar auf Versorgungsmodelle"
-  },
-  {
-    journal:"Front Pharmacol", year:"2026", pmid:"43156741",
-    author:"Dabour Z et al.", pubdate:"24.11.2026",
-    added:"09.12.2026",
-    title:"Druze-Population: TPMT-Unterschiede, begrenzte Transferierbarkeit von Referenzen",
-    sum:"Methodische Arbeit zur Bewertung der Übertragbarkeit von Pharmakogenom-Referenzverteilungen auf die Druze-Bevölkerung als genetisch strukturierte Subpopulation mit Endogamie und Drifteffekten.",
-    result:"TPMT-Differenzierung bestätigt; CYP2C9 teilweise unterschiedlich; VKORC1, GSTM1, OCT1 ähnlich. TPMT bleibt ungelöst: Konfidenzintervall überschreitet Äquivalenzgrenze. CYP2D6 bei Demenz als Neu-Charakterisierungs-Ziel ohne dosierungsrahmen. Framework: Äquivalenz ist positives Resultat, Nicht-Übertragbarkeit ist locus- und use-spezifisch.",
-    transfer:"Methode zur Prüfung genetischer Diversität; relevant für Implementierung in Minderheitspopulationen"
-  },
-  {
-    journal:"J Clin Virol", year:"2026", pmid:"43057060",
-    author:"Heimsch KC et al.", pubdate:"16.11.2026",
-    added:"19.11.2026",
-    title:"Bundibugyo-Virus: Diagnostische RT-PCR-Assays erreichen Sensitivität 95 %",
-    sum:"Evaluierung von zwei qPCR- und zwei konventionellen PCR-Assays sowie eines Pan-Filovirus-Heminestet-RT-PCR gegen aktuellen Bundibugyo-Virus-Stamm aus dem aktuellen Ausbruch in der Demokratischen Republik Kongo.",
-    result:"Konventionelle Assays detektierten 2–1.000 Zielkopien/µL. BDBV-spezifische qPCR erreichte 95 % Nachweiswahrscheinlichkeit bei 39 bzw. 1,5 Kopien/µL. Keine Falsch-Positive bei 45 Differentialdiagnose-Proben. Heminestet-Assay für initiale ätiologische Ausbruchsuntersuchung; qPCR für Routine-Erregertestung geeignet. Alle Assays korrekt detektiert BDBV-RNA aus klinischen Proben.",
-    transfer:"Deutsche Referenzlabore, europäische Kapazität zur Diagnostik selten auftretender Viren"
-  },
-  {
-    journal:"Cureus", year:"2026", pmid:"43180526",
-    author:"Nerakh G et al.", pubdate:"11.11.2026",
-    added:"13.12.2026",
-    title:"Erweitertes Neugeborenenscreening in Indien: Diagnostischer Ertrag 0,3 %",
-    sum:"Retrospektive Auswertung von 28.175 gescreenten Neugeborenen zwischen 2016 und 2024 auf 54 genetische und metabolische Störungen in einem indischen Zentrum.",
-    result:"Screening-Abdeckung stieg von 5,1 % (2016) auf 42,1 % (2024). Rückquote 1,4 %; diagnostischer Ertrag 0,3 % (1 von 299 Neugeborenen). 94 bestätigte Diagnosen: Hypothyreose 46, G6PD-Mangel 37, zystische Fibrose 3, organische Azidämien 2. Meisten Fälle erhielten Beratung und Behandlung.",
-    transfer:"Entwicklungsland-Setting; Effizienzmodell für Ressourcen-begrenzte Länder"
-  },
-  {
-    journal:"Respir Res", year:"2026", pmid:"43161841",
-    author:"Shi Y et al.", pubdate:"10.09.2026",
+    journal:"Clin Pharmacol Ther", year:"2026", pmid:"43164411",
+    author:"Schuck RN et al.", pubdate:"10.12.2026",
     added:"10.12.2026",
-    title:"Plasma-Proteom-Signaturen zur Vorhersage von Bronchiektasen",
-    sum:"Analyse von 2.911 Plasmaproteinen bei 52.916 UK-Biobank-Teilnehmern, um Proteine zu identifizieren, die einer später diagnostizierten Bronchiektasis vorausgehen.",
-    result:"891 Proteine waren mit Bronchiektasis-Diagnose assoziiert (p&lt;0,05). Ein 41-Protein-Panel erreichte eine AUC von 0,871 kombiniert mit klinischen Daten versus 0,774 nur klinisch. Stärkste Signale: WFDC2, LAMP3, MSLN. Findings erfordern externe Validierung.",
-    transfer:"UK-Biobank-Kohortendaten; begrenzt übertragbar auf Routinediagnostik in Deutschland"
+    title:"Seltene Erkrankungen: Klinische Pharmakologie als Evidenzbasis für Wirksamkeit bei kleinen Populationen",
+    sum:"Positionspapier der FDA zu Rolle klinischer Pharmakologie und translationaler Wissenschaft bei Evidenzgenerierung für Seltene Erkrankungen; systematische Integration mechanistischer, quantitativer und klinischer Daten.",
+    result:"FDA-Rahmenwerk für kleine, heterogene Patientenpopulationen: Mechanistische Daten, Expositions-Wirkungs-Charakterisierung, translationale Biomarker und quantitatives Systemmodeling unterstützen Kausalinferenz. Ansätze wie ‚plausible mechanism framework' ermöglichen Effektivitätsnachweis jenseits großer RCTs, relevant für ultra-rare diseases.",
+    transfer:"USA/FDA-Regulierung, aber methodische Prinzipien für europäische Zulassungsverfahren (EMA) übertragbar"
+  },
+  {
+    journal:"J Biomed Inform", year:"2026", pmid:"43166846",
+    author:"Souza J et al.", pubdate:"10.12.2026",
+    added:"10.12.2026",
+    title:"KI für Seltene Erkrankungen: Frühe Diagnose durch Phänotypisierung – systematischer Überblick",
+    sum:"Systematischer Überblick über 113 Studien (2006–2026) zu KI-gestützter Phänotypisierung seltener Erkrankungen für frühe klinische Diagnostik; Schwerpunkt Differential-Diagnose und Patientenpriorisierung.",
+    result:"Publikationsvolumen stieg nach 2021 kontinuierlich. Machine Learning dominant, aber Large Language Models emerging. Unter 51 Studien mit Vergleichsgruppe: 74,5% zeigten positive Effekte vs. Baseline (hauptsächlich Differential-Diagnose und Patientenpriorisierung). 6 Studien berichteten verbesserte Screening-Effizienz und frühere Detektion in realen Workflows. Externe Validierung und prospektive Folgestudien selten. Hauptprobleme: Datenverfügbarkeit, Generalisierbarkeit, fehlende klinisch-statistische Validierung.",
+    transfer:"Internationale Daten, Multi-Länder-Ansatz; Validierung im deutschen System (z.B. Zentren für Seltene Erkrankungen) erforderlich"
+  },
+  {
+    journal:"Psychooncology", year:"2026", pmid:"43150660",
+    author:"Hoveling LA et al.", pubdate:"Dez. 2026",
+    added:"08.12.2026",
+    title:"Seltene Krebserkrankungen: Sozioökonomische Unterschiede in Shared Decision-Making (Niederlande)",
+    sum:"Registerstudie + Befragung von 60 Gesundheitsfachpersonen (HCPs) in Niederlande (2018–2022); Prüfung von Unterschieden nach sozioökonomischer Position (SEP) und HCP-Erfahrungen mit Shared Decision-Making.",
+    result:"Patienten mit niedriger SEP: älter bei Diagnose, häufiger fortgeschrittene Erkrankung, weniger Behandlung (vs. hohe SEP). HCPs im Bereich rare cancers berichten häufigere Anwendung von Shared Decision-Making (SDM) und nehmen SEP als weniger einflussreich wahr als HCPs zu häufigen Krebsarten. Wahrnehmungs-Inequity: HCPs sehen keine SEP-Effekte, Patienten möglicherweise doch. Weitere Forschung zu patient-reported experiences notwendig.",
+    transfer:"Niederlande (vergleichbares Versicherungssystem); strukturelle Erkenntnisse zu Versorgungszugang und Equity übertragbar auf Deutschland"
+  },
+  {
+    journal:"BMC Med Res Methodol", year:"2026", pmid:"43155555",
+    author:"Mainetti M et al.", pubdate:"19.09.2026",
+    added:"09.12.2026",
+    title:"Individualisierte Behandlungseffekte: Framework für Meta-Analyse mit Individualdaten",
+    sum:"Methodischer Rahmen für zweistufige IPD-Meta-Analyse von RCTs zur Vorhersage individualisierter Behandlungseffekte (ITE) mit kontinuierlichen Outcomes; Simulationsstudie zu Modellperformance.",
+    result:"Framework vergleicht OLS, penalisierte Regressionen, ML-Modelle, Bayesische Modelle und Meta-Learner. In Simulationen mit komplexen Treatment-Covariate-Interaktionen und großen Stichproben: ML und Meta-Learner deutlich besser als Regressionsmethoden (MAE unterschied). Bei linearer Effektmodifikation: Regressionsmodelle überlegen. Zweite-Stufe-Gewichtung via Hilfs-OLS besser als Bootstrap. Keine wesentlichen Unterschiede Frequentist vs. Bayesian Regression.",
+    transfer:"Methodologisches Paper, international anwendbar; deutsche RCT-Daten könnten für Validierung genutzt werden"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2494,7 +2494,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "14.12.2026";
+const NEWS_STAND = "15.12.2026";
 const NEWS = [
   {titel:"Erbliche Krebsrisiken und Liquid Biopsy: Med Uni Graz zur Männergesundheit", datum:"2026-11-03", url:"https://www.monitor-versorgungsforschung.de/news/erbliche-krebsrisiken-und-liquid-biopsy-med-uni-graz-zur-maennergesundheit/"},
   {titel:"Versorgung von Frauen mit Seltenen Erkrankungen: Chiesi-Fachdialog", datum:"2026-10-26", url:"https://www.monitor-versorgungsforschung.de/news/versorgung-von-frauen-mit-seltenen-erkrankungen-chiesi-fachdialog/"},
