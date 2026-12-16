@@ -1,12 +1,18 @@
 {
  "hub": "Knowledge-Hub Genommedizin & Seltene Erkrankungen",
  "domain": "genom.m-vf.de",
- "datum": "2026-12-15",
+ "datum": "2026-12-16",
  "stand": "gestoppt",
- "titel": "MVF Genommedizin-Newsletter 15.12.2026",
- "betreff": "Neueste Studien - Genommedizin und Seltene Erkrankungen – 12. Dezember 2026 bis 15. Dezember 2026",
+ "titel": "MVF Genommedizin-Newsletter 16.12.2026",
+ "betreff": "Neueste Studien - Genommedizin und Seltene Erkrankungen – 13. Dezember 2026 bis 16. Dezember 2026",
  "anzahl": 25,
  "pmids": [
+  "43189824",
+  "43188277",
+  "43188229",
+  "43176431",
+  "43176098",
+  "43173442",
   "43184076",
   "43171209",
   "43166846",
@@ -25,26 +31,20 @@
   "43171742",
   "43170049",
   "43166977",
-  "43165741",
-  "43169338",
-  "43167883",
-  "43166455",
-  "43164175",
-  "43161579",
-  "43160921"
+  "43165741"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100612",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100637",
  "termin_utc": null,
  "empfaenger": 0,
- "listengroesse": 5843,
+ "listengroesse": 5844,
  "beanstandungen": [
   "das Empfaengersegment ist leer - niemand wuerde die Ausgabe bekommen"
  ],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 97,
-  "pool": 50,
+  "bekannt": 98,
+  "pool": 47,
   "gewaehlt": 6,
   "neu": 6
  },
