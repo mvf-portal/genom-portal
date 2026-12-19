@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43209190",
+  "journal": "J Nephrol",
+  "year": "2026",
+  "author": "Venkatachari M et al.",
+  "pubdate": "17.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1093/joneph/aajag312",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Vergleichbare Pädiatrie-Strukturen und Zuweisungswege, aber Erstattung genetischer Testung in Deutschland limitiert",
+  "title": "Genetische Testung bei pädiatrischen Nierensteinen: 16,8 % diagnostischer Ertrag",
+  "sum": "Systematische Übersicht mit Meta-Analyse zum diagnostischen Ertrag genetischer Testung bei Kindern mit Nephrolithiasis oder Nephrocalcinose.",
+  "result": "In vier Kohorten mit systematischer Testung lag die Ausbeute bei 16,8 % (95 %-KI 10,3–26,3 %), bei klinisch selektierter Testung bis 27,4 %. Die erwartete Ausbeute hängt stark ab von Phänotyp, Zuweisungspraxis und Varianten-Bewertung. Management-Änderungen nach genetischer Diagnose wurden unzureichend dokumentiert.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43205914",
+  "journal": "Yi Chuan",
+  "year": "2026",
+  "author": "Hu XY et al.",
+  "pubdate": "Dez. 2026",
+  "added": "17.12.2026",
+  "doi": "10.16288/j.yczz.26-127",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, andere Epidemiologie; Methode zeigt aber Potential für strukturierte Früherkennung seltener Erkrankungen",
+  "title": "Neugeborenenscreening in China: Inzidenz von 42 seltenen Erkrankungen erstmals quantifiziert",
+  "sum": "Großangelegte Studie zur Vorhersage der Inzidenz seltener Erkrankungen auf Basis von Neugeborenenscreening mit Zielsequenzierung von 465 Krankheitsgenen bei über 33.000 Neugeborenen aus 14 chinesischen Provinzen.",
+  "result": "In 33.894 Neugeborenen wurden 4.657 pathogene/wahrscheinlich pathogene Varianten detektiert (0,137 pro Person). Höchste Inzidenz: Phenylketonurie (1/5.060), Morbus Wilson (1/12.200), primärer Carnitinmangel (1/17.700), Citrullinämie (1/29.600), Glykogenspeicherkrankheiten (1/63.600). Gezielte genetische Screening-Strategien ergänzen etablierte Neugeborenenscreening-Programme.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43205843",
+  "journal": "Clin Med (Lond)",
+  "year": "2026",
+  "author": "Krishnan K et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.clinme.2026.100689",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien/NHS, aber Methode zeit- und kostensparend für deutsche Stroke-Einheiten übertragbar",
+  "title": "CYP2C19-Schnelltest am Point-of-Care nach Schlaganfall: Validierung mit 100 % Sensitivität",
+  "sum": "Validierungsstudie eines Schnelltests (Genomadix) für CYP2C19-Genotypisierung aus Mundschleimhaut-Abstrich zur Vorhersage der Clopidogrel-Verstoffwechselung nach Schlaganfall, durchgeführt in Nottingham (NHS, Großbritannien).",
+  "result": "Bei 15 Patienten zwischen Speichel- und Blutgenotypisierung: Sensitivität 100 % (95 %-KI 97,1–100), Spezifität 100 % (95,0–100). Ergebnis innerhalb einer Stunde verfügbar. Alle Resultate konkordant mit Labor-Genotypisierung, keine Testausfälle. Pilot-Integration in Stroke-Versorgung.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43199955",
+  "journal": "BMC Med Ethics",
+  "year": "2026",
+  "author": "Zhou C et al.",
+  "pubdate": "05.10.2026",
+  "added": "16.12.2026",
+  "doi": "10.1186/s12910-026-01594-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; zeigt aber universal relevante Barrieren für genetische Forschungsinfrastruktur",
+  "title": "Biobank-Teilnahme bei Älteren: Willingness 34 %, aber Wissensdefizit zu Einwilligung",
+  "sum": "Querschnittsumfrage unter 1.143 chinesischen Teilnehmern (745 ≥60 Jahre) zu Bewusstsein, Einstellungen und Bereitschaft zur Biobank-Teilnahme mit Fragen zu Datenschutz, Informed Consent und Vertrauen.",
+  "result": "Biobank-Bewusstsein gering (14,96 %), Spendenbereitschaft bei 34,03 %. Motivation: \"Forschung verbessert Diagnose\" (41,03 %), \"eigene Gesundheit verstehen\" (30,10 %). Hauptbedenken: \"Schaden für Gesundheit\" (35,52 %), \"Datenschutzlecks\" (34,12 %). 53,98 % wussten nicht vom Recht auf Rückzug; 36,48 % lehnten Nutzung über Einwilligung hinaus ab. Alter korreliert mit Bewusstsein und Willingness (p<0,001).",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43194147",
+  "journal": "Orphanet J Rare Dis",
+  "year": "2026",
+  "author": "Ravelli C et al.",
+  "pubdate": "25.09.2026",
+  "added": "16.12.2026",
+  "doi": "10.1186/s13023-026-04591-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich/Paris, aber Verfahren universal einsetzbar für seltene Stoffwechselerkrankungen",
+  "title": "AADC-Mangel: Blutfleck-Biomarker für Diagnose und Gentherapie-Monitoring",
+  "sum": "Entwicklung und Validierung einer LC-MS/MS-Methode zur Quantifizierung von 3-O-Methyldopa in Blutkarten als Diagnostikum und Therapie-Monitoring bei aromatischer-L-Aminosäure-Decarboxylase-Mangel (seltene neurometabolische Erkrankung).",
+  "result": "Altersgerechte Referenzintervalle definiert: Neugeborene ≤2,89 µmol/L, Kinder 28 d–10 Jahre ≤1,03 µmol/L, Kinder >10 Jahre ≤0,72 µmol/L. Erste Langzeitprofile von Gentherapie-Patienten zeigen: 3-O-Methyldopa fällt post-Therapie, bleibt aber über Referenzbereich. Methode nicht-invasiv, schnell, robust.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43192558",
+  "journal": "Z Gastroenterol",
+  "year": "2026",
+  "author": "Brüggemann M et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1055/a-2945-5122",
+  "pubtype": [
+   "Journal Article",
+   "Review",
+   "English Abstract"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Leitlinie, direkt auf deutsches Versorgungssystem übertragbar",
+  "title": "Hereditärer Darmkrebs: Leitlinie zur interdisziplinären Versorgung",
+  "sum": "Deutsche S3-Leitlinien-Übersichtsarbeit zu Diagnostik, Therapie und Überwachung hereditärer kolorektaler Karzinome, die bis zu 30 % aller Fälle ausmachen.",
+  "result": "Bei 5–6 % aller kolorektalen Karzinome lassen sich pathogene Keimbahnvarianten nachweisen. Identifikation von Anlageträgern ermöglicht frühe präventive Maßnahmen. Operative Strategien reichen von segmentalen Resektionen bis prophylaktischer Proktokolektomie; dMMR-Tumoren profitieren von Immuntherapie. Interdisziplinäre Betreuung in spezialisierten Zentren für familiären Darmkrebs ist Standard.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43202085",
   "journal": "Clinicoecon Outcomes Res",
   "year": "2026",
