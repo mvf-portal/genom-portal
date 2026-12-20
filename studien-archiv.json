@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43212348",
+  "journal": "Nat Genet",
+  "year": "2026",
+  "author": "Lesmann H et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1038/s41588-026-02868-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland: Vergleichbar, wenn Datenbank mit deutschen Patienten angereichert wird; europäische Daten teilweise übertragbar",
+  "title": "Gesichtsanalytik weltweit: KI erhöht Diagnosegenauigkeit für seltene Krankheiten um 17,1 Prozentpunkte",
+  "sum": "Globale Datenbank mit 10.980 Bildern aus 581 Erkrankungen evaluiert, wie ethnische Diversität die Leistung von KI-basierter Phänotypisierung bei Seltenen Erkrankungen beeinflusst.",
+  "result": "Einbeziehung vielfältiger Abstammungsdaten erhöhte die Top-1-Genauigkeit bei Patienten mit nicht-europäischer Abstammung um 17,1 Prozentpunkte, ohne die Leistung bei europäischen Patienten zu verschlechtern. Die Gestion Matcher Database dient als transparente Referenz für kliniker und als Trainingssatz für fortschrittliche Phänotypisierungstechnologie.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43212243",
+  "journal": "Clin Pharmacol Ther",
+  "year": "2026",
+  "author": "Bourque MS et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1002/cpt.70598",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA/pädiatrische Onkologie, aber strukturelle Erkenntnisse zu EHR-Integration übertragbar auf deutsche Systeme",
+  "title": "TPMT/NUDT15-Tests bei Thiopurinen: 93 % der Kliniken testen, nur 26 % nutzen elektronische Entscheidungshilfen",
+  "sum": "Querschnittumfrage an 58 pädiatrisch-onkologischen Einrichtungen zur Implementierung pharmacogenetischer Tests vor Thiopurin-Einsatz bei akuter lymphoblastischer Leukämie.",
+  "result": "54/58 Institutionen (93 %) führen TPMT-Tests durch, 51/58 (88 %) NUDT15-Tests. Allerdings speichern nur 19/39 (49 %) Ergebnisse strukturiert im elektronischen Gesundheitssystem und nur 10/39 (26 %) nutzen klinische Entscheidungshilfen zur Warnung vor Hochrisikopatientern. Implementierungslücken zwischen Testung und klinischer Anwendung sind erheblich.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43200082",
+  "journal": "J Transl Med",
+  "year": "2026",
+  "author": "Al-Ani M et al.",
+  "pubdate": "24.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12967-026-08817-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Datensätze (BeatAML, USA); Modell-Generalisierbarkeit unklar für deutsche Patientenpopulation ohne externe Validierung dort",
+  "title": "PREDICT-AML: Maschinelles Lernen vorhersagt AML-Therapieresponse mit Pearson r = 0,56 bei externer Validierung",
+  "sum": "Multi-Omics-Framework (Genomik, Transkriptomik, Zellzustände, Medikamenten-Deskriptoren) nutzt TabPFN-Modell zur Vorhersage individueller Arzneimittelempfindlichkeit bei AML auf Basis BeatAML-Kohortendaten.",
+  "result": "TabPFN mit Knowledge-Distilled-Embeddings erreichte Pearson r=0,56 (MAE=0,24) auf Test-Set. Externe Validierung an LeeAML und FIMM-AML bestätigte Generalisierbarkeit und übertraf Baselines (ElasticNet r=0,24; MDREAM Spearman r=0,29). Gen-Expression war dominantester Prädiktor; monozyten-ähnliche Anreicherung und BCL6-Expression wiederkehrende Determinanten.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43200068",
+  "journal": "J Transl Med",
+  "year": "2026",
+  "author": "Sun M et al.",
+  "pubdate": "28.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12967-026-09034-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Präklinisch-klinische Transition; externe Validierung erforderlich, Übertragbarkeit auf deutsche Zentren gegeben aber nicht evaluiert",
+  "title": "Dual-Target-Theranostikum (68Ga/177Lu-INN02): Tumorresorption 11,65%/g, Tumorwachstumshemmung 50 %, klinische Machbarkeit gezeigt",
+  "sum": "Heterodimere Radioliganden mit FAP- und αvβ3-Integrin-Motiven für simultane 68Ga-PET-Bildgebung und 177Lu-Therapie; präklinische Bewertung in U87MG-Xenograften und Pilot-klinische Studie.",
+  "result": "[68Ga]Ga-INN02 Tumorresorption 11,65±2,21 %ID/g (60 min), vs. [68Ga]Ga-PNT6555 1,91±1,10 %ID/g. [177Lu]Lu-INN02 höhere frühe Tumorresorption (21,96±3,09 %ID/g vs. 12,98±5,19 %ID/g). Single-dose 37 MBq [177Lu]Lu-INN02 führte zu markierter Tumorwachstumshemmung (Tag 14: 583±338 mm³ vs. 1130±424 Kontrolle; p=0,030) und prolongiertem medianem Überleben (20 vs. 16 Tage). Erste-im-Menschen-Anwendung ohne akute Toxizität; hohe klinische PET-Uptake über multiple Tumortypen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43188350",
+  "journal": "Hum Genomics",
+  "year": "2026",
+  "author": "Ciria-Abad S et al.",
+  "pubdate": "24.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s40246-026-01047-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, vergleichbares Gesundheitssystem; Träger-Screening in Deutschland bislang nicht Regelleistung",
+  "title": "Träger-Screening mit Gesamtgenomsequenzierung: 40 % Trägerprävalenz bei erweiterter genetischer Diagnostik",
+  "sum": "WGS-basierte Träger-Screening bei 1.567 Personen (398 Paaren), davon 149 Paare in Kinderwunschbehandlung, mit 3-Gen-Panel (Zystische Fibrose, Fragile-X-Syndrom, SMA) und erweitertem 113-Gen-Panel.",
+  "result": "Tier-1-Panel (3 Gene) identifizierte Träger bei 6 % (2 Paare Träger für CFTR-Varianten mit Risikooffenbarung). Tier-3-Panel (113 Gene) erhöhte Träger-Nachweisrate auf 40 %. Ein Paar trug Varianten für metachromatic leukodystrophy, eine Frau X-gebundene RS1-Variante. Präkonzeptionelles Screening kann Mendelsche Erkrankungen und ihre soziale sowie ökonomische Last reduzieren.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43188125",
+  "journal": "BMC Pediatr",
+  "year": "2026",
+  "author": "Zhou L et al.",
+  "pubdate": "23.09.2026",
+  "added": "14.12.2026",
+  "doi": "10.1186/s12887-026-07740-3",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Methodenkombination (MS/MS + WES) übertragbar auf deutsches Neugeborenenscreening",
+  "title": "MS/MS plus WES bei Frühtodesfällen: 24 % Ausbeute für Stoffwechselstörungen bei 50 MS/MS-positiven Kindern",
+  "sum": "Retrospektive Analyse von 2.652 Frühtodesfällen unter fünf Jahren mit MS/MS-Screening archived DBS und WES für 50 MS/MS-positive Fälle, um nicht diagnostizierte Stoffwechselstörungen zu identifizieren.",
+  "result": "50 Fälle MS/MS-positiv; 13 Kinder (26,0 %) erhielten definitive molekulare Diagnosen (12 IEMs, 24,0 %; 1 Smith-Magenis). Definitiv diagnostizierte Fälle zeigten niedrigere Raten niedriges Geburtsgewicht (31 % vs. 84 %, p<0,001), Frühgeburtlichkeit (15 % vs. 78 %, p<0,001). Metabolit-Genotyp-Konkordanz in 69,2 %. MS/MS lieferte diagnostische biochemische Signale insbesondere für Fettsäureoxidationsstörungen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43209190",
   "journal": "J Nephrol",
   "year": "2026",
