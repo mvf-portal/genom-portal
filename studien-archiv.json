@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43217609",
+  "journal": "Pharmacogenomics",
+  "year": "2026",
+  "author": "Uber R et al.",
+  "pubdate": "20.12.2026",
+  "added": "20.12.2026",
+  "doi": "10.1080/14622416.2026.2781640",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA; Modell für skalierbare präemptive PGx in älteren, komplexen Patienten",
+  "title": "Präemptive 18-Gen-Pharmakogenetik bei älteren Polypharmazie-Patienten: 25 % mit PGx-Alerts, 8,3 % mit Therapieanpassung",
+  "sum": "Randomisierter Pilot bei Geisinger mit 66 Patienten ≥65 Jahre und ≥5 Medikamenten: Interventionsgruppe (n=36) erhielt 18-Gen-PGx-Test, Kontrollgruppe (n=30) standardversorgung.",
+  "result": "647 von 648 bestellten Genen erfolgreich sequenziert. Bei 9 von 36 getesteten Patienten (25 %) feuerte mindestens ein PGx-Alert ab. Fallreviews identifizierten 3 Patienten (8,3 %) mit dokumentierter Therapieanpassung (Atorvastatin, Clopidogrel, Warfarin). Machbarkeit der Testung und Integration ins EHR demonstriert.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43217433",
+  "journal": "Genet Med Open",
+  "year": "2026",
+  "author": "Cope HL et al.",
+  "pubdate": "02.11.2026",
+  "added": "20.12.2026",
+  "doi": "10.1016/j.gimo.2026.104516",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "9 Länder inkl. USA/Australien; internationale Perspektive auf Screening-Governance",
+  "title": "Genomisches Neugeborenenscreening: Internationale Experten fordern Start mit kleinen Gensets, Behandelbarkeit hat Priorität",
+  "sum": "Qualitative Studie mit 17 Investigatoren aus 16 gNBS-Programmen in 9 Ländern zu Perspektiven auf Genauswahl für öffentliches Screening.",
+  "result": "Zwei Wertkategorien identifiziert: (1) Sensitivität-Priorisierer (Diagnosen nicht verpassen) vs. (2) Spezifität-Priorisierer (psychosoziale Schäden durch falsch-Positive vermeiden). Viele favorisierten Starter-Set kleiner Gene und Bedingungen, expandierbar über Zeit. Wichtigste Charakteristika: Behandelbarkeit, gefolgt von frühem Erkrankungsalter oder Interventionsalter, Schweregrad. Experten empfehlen vertrauensbildend mit kleineren Listen zu beginnen.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43216880",
+  "journal": "Mol Genet Metab",
+  "year": "2026",
+  "author": "Huang Y et al.",
+  "pubdate": "11.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.ymgme.2026.110757",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA; zeigt Grenzen frühen Screenings und Behandlung bei genetischen Stoffwechselstörungen",
+  "title": "Neugeborenenscreening auf Cobalamin-C-Mangel: Frühe Therapie verbessert Biochemie, aber Neurozustand bleibt heterogen",
+  "sum": "Retrospektive Auswertung von 33 durch Neugeborenenscreening identifizierten Patienten mit Cobalamin-C-Defizienzmangel, behandelt seit Geburt mit Hydroxocobalamin und Betain.",
+  "result": "Trotz neonataler Diagnose und prompter Therapie: 16/33 Patienten schwere Entwicklungsverzögerungen, 17 mildere Symptome. Post-Behandlung homocystein (Hcy) deutlich niedriger in milder Gruppe (28,2 vs. 57,2 μmol/L, p<0,001; Methylmalonsäure 3,3 vs. 8,1 μmol/L, p=0,02). Höhere OHCbl-Dosen assoziiert mit besseren biochemischen Parametern. Proximale Trunkierungsvarianten vorhergesagt schlechtere Outcomes.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43213858",
+  "journal": "Int J Public Health",
+  "year": "2026",
+  "author": "Tüchler A et al.",
+  "pubdate": "04.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.3389/ijph.2026.1610046",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Daten, Köln; direkte Aussage über Barrieren im deutschen Gesundheitssystem",
+  "title": "Sozioökonomische Deprivation reduziert Zugang zu genetischer Beratung für hereditäres Brust- und Eierstockkrebs um 48,6 %",
+  "sum": "Ökologische Studie an 5.342 Patienten eines spezialisierten HBOC-Zentrums in Köln analysierte Zusammenhang zwischen Deprivation und Zugang zu genetischer Beratung.",
+  "result": "Mehrfachverarmung erklärte 48,6 % der Varianz bei Repräsentationsraten in genetischer Beratung (Spannweite 2,76–7,89 pro 1.000 Einwohner). Der Anteil nicht-deutscher Einwohner erklärte sogar 53,1 %. Deprivation war mit signifikant niedrigeren Repräsentationsraten assoziiert und zeigte starke räumliche Muster.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43210850",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Chou AGDA et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1371/journal.pone.0364717",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Brasilien; Panel-Entwicklung für häufige genetische Hörstörungen",
+  "title": "Genetisches Screening für nicht-syndromale Schwerhörigkeit: 65-Gen-Panel basierend auf Evidenzgüte identifiziert",
+  "sum": "Deskriptive Studie mit Genauswahl durch Datenbank-Kuratierung: Scoping Review für mit Schwerhörigkeit assoziierte Gene, gefolgt von Genotyp-Validität, Varianten-Klassifikation und Verfügbarkeit von Gentests.",
+  "result": "94 Kern-Gene auf Autosomen und X-Chromosom identifiziert, hohe Variabilität in Variantenzahl zwischen Genen. Genotyp-Validität: Mehrheit mit definitiver oder starker Evidenz. Basierend auf Findings: 65-Gen-Panel als evidenzinformiertes Modell vorgeschlagen. Panel nicht klinisch validiert; diagnostischer Ertrag, Sensitivität, Spezifizität und klinischer Nutzen erfordern Validierung in unabhängigen Kohorten.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43205159",
+  "journal": "Clin Breast Cancer",
+  "year": "2026",
+  "author": "Warner-Levy A et al.",
+  "pubdate": "27.11.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.clbc.2026.11.014",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Britische NHS-Daten; zeigt Nutzen früher präventiver Testung bei hohem familiärem Risiko",
+  "title": "Prädiktive genetische Testung bei BRCA1/2 senkt Tumorgröße und Lymphknotenbeteiligung deutlich",
+  "sum": "Prospektive Kohortenstudie verglich 105 Frauen mit präventiver BRCA1/2-Testung vor Brustkrebs mit 57 Frauen mit Testung zum Diagnosezeitpunkt (1995–2026, Manchester).",
+  "result": "Präventiv getestete Frauen präsentierten kleinere Tumore (Median 12 vs. 25 mm, p<0,001), weniger Lymphknotenbeteiligung (9,1 % vs. 50 %, p<0,001) und früheres AJCC-Stadium (p<0,001). Im unangepassten Modell: HR 0,20 (95%-KI 0,06–0,60; p=0,004) für besseres Brustkrebs-spezifisches Überleben, das nach Anpassung an Tumorgröße und Lymphknotenstatus knapp insignifikant wurde (HR 0,21, p=0,068).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43212348",
   "journal": "Nat Genet",
   "year": "2026",

@@ -2414,68 +2414,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Nat Genet", year:"2026", pmid:"43212348",
-    author:"Lesmann H et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1038/s41588-026-02868-5",
+    journal:"Pharmacogenomics", year:"2026", pmid:"43217609",
+    author:"Uber R et al.", pubdate:"20.12.2026",
+    added:"20.12.2026", doi:"10.1080/14622416.2026.2781640",
     pubtype:["Journal Article"], errata:[],
-    title:"Gesichtsanalytik weltweit: KI erhöht Diagnosegenauigkeit für seltene Krankheiten um 17,1 Prozentpunkte",
-    sum:"Globale Datenbank mit 10.980 Bildern aus 581 Erkrankungen evaluiert, wie ethnische Diversität die Leistung von KI-basierter Phänotypisierung bei Seltenen Erkrankungen beeinflusst.",
-    result:"Einbeziehung vielfältiger Abstammungsdaten erhöhte die Top-1-Genauigkeit bei Patienten mit nicht-europäischer Abstammung um 17,1 Prozentpunkte, ohne die Leistung bei europäischen Patienten zu verschlechtern. Die Gestion Matcher Database dient als transparente Referenz für kliniker und als Trainingssatz für fortschrittliche Phänotypisierungstechnologie.",
-    transfer:"Deutschland: Vergleichbar, wenn Datenbank mit deutschen Patienten angereichert wird; europäische Daten teilweise übertragbar"
+    title:"Präemptive 18-Gen-Pharmakogenetik bei älteren Polypharmazie-Patienten: 25 % mit PGx-Alerts, 8,3 % mit Therapieanpassung",
+    sum:"Randomisierter Pilot bei Geisinger mit 66 Patienten ≥65 Jahre und ≥5 Medikamenten: Interventionsgruppe (n=36) erhielt 18-Gen-PGx-Test, Kontrollgruppe (n=30) standardversorgung.",
+    result:"647 von 648 bestellten Genen erfolgreich sequenziert. Bei 9 von 36 getesteten Patienten (25 %) feuerte mindestens ein PGx-Alert ab. Fallreviews identifizierten 3 Patienten (8,3 %) mit dokumentierter Therapieanpassung (Atorvastatin, Clopidogrel, Warfarin). Machbarkeit der Testung und Integration ins EHR demonstriert.",
+    transfer:"USA; Modell für skalierbare präemptive PGx in älteren, komplexen Patienten"
   },
   {
-    journal:"Clin Pharmacol Ther", year:"2026", pmid:"43212243",
-    author:"Bourque MS et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1002/cpt.70598",
+    journal:"PLoS One", year:"2026", pmid:"43210850",
+    author:"Chou AGDA et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.1371/journal.pone.0364717",
     pubtype:["Journal Article"], errata:[],
-    title:"TPMT/NUDT15-Tests bei Thiopurinen: 93 % der Kliniken testen, nur 26 % nutzen elektronische Entscheidungshilfen",
-    sum:"Querschnittumfrage an 58 pädiatrisch-onkologischen Einrichtungen zur Implementierung pharmacogenetischer Tests vor Thiopurin-Einsatz bei akuter lymphoblastischer Leukämie.",
-    result:"54/58 Institutionen (93 %) führen TPMT-Tests durch, 51/58 (88 %) NUDT15-Tests. Allerdings speichern nur 19/39 (49 %) Ergebnisse strukturiert im elektronischen Gesundheitssystem und nur 10/39 (26 %) nutzen klinische Entscheidungshilfen zur Warnung vor Hochrisikopatientern. Implementierungslücken zwischen Testung und klinischer Anwendung sind erheblich.",
-    transfer:"USA/pädiatrische Onkologie, aber strukturelle Erkenntnisse zu EHR-Integration übertragbar auf deutsche Systeme"
+    title:"Genetisches Screening für nicht-syndromale Schwerhörigkeit: 65-Gen-Panel basierend auf Evidenzgüte identifiziert",
+    sum:"Deskriptive Studie mit Genauswahl durch Datenbank-Kuratierung: Scoping Review für mit Schwerhörigkeit assoziierte Gene, gefolgt von Genotyp-Validität, Varianten-Klassifikation und Verfügbarkeit von Gentests.",
+    result:"94 Kern-Gene auf Autosomen und X-Chromosom identifiziert, hohe Variabilität in Variantenzahl zwischen Genen. Genotyp-Validität: Mehrheit mit definitiver oder starker Evidenz. Basierend auf Findings: 65-Gen-Panel als evidenzinformiertes Modell vorgeschlagen. Panel nicht klinisch validiert; diagnostischer Ertrag, Sensitivität, Spezifizität und klinischer Nutzen erfordern Validierung in unabhängigen Kohorten.",
+    transfer:"Brasilien; Panel-Entwicklung für häufige genetische Hörstörungen"
   },
   {
-    journal:"J Transl Med", year:"2026", pmid:"43200068",
-    author:"Sun M et al.", pubdate:"28.09.2026",
-    added:"17.12.2026", doi:"10.1186/s12967-026-09034-9",
+    journal:"Mol Genet Metab", year:"2026", pmid:"43216880",
+    author:"Huang Y et al.", pubdate:"11.12.2026",
+    added:"19.12.2026", doi:"10.1016/j.ymgme.2026.110757",
     pubtype:["Journal Article"], errata:[],
-    title:"Dual-Target-Theranostikum (68Ga/177Lu-INN02): Tumorresorption 11,65%/g, Tumorwachstumshemmung 50 %, klinische Machbarkeit gezeigt",
-    sum:"Heterodimere Radioliganden mit FAP- und αvβ3-Integrin-Motiven für simultane 68Ga-PET-Bildgebung und 177Lu-Therapie; präklinische Bewertung in U87MG-Xenograften und Pilot-klinische Studie.",
-    result:"[68Ga]Ga-INN02 Tumorresorption 11,65±2,21 %ID/g (60 min), vs. [68Ga]Ga-PNT6555 1,91±1,10 %ID/g. [177Lu]Lu-INN02 höhere frühe Tumorresorption (21,96±3,09 %ID/g vs. 12,98±5,19 %ID/g). Single-dose 37 MBq [177Lu]Lu-INN02 führte zu markierter Tumorwachstumshemmung (Tag 14: 583±338 mm³ vs. 1130±424 Kontrolle; p=0,030) und prolongiertem medianem Überleben (20 vs. 16 Tage). Erste-im-Menschen-Anwendung ohne akute Toxizität; hohe klinische PET-Uptake über multiple Tumortypen.",
-    transfer:"Präklinisch-klinische Transition; externe Validierung erforderlich, Übertragbarkeit auf deutsche Zentren gegeben aber nicht evaluiert"
+    title:"Neugeborenenscreening auf Cobalamin-C-Mangel: Frühe Therapie verbessert Biochemie, aber Neurozustand bleibt heterogen",
+    sum:"Retrospektive Auswertung von 33 durch Neugeborenenscreening identifizierten Patienten mit Cobalamin-C-Defizienzmangel, behandelt seit Geburt mit Hydroxocobalamin und Betain.",
+    result:"Trotz neonataler Diagnose und prompter Therapie: 16/33 Patienten schwere Entwicklungsverzögerungen, 17 mildere Symptome. Post-Behandlung homocystein (Hcy) deutlich niedriger in milder Gruppe (28,2 vs. 57,2 μmol/L, p&lt;0,001; Methylmalonsäure 3,3 vs. 8,1 μmol/L, p=0,02). Höhere OHCbl-Dosen assoziiert mit besseren biochemischen Parametern. Proximale Trunkierungsvarianten vorhergesagt schlechtere Outcomes.",
+    transfer:"USA; zeigt Grenzen frühen Screenings und Behandlung bei genetischen Stoffwechselstörungen"
   },
   {
-    journal:"Hum Genomics", year:"2026", pmid:"43188350",
-    author:"Ciria-Abad S et al.", pubdate:"24.09.2026",
-    added:"15.12.2026", doi:"10.1186/s40246-026-01047-1",
+    journal:"Int J Public Health", year:"2026", pmid:"43213858",
+    author:"Tüchler A et al.", pubdate:"04.12.2026",
+    added:"19.12.2026", doi:"10.3389/ijph.2026.1610046",
     pubtype:["Journal Article"], errata:[],
-    title:"Träger-Screening mit Gesamtgenomsequenzierung: 40 % Trägerprävalenz bei erweiterter genetischer Diagnostik",
-    sum:"WGS-basierte Träger-Screening bei 1.567 Personen (398 Paaren), davon 149 Paare in Kinderwunschbehandlung, mit 3-Gen-Panel (Zystische Fibrose, Fragile-X-Syndrom, SMA) und erweitertem 113-Gen-Panel.",
-    result:"Tier-1-Panel (3 Gene) identifizierte Träger bei 6 % (2 Paare Träger für CFTR-Varianten mit Risikooffenbarung). Tier-3-Panel (113 Gene) erhöhte Träger-Nachweisrate auf 40 %. Ein Paar trug Varianten für metachromatic leukodystrophy, eine Frau X-gebundene RS1-Variante. Präkonzeptionelles Screening kann Mendelsche Erkrankungen und ihre soziale sowie ökonomische Last reduzieren.",
-    transfer:"Spanien, vergleichbares Gesundheitssystem; Träger-Screening in Deutschland bislang nicht Regelleistung"
+    title:"Sozioökonomische Deprivation reduziert Zugang zu genetischer Beratung für hereditäres Brust- und Eierstockkrebs um 48,6 %",
+    sum:"Ökologische Studie an 5.342 Patienten eines spezialisierten HBOC-Zentrums in Köln analysierte Zusammenhang zwischen Deprivation und Zugang zu genetischer Beratung.",
+    result:"Mehrfachverarmung erklärte 48,6 % der Varianz bei Repräsentationsraten in genetischer Beratung (Spannweite 2,76–7,89 pro 1.000 Einwohner). Der Anteil nicht-deutscher Einwohner erklärte sogar 53,1 %. Deprivation war mit signifikant niedrigeren Repräsentationsraten assoziiert und zeigte starke räumliche Muster.",
+    transfer:"Deutsche Daten, Köln; direkte Aussage über Barrieren im deutschen Gesundheitssystem"
   },
   {
-    journal:"J Transl Med", year:"2026", pmid:"43200082",
-    author:"Al-Ani M et al.", pubdate:"24.09.2026",
-    added:"17.12.2026", doi:"10.1186/s12967-026-08817-4",
+    journal:"Clin Breast Cancer", year:"2026", pmid:"43205159",
+    author:"Warner-Levy A et al.", pubdate:"27.11.2026",
+    added:"17.12.2026", doi:"10.1016/j.clbc.2026.11.014",
     pubtype:["Journal Article"], errata:[],
-    title:"PREDICT-AML: Maschinelles Lernen vorhersagt AML-Therapieresponse mit Pearson r = 0,56 bei externer Validierung",
-    sum:"Multi-Omics-Framework (Genomik, Transkriptomik, Zellzustände, Medikamenten-Deskriptoren) nutzt TabPFN-Modell zur Vorhersage individueller Arzneimittelempfindlichkeit bei AML auf Basis BeatAML-Kohortendaten.",
-    result:"TabPFN mit Knowledge-Distilled-Embeddings erreichte Pearson r=0,56 (MAE=0,24) auf Test-Set. Externe Validierung an LeeAML und FIMM-AML bestätigte Generalisierbarkeit und übertraf Baselines (ElasticNet r=0,24; MDREAM Spearman r=0,29). Gen-Expression war dominantester Prädiktor; monozyten-ähnliche Anreicherung und BCL6-Expression wiederkehrende Determinanten.",
-    transfer:"Internationale Datensätze (BeatAML, USA); Modell-Generalisierbarkeit unklar für deutsche Patientenpopulation ohne externe Validierung dort"
+    title:"Prädiktive genetische Testung bei BRCA1/2 senkt Tumorgröße und Lymphknotenbeteiligung deutlich",
+    sum:"Prospektive Kohortenstudie verglich 105 Frauen mit präventiver BRCA1/2-Testung vor Brustkrebs mit 57 Frauen mit Testung zum Diagnosezeitpunkt (1995–2026, Manchester).",
+    result:"Präventiv getestete Frauen präsentierten kleinere Tumore (Median 12 vs. 25 mm, p&lt;0,001), weniger Lymphknotenbeteiligung (9,1 % vs. 50 %, p&lt;0,001) und früheres AJCC-Stadium (p&lt;0,001). Im unangepassten Modell: HR 0,20 (95%-KI 0,06–0,60; p=0,004) für besseres Brustkrebs-spezifisches Überleben, das nach Anpassung an Tumorgröße und Lymphknotenstatus knapp insignifikant wurde (HR 0,21, p=0,068).",
+    transfer:"Britische NHS-Daten; zeigt Nutzen früher präventiver Testung bei hohem familiärem Risiko"
   },
   {
-    journal:"BMC Pediatr", year:"2026", pmid:"43188125",
-    author:"Zhou L et al.", pubdate:"23.09.2026",
-    added:"14.12.2026", doi:"10.1186/s12887-026-07740-3",
+    journal:"Genet Med Open", year:"2026", pmid:"43217433",
+    author:"Cope HL et al.", pubdate:"02.11.2026",
+    added:"20.12.2026", doi:"10.1016/j.gimo.2026.104516",
     pubtype:["Journal Article"], errata:[],
-    title:"MS/MS plus WES bei Frühtodesfällen: 24 % Ausbeute für Stoffwechselstörungen bei 50 MS/MS-positiven Kindern",
-    sum:"Retrospektive Analyse von 2.652 Frühtodesfällen unter fünf Jahren mit MS/MS-Screening archived DBS und WES für 50 MS/MS-positive Fälle, um nicht diagnostizierte Stoffwechselstörungen zu identifizieren.",
-    result:"50 Fälle MS/MS-positiv; 13 Kinder (26,0 %) erhielten definitive molekulare Diagnosen (12 IEMs, 24,0 %; 1 Smith-Magenis). Definitiv diagnostizierte Fälle zeigten niedrigere Raten niedriges Geburtsgewicht (31 % vs. 84 %, p&lt;0,001), Frühgeburtlichkeit (15 % vs. 78 %, p&lt;0,001). Metabolit-Genotyp-Konkordanz in 69,2 %. MS/MS lieferte diagnostische biochemische Signale insbesondere für Fettsäureoxidationsstörungen.",
-    transfer:"China, aber Methodenkombination (MS/MS + WES) übertragbar auf deutsches Neugeborenenscreening"
+    title:"Genomisches Neugeborenenscreening: Internationale Experten fordern Start mit kleinen Gensets, Behandelbarkeit hat Priorität",
+    sum:"Qualitative Studie mit 17 Investigatoren aus 16 gNBS-Programmen in 9 Ländern zu Perspektiven auf Genauswahl für öffentliches Screening.",
+    result:"Zwei Wertkategorien identifiziert: (1) Sensitivität-Priorisierer (Diagnosen nicht verpassen) vs. (2) Spezifität-Priorisierer (psychosoziale Schäden durch falsch-Positive vermeiden). Viele favorisierten Starter-Set kleiner Gene und Bedingungen, expandierbar über Zeit. Wichtigste Charakteristika: Behandelbarkeit, gefolgt von frühem Erkrankungsalter oder Interventionsalter, Schweregrad. Experten empfehlen vertrauensbildend mit kleineren Listen zu beginnen.",
+    transfer:"9 Länder inkl. USA/Australien; internationale Perspektive auf Screening-Governance"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2500,7 +2500,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "20.12.2026";
+const NEWS_STAND = "21.12.2026";
 const NEWS = [
   {titel:"Erbliche Krebsrisiken und Liquid Biopsy: Med Uni Graz zur Männergesundheit", datum:"2026-11-03", url:"https://www.monitor-versorgungsforschung.de/news/erbliche-krebsrisiken-und-liquid-biopsy-med-uni-graz-zur-maennergesundheit/"},
   {titel:"Versorgung von Frauen mit Seltenen Erkrankungen: Chiesi-Fachdialog", datum:"2026-10-26", url:"https://www.monitor-versorgungsforschung.de/news/versorgung-von-frauen-mit-seltenen-erkrankungen-chiesi-fachdialog/"},
