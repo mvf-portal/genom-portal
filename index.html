@@ -2414,68 +2414,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "22. Dez. 2026, 05:28 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Pharmacogenomics", year:"2026", pmid:"43217609",
-    author:"Uber R et al.", pubdate:"20.12.2026",
-    added:"20.12.2026", doi:"10.1080/14622416.2026.2781640",
+    journal:"Regen Med", year:"2026", pmid:"43221879",
+    author:"Antinao Diaz J et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.1080/17460751.2026.2782185",
     pubtype:["Journal Article"], errata:[],
-    title:"Präemptive 18-Gen-Pharmakogenetik bei älteren Polypharmazie-Patienten: 25 % mit PGx-Alerts, 8,3 % mit Therapieanpassung",
-    sum:"Randomisierter Pilot bei Geisinger mit 66 Patienten ≥65 Jahre und ≥5 Medikamenten: Interventionsgruppe (n=36) erhielt 18-Gen-PGx-Test, Kontrollgruppe (n=30) standardversorgung.",
-    result:"647 von 648 bestellten Genen erfolgreich sequenziert. Bei 9 von 36 getesteten Patienten (25 %) feuerte mindestens ein PGx-Alert ab. Fallreviews identifizierten 3 Patienten (8,3 %) mit dokumentierter Therapieanpassung (Atorvastatin, Clopidogrel, Warfarin). Machbarkeit der Testung und Integration ins EHR demonstriert.",
-    transfer:"USA; Modell für skalierbare präemptive PGx in älteren, komplexen Patienten"
+    title:"Gentherapien bei pädiatrischen Epilepsien: ASO zorevunersen und AAV9-ETX101 in klinischer Entwicklung",
+    sum:"Narratives Review über Fortschritte bei genetischen Therapieplattformen (AAV, Antisense-Oligonukleotide, RNA-Editing, Genom-Editing) für pädiatrische genetische Epilepsien, mit Fokus auf klinische Entwicklung.",
+    result:"Dravet-Syndrom zeigt die fortgeschrittenste Entwicklung: SCN1A-targeting ASO zorevunersen und AAV9-basierte Gen-Regulations-Therapie ETX101 befinden sich in klinischer Entwicklung. Programme für GNAO1 und SLC13A5-bezogene Störungen erweitern die Landschaft. Personalisierte n-of-1-Ansätze bieten Optionen für ultra-seltene Störungen. Weitere klinische Validierung erforderlich.",
+    transfer:"Internationale Entwicklung; Plattformen relevant für deutsche Zentren für Seltene Erkrankungen, aber noch keine Zulassungen."
   },
   {
-    journal:"PLoS One", year:"2026", pmid:"43210850",
-    author:"Chou AGDA et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1371/journal.pone.0364717",
+    journal:"J Genet Couns", year:"2026", pmid:"43213321",
+    author:"Cheng PTM et al.", pubdate:"Dez. 2026",
+    added:"19.12.2026", doi:"10.1002/jgc4.70346",
     pubtype:["Journal Article"], errata:[],
-    title:"Genetisches Screening für nicht-syndromale Schwerhörigkeit: 65-Gen-Panel basierend auf Evidenzgüte identifiziert",
-    sum:"Deskriptive Studie mit Genauswahl durch Datenbank-Kuratierung: Scoping Review für mit Schwerhörigkeit assoziierte Gene, gefolgt von Genotyp-Validität, Varianten-Klassifikation und Verfügbarkeit von Gentests.",
-    result:"94 Kern-Gene auf Autosomen und X-Chromosom identifiziert, hohe Variabilität in Variantenzahl zwischen Genen. Genotyp-Validität: Mehrheit mit definitiver oder starker Evidenz. Basierend auf Findings: 65-Gen-Panel als evidenzinformiertes Modell vorgeschlagen. Panel nicht klinisch validiert; diagnostischer Ertrag, Sensitivität, Spezifizität und klinischer Nutzen erfordern Validierung in unabhängigen Kohorten.",
-    transfer:"Brasilien; Panel-Entwicklung für häufige genetische Hörstörungen"
+    title:"Parent-of-Origin-Analyse würde bei 188 Verwandten die Risikostratifizierung klären",
+    sum:"Explorative Studie zur Anwendbarkeit einer neuen Technologie (POAga) zur Bestimmung der Vererbungslinie bei hereditärem Pankreaskarzinom und deren Potential für verbessertes Kaskadenscreening in Familien.",
+    result:"Bei 100 konsekutiven Probanden (März 2014–Dezember 2023) betrugen die realen Kaskadenscreening-Raten anfangs niedrig; 9 von 13 kontaktierten Probanden lieferten Blutprobe. POAga-Analyse würde die Risikoschutzung für mindestens 188 Verwandte unmittelbar verfeinern und Kaskadenscreening-Effektivität verbessern.",
+    transfer:"Kanada, Versorgungsforschung mit Registerdaten; Methode übertragbar auf deutsche Zentren für Seltene Erkrankungen."
   },
   {
-    journal:"Mol Genet Metab", year:"2026", pmid:"43216880",
-    author:"Huang Y et al.", pubdate:"11.12.2026",
-    added:"19.12.2026", doi:"10.1016/j.ymgme.2026.110757",
+    journal:"Schizophr Bull", year:"2026", pmid:"43217711",
+    author:"Chen X et al.", pubdate:"27.10.2026",
+    added:"20.12.2026", doi:"10.1093/schbul/sbag112",
     pubtype:["Journal Article"], errata:[],
-    title:"Neugeborenenscreening auf Cobalamin-C-Mangel: Frühe Therapie verbessert Biochemie, aber Neurozustand bleibt heterogen",
-    sum:"Retrospektive Auswertung von 33 durch Neugeborenenscreening identifizierten Patienten mit Cobalamin-C-Defizienzmangel, behandelt seit Geburt mit Hydroxocobalamin und Betain.",
-    result:"Trotz neonataler Diagnose und prompter Therapie: 16/33 Patienten schwere Entwicklungsverzögerungen, 17 mildere Symptome. Post-Behandlung homocystein (Hcy) deutlich niedriger in milder Gruppe (28,2 vs. 57,2 μmol/L, p&lt;0,001; Methylmalonsäure 3,3 vs. 8,1 μmol/L, p=0,02). Höhere OHCbl-Dosen assoziiert mit besseren biochemischen Parametern. Proximale Trunkierungsvarianten vorhergesagt schlechtere Outcomes.",
-    transfer:"USA; zeigt Grenzen frühen Screenings und Behandlung bei genetischen Stoffwechselstörungen"
+    title:"Ultra-seltene Schizophreniegene: niedrigere Schulabschlüsse und frühere Krankheitsmanifestation",
+    sum:"Analyse von 1.258 SCHEMA32-Träger in UK Biobank und 24 in UCL-Schizophreniekohort, um Auswirkungen ultra-seltener Varianten auf kognitive Funktion, Bildungsergebnisse und klinische Outcomes zu untersuchen.",
+    result:"SCHEMA32- und SCHEMA10-Träger zeigten signifikant geringere Quote für Qualifikationen über Secondary Education (p&lt;0,001, Padj=0,001), erhöhtes Armutsrisiko (p&lt;0,001, Padj&lt;0,001) und vermehrte psychische Diagnosen (p=0,004, Padj=0,008). UCL-Träger erhielten Clozapin nahezu doppelt so häufig wie berichtet für therapieresistente Schizophrenie, mit tendenziell früherem Erkrankungsbeginn (nicht signifikant).",
+    transfer:"UK Biobank und klinische Kohorten, Erkenntnisse auf deutschsprachige Versorgung teilweise übertragbar."
   },
   {
-    journal:"Int J Public Health", year:"2026", pmid:"43213858",
-    author:"Tüchler A et al.", pubdate:"04.12.2026",
-    added:"19.12.2026", doi:"10.3389/ijph.2026.1610046",
+    journal:"BMC Med", year:"2026", pmid:"43218482",
+    author:"Bylstra Y et al.", pubdate:"07.10.2026",
+    added:"20.12.2026", doi:"10.1186/s12916-026-05286-w",
     pubtype:["Journal Article"], errata:[],
-    title:"Sozioökonomische Deprivation reduziert Zugang zu genetischer Beratung für hereditäres Brust- und Eierstockkrebs um 48,6 %",
-    sum:"Ökologische Studie an 5.342 Patienten eines spezialisierten HBOC-Zentrums in Köln analysierte Zusammenhang zwischen Deprivation und Zugang zu genetischer Beratung.",
-    result:"Mehrfachverarmung erklärte 48,6 % der Varianz bei Repräsentationsraten in genetischer Beratung (Spannweite 2,76–7,89 pro 1.000 Einwohner). Der Anteil nicht-deutscher Einwohner erklärte sogar 53,1 %. Deprivation war mit signifikant niedrigeren Repräsentationsraten assoziiert und zeigte starke räumliche Muster.",
-    transfer:"Deutsche Daten, Köln; direkte Aussage über Barrieren im deutschen Gesundheitssystem"
+    title:"Trägerscheening für Seltene Erkrankungen in Singapur: 60% Uptake, 1,0% erhöhtes Risiko",
+    sum:"Implementierung eines landesweiten Trägerscheening-Programms mit 112-Gen-Panel für populationsspezifische Erbkrankheiten in Singapur mit Fokus auf kulturell angepasste Kommunikation und Stakeholder-Engagement.",
+    result:"Von 1.619 registrierten Paaren nahmen 60% teil; bei 550 auswertbaren Paaren wurden 6 Paare (1,0%) mit erhöhtem Risiko identifiziert. 59% der befragten Bevölkerung (n=1.002) zeigten hohes Interesse, aber Bewusstsein und Teilnahmebereitschaft unterschieden sich nach ethnischer Herkunft und Religion. 113 befragte Fachpersonen bestätigten mangelndes Vertrauen und begrenzte Ressourcen für die Umsetzung.",
+    transfer:"Singapur, vergleichbare Gesundheitsstruktur, aber kulturelle Besonderheiten erfordern Anpassung der deutschen Praxis."
   },
   {
-    journal:"Clin Breast Cancer", year:"2026", pmid:"43205159",
-    author:"Warner-Levy A et al.", pubdate:"27.11.2026",
-    added:"17.12.2026", doi:"10.1016/j.clbc.2026.11.014",
-    pubtype:["Journal Article"], errata:[],
-    title:"Prädiktive genetische Testung bei BRCA1/2 senkt Tumorgröße und Lymphknotenbeteiligung deutlich",
-    sum:"Prospektive Kohortenstudie verglich 105 Frauen mit präventiver BRCA1/2-Testung vor Brustkrebs mit 57 Frauen mit Testung zum Diagnosezeitpunkt (1995–2026, Manchester).",
-    result:"Präventiv getestete Frauen präsentierten kleinere Tumore (Median 12 vs. 25 mm, p&lt;0,001), weniger Lymphknotenbeteiligung (9,1 % vs. 50 %, p&lt;0,001) und früheres AJCC-Stadium (p&lt;0,001). Im unangepassten Modell: HR 0,20 (95%-KI 0,06–0,60; p=0,004) für besseres Brustkrebs-spezifisches Überleben, das nach Anpassung an Tumorgröße und Lymphknotenstatus knapp insignifikant wurde (HR 0,21, p=0,068).",
-    transfer:"Britische NHS-Daten; zeigt Nutzen früher präventiver Testung bei hohem familiärem Risiko"
+    journal:"Orphanet J Rare Dis", year:"2026", pmid:"43218505",
+    author:"Gallán Farina IL et al.", pubdate:"01.10.2026",
+    added:"20.12.2026", doi:"10.1186/s13023-026-04429-9",
+    pubtype:["Journal Article", "Case Reports", "Letter", "Review"], errata:[],
+    title:"MIEF2-Variante erweitert Spektrum von COXPD49: zwei weitere Fälle mit neurologischer Beteiligung",
+    sum:"Fallbericht der zweiten und dritten dokumentierten Fälle einer ultra-seltenen mitochondrialen Erkrankung (COXPD49) mit MIEF2-Mutation bei zwei Geschwistern aus nicht-konsanguiner Familie.",
+    result:"Bestätigung der Pathogenität des MIEF2-Gens und Erweiterung des klinischen Spektrums von isolierter Muskelbeteiligung auf schwerwiegende neurologische Komponenten. Die Fälle unterstreichen die Bedeutung genetischer Diagnostik für ultra-seltene Erkrankungen mit großer klinischer Heterogenität.",
+    transfer:"Fallserie mit 2 Patienten, Europa; genetische Diagnostik gilt international, aber Versorgung Betroffener hängt von Zentrumsstruktur ab."
   },
   {
-    journal:"Genet Med Open", year:"2026", pmid:"43217433",
-    author:"Cope HL et al.", pubdate:"02.11.2026",
-    added:"20.12.2026", doi:"10.1016/j.gimo.2026.104516",
+    journal:"Genome Med", year:"2026", pmid:"43218561",
+    author:"McEwen AE et al.", pubdate:"29.09.2026",
+    added:"20.12.2026", doi:"10.1186/s13073-026-01782-z",
     pubtype:["Journal Article"], errata:[],
-    title:"Genomisches Neugeborenenscreening: Internationale Experten fordern Start mit kleinen Gensets, Behandelbarkeit hat Priorität",
-    sum:"Qualitative Studie mit 17 Investigatoren aus 16 gNBS-Programmen in 9 Ländern zu Perspektiven auf Genauswahl für öffentliches Screening.",
-    result:"Zwei Wertkategorien identifiziert: (1) Sensitivität-Priorisierer (Diagnosen nicht verpassen) vs. (2) Spezifität-Priorisierer (psychosoziale Schäden durch falsch-Positive vermeiden). Viele favorisierten Starter-Set kleiner Gene und Bedingungen, expandierbar über Zeit. Wichtigste Charakteristika: Behandelbarkeit, gefolgt von frühem Erkrankungsalter oder Interventionsalter, Schweregrad. Experten empfehlen vertrauensbildend mit kleineren Listen zu beginnen.",
-    transfer:"9 Länder inkl. USA/Australien; internationale Perspektive auf Screening-Governance"
+    title:"MaveMD: 476.076 Varianten-Effektmessungen für 75% der Variants of Uncertain Significance",
+    sum:"Entwicklung und Validierung einer klinischen Datenbankschnittstelle, die kalibrierten funktionellen Effektmessungen (MAVE) für Varianten mit unklarer Signifikanz integriert und exportierbar macht.",
+    result:"MaveMD enthält 476.076 Varianten-Effektmessungen über 39 Krankheitsgene und ermöglicht Klassifizierung von 75% der VUS. Die Datenbank unterstützt klinische Implementierung durch intuitive Visualisierung, Integration mit etablierten Ressourcen und Export klinisch relevanter Evidenz.",
+    transfer:"USA/Australien, aber Datenbankressource ist international übertragbar und unterstützt Diagnostik weltweit."
+  },
+  {
+    journal:"BMC Neurol", year:"2026", pmid:"43193942",
+    author:"Ghosh Galvelis K et al.", pubdate:"26.09.2026",
+    added:"15.12.2026", doi:"10.1186/s12883-026-05426-y",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Parkinson-Genetik weltweit: 32.000 Patienten mit kostenlosem Gentest und genetischer Beratung",
+    sum:"Internationale beobachtende Studie, in der Menschen mit Morbus Parkinson kostenlos genetisches Screening und Beratung mit Ergebnisrückgabe erhalten, um Präzisionsmedizin-Studien zu beschleunigen und Genomdaten offen zu teilen.",
+    result:"Seit Gründung 2019 über 32.000 Patienten in 10 Ländern (Nord-, Zentral-, Südamerika, Karibik, Israel) eingeschrieben (März 2026). Sieben Gene in Primärpanel, optionale Zusatzpanels. Fleksible Studienstruktur mit Telemedizin-Option. Zentrale Säule: offene Genomdatenteilung mit ASAP-GP2 zur Forschungsförderung. Implementierung skaliert mit Fokus auf Equity und Zugänglichkeit.",
+    transfer:"International implementiert, Modell für Deutschland relevant als Template für große genetische Screening-Studien bei Seltenen Erkrankungen."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2486,11 +2496,11 @@ const RADAR_STAND = "21.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#genom";
 const RADAR_EIGENES = 19;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-11", "2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-26", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "21.12.2026";
+const ZUL_STAND = "22.12.2026";
 const ZUL_EIGENE = 19;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 6;
@@ -2500,7 +2510,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "21.12.2026";
+const NEWS_STAND = "22.12.2026";
 const NEWS = [
   {titel:"Erbliche Krebsrisiken und Liquid Biopsy: Med Uni Graz zur Männergesundheit", datum:"2026-11-03", url:"https://www.monitor-versorgungsforschung.de/news/erbliche-krebsrisiken-und-liquid-biopsy-med-uni-graz-zur-maennergesundheit/"},
   {titel:"Versorgung von Frauen mit Seltenen Erkrankungen: Chiesi-Fachdialog", datum:"2026-10-26", url:"https://www.monitor-versorgungsforschung.de/news/versorgung-von-frauen-mit-seltenen-erkrankungen-chiesi-fachdialog/"},
