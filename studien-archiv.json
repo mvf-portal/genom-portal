@@ -1,5 +1,119 @@
 [
  {
+  "pmid": "43225175",
+  "journal": "Genet Med Open",
+  "year": "2026",
+  "author": "Kiamanesh O et al.",
+  "pubdate": "11.11.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.gimo.2026.104519",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada (Alberta) mit ähnlichem Versicherungssystem; Video-Länge und Themenschwerpunkte adaptierbar.",
+  "title": "Video-Beratung erreicht informierte Entscheidung bei kardiologischer Gentestung in 73,5 %",
+  "sum": "Querschnittserhebung bei 136 Patienten, die Kardiologen-geleitete Gentestung mit 5-minütiger Videoeducation erhielten, zur Messung informierter Entscheidungsfindung nach Multidimensional-Measure-Framework.",
+  "result": "100/136 (73,5 %; 95%-KI 65,3–80,7 %) erfüllten Kriterien für informierte Entscheidung. Wissen war limitierender Faktor: 91,7 % der Ausfälle waren auf unzureichendes Wissen zurückzuführen, speziell zu negativen Ergebnissen, Kindesonset und plötzlichem Herztod. Weiße Ethnizität war assoziiert mit informierter Entscheidung (OR 2,83), Bildung nicht (OR 0,95).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43224229",
+  "journal": "BMC Neurol",
+  "year": "2026",
+  "author": "Kim JA et al.",
+  "pubdate": "05.09.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12883-026-05294-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Korea-Kohorte; Stratifizierung nach Erkrankungsalter auf deutsches Gesundheitswesen übertragbar.",
+  "title": "Altersabhängiges klinisches Gewicht von VUS bei ALS: Panel-Erweiterung hilft älteren Patienten",
+  "sum": "Retrospektive Auswertung genetischer Testdaten von 379 ALS-Patienten (2018–2023) mit zwei Panels (26 bzw. 44 Gene) zur Klärung der klinischen Bedeutung von Varianten unsicherer Signifikanz (VUS) nach Alter.",
+  "result": "16 P/LP-Varianten, 135 VUS identifiziert. P/LP-Raten vergleichbar (~4%), VUS-Rate mit 44-Gen-Panel doppelt so hoch. Hochwahrscheinliche VUS klinisch actionabel hauptsächlich bei Onset <40 Jahren; deren Anteil nahm mit Alter ab. 44-Gen-Panel erhöhte Detektion klinisch actionabler Varianten bei Onset >40 Jahren von 11 % auf 22 % (p=0,01), nicht bei <40 Jahren (30 % vs. 32 %, p=0,76).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43218461",
+  "journal": "BMC Med Ethics",
+  "year": "2026",
+  "author": "Sibomana O et al.",
+  "pubdate": "30.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12910-026-01628-8",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Perspektive; für Deutschland relevant bei Versorgungsungleichheit und Beratungskapazität.",
+  "title": "Afrika: Genetische Testung ist gewünscht, aber Kosten und Angst vor Stigma bremsen",
+  "sum": "Scoping Review von 16 qualitativen Studien (2010–2025) zu Einstellungen und Erfahrungen gegenüber genetischer Diagnostik und Forschungstestung in Afrika.",
+  "result": "Geringe Awareness (viele verbanden Testung nur mit Vaterschaftstests), aber breite Bereitschaft, besonders auf ärztliche Empfehlung. Barrieren: hohe Kosten auch in Forschungsssettings, ethische Sorgen, emotionale Belastung, Stigma-Angst (Auswirkungen auf Heirat, Schwangerschaft). Wunsch nach Ergebnismitteilung weit verbreitet, aber Mangel an geschulten Beratern und logistische Herausforderungen. Forscher erkannten Wichtigkeit an, nannten aber Umsetzungshindernisse.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43214122",
+  "journal": "Genet Med Open",
+  "year": "2026",
+  "author": "Powis Z et al.",
+  "pubdate": "23.10.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.gimo.2026.104508",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "USA (Quest Diagnostics); inhaltlich auf deutsches Beratungssystem übertragbar, nicht Kostenrahmen.",
+  "title": "Alzheimer-Genetische Beratung: Blut-Biomarker und APOE-Genotyping in der neuen Ära",
+  "sum": "Professionelle Übersichtsarbeit für genetische Berater zur Neuausrichtung auf klinische Merkmale, Genetik, Blutbiomarker (phosphorylierte Tau-Isoformen) und APOE-Genotyping in Kontext von Krankheitsmodifizierenden Therapien und neu verfügbaren Diagnostika.",
+  "result": "Kernmessage: Genetische Berater müssen APOE-Genotype und Biomarker-Profile in diversen Populationen interpretieren (Early-Onset, Down-Syndrom, uneindeutige Familiengeschichte). Blutbasierte Assays haben klinische Utility; ethische Überlegungen zu Zufallsbefunden und inkompletter Penetranz bleiben zentral. Rasch evolution landscape erfordert Neu-Training.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43206718",
+  "journal": "BMC Cardiovasc Disord",
+  "year": "2026",
+  "author": "Brockmeyer M et al.",
+  "pubdate": "16.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12872-026-07170-0",
+  "pubtype": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Kohorten-Daten sind nicht enthalten; Befund gilt aber krankheitsübergreifend.",
+  "title": "Lipidsenker zeigen begrenzte Präzisionsmedizin-Potenziale in der Prävention",
+  "sum": "Meta-Regressionsanalyse von 42 randomisierten Studien mit 86.361 Teilnehmern zur Frage, ob LDL-Cholesterin-senkende Therapien durch Vorhersagemarkern präzisioniert werden können.",
+  "result": "Behandlungsansprechvariabilität war klein (adjustierte Differenz log(SD) 0,109; 95%-KI 0,008–0,210), was ein eher begrenztes Präzisionsmedizin-Potenzial anzeigt. Mögliche Prädiktoren waren jüngeres Alter, weibliches Geschlecht und Primärprävention. Die Autoren betonen selbst die geringe Größe dieses Potenzials.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43199235",
+  "journal": "Zhonghua Yi Xue Za Zhi",
+  "year": "2026",
+  "author": "Neurology Group, Pediatrics Society, Chinese Medical Association et al.",
+  "pubdate": "22.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.3760/cma.j.cn112137-20260529-01413",
+  "pubtype": [
+   "Consensus Statement",
+   "Journal Article",
+   "English Abstract"
+  ],
+  "errata": [],
+  "transfer": "China-Kontext; illustriert Governance-Modell für Gentherapie bei Seltenen Erkrankungen.",
+  "title": "China: Konsens zu Gentherapie der spinalen Muskelatrophie – Timing, Selektion, Monitoring",
+  "sum": "Multidisziplinär erarbeitete Expertenkonsensus aus China (13 Institutionen, Neurologie, Pädiatrie, Pharmakologie, Genetik) zu standardisierter klinischer Anwendung von Gentherapie bei SMA, mit 23 Empfehlungen zu 10 Kernfragen.",
+  "result": "Zentrale Empfehlungen adressieren: optimales Behandlungstiming, Patientenselektion, Vorbehandlungs-Assessment, Behandlungsstrategien, Sicherheits-Monitoring und Langzeit-Follow-up, Effektivitätsmessung. Bisher keine SMA-Gentherapie in China zugelassen; Konsens soll Standardisierung und Homogenität klinischer Entscheidungen fördern und Medikamentenentwicklung leiten.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43221879",
   "journal": "Regen Med",
   "year": "2026",

@@ -2419,89 +2419,79 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "22. Dez. 2026, 05:28 Uhr";
+const SNAP_DATE = "23. Dez. 2026, 05:02 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Regen Med", year:"2026", pmid:"43221879",
-    author:"Antinao Diaz J et al.", pubdate:"21.12.2026",
-    added:"21.12.2026", doi:"10.1080/17460751.2026.2782185",
+    journal:"Zhonghua Yi Xue Za Zhi", year:"2026", pmid:"43199235",
+    author:"Neurology Group, Pediatrics Society, Chinese Medical Association et al.", pubdate:"22.12.2026",
+    added:"16.12.2026", doi:"10.3760/cma.j.cn112137-20260529-01413",
+    pubtype:["Consensus Statement", "Journal Article", "English Abstract"], errata:[],
+    title:"China: Konsens zu Gentherapie der spinalen Muskelatrophie – Timing, Selektion, Monitoring",
+    sum:"Multidisziplinär erarbeitete Expertenkonsensus aus China (13 Institutionen, Neurologie, Pädiatrie, Pharmakologie, Genetik) zu standardisierter klinischer Anwendung von Gentherapie bei SMA, mit 23 Empfehlungen zu 10 Kernfragen.",
+    result:"Zentrale Empfehlungen adressieren: optimales Behandlungstiming, Patientenselektion, Vorbehandlungs-Assessment, Behandlungsstrategien, Sicherheits-Monitoring und Langzeit-Follow-up, Effektivitätsmessung. Bisher keine SMA-Gentherapie in China zugelassen; Konsens soll Standardisierung und Homogenität klinischer Entscheidungen fördern und Medikamentenentwicklung leiten.",
+    transfer:"China-Kontext; illustriert Governance-Modell für Gentherapie bei Seltenen Erkrankungen."
+  },
+  {
+    journal:"BMC Cardiovasc Disord", year:"2026", pmid:"43206718",
+    author:"Brockmeyer M et al.", pubdate:"16.12.2026",
+    added:"17.12.2026", doi:"10.1186/s12872-026-07170-0",
+    pubtype:["Journal Article", "Meta-Analysis", "Systematic Review"], errata:[],
+    title:"Lipidsenker zeigen begrenzte Präzisionsmedizin-Potenziale in der Prävention",
+    sum:"Meta-Regressionsanalyse von 42 randomisierten Studien mit 86.361 Teilnehmern zur Frage, ob LDL-Cholesterin-senkende Therapien durch Vorhersagemarkern präzisioniert werden können.",
+    result:"Behandlungsansprechvariabilität war klein (adjustierte Differenz log(SD) 0,109; 95%-KI 0,008–0,210), was ein eher begrenztes Präzisionsmedizin-Potenzial anzeigt. Mögliche Prädiktoren waren jüngeres Alter, weibliches Geschlecht und Primärprävention. Die Autoren betonen selbst die geringe Größe dieses Potenzials.",
+    transfer:"Deutsche Kohorten-Daten sind nicht enthalten; Befund gilt aber krankheitsübergreifend."
+  },
+  {
+    journal:"Genet Med Open", year:"2026", pmid:"43225175",
+    author:"Kiamanesh O et al.", pubdate:"11.11.2026",
+    added:"22.12.2026", doi:"10.1016/j.gimo.2026.104519",
     pubtype:["Journal Article"], errata:[],
-    title:"Gentherapien bei pädiatrischen Epilepsien: ASO zorevunersen und AAV9-ETX101 in klinischer Entwicklung",
-    sum:"Narratives Review über Fortschritte bei genetischen Therapieplattformen (AAV, Antisense-Oligonukleotide, RNA-Editing, Genom-Editing) für pädiatrische genetische Epilepsien, mit Fokus auf klinische Entwicklung.",
-    result:"Dravet-Syndrom zeigt die fortgeschrittenste Entwicklung: SCN1A-targeting ASO zorevunersen und AAV9-basierte Gen-Regulations-Therapie ETX101 befinden sich in klinischer Entwicklung. Programme für GNAO1 und SLC13A5-bezogene Störungen erweitern die Landschaft. Personalisierte n-of-1-Ansätze bieten Optionen für ultra-seltene Störungen. Weitere klinische Validierung erforderlich.",
-    transfer:"Internationale Entwicklung; Plattformen relevant für deutsche Zentren für Seltene Erkrankungen, aber noch keine Zulassungen."
+    title:"Video-Beratung erreicht informierte Entscheidung bei kardiologischer Gentestung in 73,5 %",
+    sum:"Querschnittserhebung bei 136 Patienten, die Kardiologen-geleitete Gentestung mit 5-minütiger Videoeducation erhielten, zur Messung informierter Entscheidungsfindung nach Multidimensional-Measure-Framework.",
+    result:"100/136 (73,5 %; 95%-KI 65,3–80,7 %) erfüllten Kriterien für informierte Entscheidung. Wissen war limitierender Faktor: 91,7 % der Ausfälle waren auf unzureichendes Wissen zurückzuführen, speziell zu negativen Ergebnissen, Kindesonset und plötzlichem Herztod. Weiße Ethnizität war assoziiert mit informierter Entscheidung (OR 2,83), Bildung nicht (OR 0,95).",
+    transfer:"Kanada (Alberta) mit ähnlichem Versicherungssystem; Video-Länge und Themenschwerpunkte adaptierbar."
   },
   {
-    journal:"J Genet Couns", year:"2026", pmid:"43213321",
-    author:"Cheng PTM et al.", pubdate:"Dez. 2026",
-    added:"19.12.2026", doi:"10.1002/jgc4.70346",
+    journal:"Genet Med Open", year:"2026", pmid:"43214122",
+    author:"Powis Z et al.", pubdate:"23.10.2026",
+    added:"19.12.2026", doi:"10.1016/j.gimo.2026.104508",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Alzheimer-Genetische Beratung: Blut-Biomarker und APOE-Genotyping in der neuen Ära",
+    sum:"Professionelle Übersichtsarbeit für genetische Berater zur Neuausrichtung auf klinische Merkmale, Genetik, Blutbiomarker (phosphorylierte Tau-Isoformen) und APOE-Genotyping in Kontext von Krankheitsmodifizierenden Therapien und neu verfügbaren Diagnostika.",
+    result:"Kernmessage: Genetische Berater müssen APOE-Genotype und Biomarker-Profile in diversen Populationen interpretieren (Early-Onset, Down-Syndrom, uneindeutige Familiengeschichte). Blutbasierte Assays haben klinische Utility; ethische Überlegungen zu Zufallsbefunden und inkompletter Penetranz bleiben zentral. Rasch evolution landscape erfordert Neu-Training.",
+    transfer:"USA (Quest Diagnostics); inhaltlich auf deutsches Beratungssystem übertragbar, nicht Kostenrahmen."
+  },
+  {
+    journal:"BMC Med Ethics", year:"2026", pmid:"43218461",
+    author:"Sibomana O et al.", pubdate:"30.09.2026",
+    added:"20.12.2026", doi:"10.1186/s12910-026-01628-8",
+    pubtype:["Journal Article", "Scoping Review"], errata:[],
+    title:"Afrika: Genetische Testung ist gewünscht, aber Kosten und Angst vor Stigma bremsen",
+    sum:"Scoping Review von 16 qualitativen Studien (2010–2025) zu Einstellungen und Erfahrungen gegenüber genetischer Diagnostik und Forschungstestung in Afrika.",
+    result:"Geringe Awareness (viele verbanden Testung nur mit Vaterschaftstests), aber breite Bereitschaft, besonders auf ärztliche Empfehlung. Barrieren: hohe Kosten auch in Forschungsssettings, ethische Sorgen, emotionale Belastung, Stigma-Angst (Auswirkungen auf Heirat, Schwangerschaft). Wunsch nach Ergebnismitteilung weit verbreitet, aber Mangel an geschulten Beratern und logistische Herausforderungen. Forscher erkannten Wichtigkeit an, nannten aber Umsetzungshindernisse.",
+    transfer:"Internationale Perspektive; für Deutschland relevant bei Versorgungsungleichheit und Beratungskapazität."
+  },
+  {
+    journal:"BMC Neurol", year:"2026", pmid:"43224229",
+    author:"Kim JA et al.", pubdate:"05.09.2026",
+    added:"21.12.2026", doi:"10.1186/s12883-026-05294-6",
     pubtype:["Journal Article"], errata:[],
-    title:"Parent-of-Origin-Analyse würde bei 188 Verwandten die Risikostratifizierung klären",
-    sum:"Explorative Studie zur Anwendbarkeit einer neuen Technologie (POAga) zur Bestimmung der Vererbungslinie bei hereditärem Pankreaskarzinom und deren Potential für verbessertes Kaskadenscreening in Familien.",
-    result:"Bei 100 konsekutiven Probanden (März 2014–Dezember 2023) betrugen die realen Kaskadenscreening-Raten anfangs niedrig; 9 von 13 kontaktierten Probanden lieferten Blutprobe. POAga-Analyse würde die Risikoschutzung für mindestens 188 Verwandte unmittelbar verfeinern und Kaskadenscreening-Effektivität verbessern.",
-    transfer:"Kanada, Versorgungsforschung mit Registerdaten; Methode übertragbar auf deutsche Zentren für Seltene Erkrankungen."
-  },
-  {
-    journal:"Schizophr Bull", year:"2026", pmid:"43217711",
-    author:"Chen X et al.", pubdate:"27.10.2026",
-    added:"20.12.2026", doi:"10.1093/schbul/sbag112",
-    pubtype:["Journal Article"], errata:[],
-    title:"Ultra-seltene Schizophreniegene: niedrigere Schulabschlüsse und frühere Krankheitsmanifestation",
-    sum:"Analyse von 1.258 SCHEMA32-Träger in UK Biobank und 24 in UCL-Schizophreniekohort, um Auswirkungen ultra-seltener Varianten auf kognitive Funktion, Bildungsergebnisse und klinische Outcomes zu untersuchen.",
-    result:"SCHEMA32- und SCHEMA10-Träger zeigten signifikant geringere Quote für Qualifikationen über Secondary Education (p&lt;0,001, Padj=0,001), erhöhtes Armutsrisiko (p&lt;0,001, Padj&lt;0,001) und vermehrte psychische Diagnosen (p=0,004, Padj=0,008). UCL-Träger erhielten Clozapin nahezu doppelt so häufig wie berichtet für therapieresistente Schizophrenie, mit tendenziell früherem Erkrankungsbeginn (nicht signifikant).",
-    transfer:"UK Biobank und klinische Kohorten, Erkenntnisse auf deutschsprachige Versorgung teilweise übertragbar."
-  },
-  {
-    journal:"BMC Med", year:"2026", pmid:"43218482",
-    author:"Bylstra Y et al.", pubdate:"07.10.2026",
-    added:"20.12.2026", doi:"10.1186/s12916-026-05286-w",
-    pubtype:["Journal Article"], errata:[],
-    title:"Trägerscheening für Seltene Erkrankungen in Singapur: 60% Uptake, 1,0% erhöhtes Risiko",
-    sum:"Implementierung eines landesweiten Trägerscheening-Programms mit 112-Gen-Panel für populationsspezifische Erbkrankheiten in Singapur mit Fokus auf kulturell angepasste Kommunikation und Stakeholder-Engagement.",
-    result:"Von 1.619 registrierten Paaren nahmen 60% teil; bei 550 auswertbaren Paaren wurden 6 Paare (1,0%) mit erhöhtem Risiko identifiziert. 59% der befragten Bevölkerung (n=1.002) zeigten hohes Interesse, aber Bewusstsein und Teilnahmebereitschaft unterschieden sich nach ethnischer Herkunft und Religion. 113 befragte Fachpersonen bestätigten mangelndes Vertrauen und begrenzte Ressourcen für die Umsetzung.",
-    transfer:"Singapur, vergleichbare Gesundheitsstruktur, aber kulturelle Besonderheiten erfordern Anpassung der deutschen Praxis."
-  },
-  {
-    journal:"Orphanet J Rare Dis", year:"2026", pmid:"43218505",
-    author:"Gallán Farina IL et al.", pubdate:"01.10.2026",
-    added:"20.12.2026", doi:"10.1186/s13023-026-04429-9",
-    pubtype:["Journal Article", "Case Reports", "Letter", "Review"], errata:[],
-    title:"MIEF2-Variante erweitert Spektrum von COXPD49: zwei weitere Fälle mit neurologischer Beteiligung",
-    sum:"Fallbericht der zweiten und dritten dokumentierten Fälle einer ultra-seltenen mitochondrialen Erkrankung (COXPD49) mit MIEF2-Mutation bei zwei Geschwistern aus nicht-konsanguiner Familie.",
-    result:"Bestätigung der Pathogenität des MIEF2-Gens und Erweiterung des klinischen Spektrums von isolierter Muskelbeteiligung auf schwerwiegende neurologische Komponenten. Die Fälle unterstreichen die Bedeutung genetischer Diagnostik für ultra-seltene Erkrankungen mit großer klinischer Heterogenität.",
-    transfer:"Fallserie mit 2 Patienten, Europa; genetische Diagnostik gilt international, aber Versorgung Betroffener hängt von Zentrumsstruktur ab."
-  },
-  {
-    journal:"Genome Med", year:"2026", pmid:"43218561",
-    author:"McEwen AE et al.", pubdate:"29.09.2026",
-    added:"20.12.2026", doi:"10.1186/s13073-026-01782-z",
-    pubtype:["Journal Article"], errata:[],
-    title:"MaveMD: 476.076 Varianten-Effektmessungen für 75% der Variants of Uncertain Significance",
-    sum:"Entwicklung und Validierung einer klinischen Datenbankschnittstelle, die kalibrierten funktionellen Effektmessungen (MAVE) für Varianten mit unklarer Signifikanz integriert und exportierbar macht.",
-    result:"MaveMD enthält 476.076 Varianten-Effektmessungen über 39 Krankheitsgene und ermöglicht Klassifizierung von 75% der VUS. Die Datenbank unterstützt klinische Implementierung durch intuitive Visualisierung, Integration mit etablierten Ressourcen und Export klinisch relevanter Evidenz.",
-    transfer:"USA/Australien, aber Datenbankressource ist international übertragbar und unterstützt Diagnostik weltweit."
-  },
-  {
-    journal:"BMC Neurol", year:"2026", pmid:"43193942",
-    author:"Ghosh Galvelis K et al.", pubdate:"26.09.2026",
-    added:"15.12.2026", doi:"10.1186/s12883-026-05426-y",
-    pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"Parkinson-Genetik weltweit: 32.000 Patienten mit kostenlosem Gentest und genetischer Beratung",
-    sum:"Internationale beobachtende Studie, in der Menschen mit Morbus Parkinson kostenlos genetisches Screening und Beratung mit Ergebnisrückgabe erhalten, um Präzisionsmedizin-Studien zu beschleunigen und Genomdaten offen zu teilen.",
-    result:"Seit Gründung 2019 über 32.000 Patienten in 10 Ländern (Nord-, Zentral-, Südamerika, Karibik, Israel) eingeschrieben (März 2026). Sieben Gene in Primärpanel, optionale Zusatzpanels. Fleksible Studienstruktur mit Telemedizin-Option. Zentrale Säule: offene Genomdatenteilung mit ASAP-GP2 zur Forschungsförderung. Implementierung skaliert mit Fokus auf Equity und Zugänglichkeit.",
-    transfer:"International implementiert, Modell für Deutschland relevant als Template für große genetische Screening-Studien bei Seltenen Erkrankungen."
+    title:"Altersabhängiges klinisches Gewicht von VUS bei ALS: Panel-Erweiterung hilft älteren Patienten",
+    sum:"Retrospektive Auswertung genetischer Testdaten von 379 ALS-Patienten (2018–2023) mit zwei Panels (26 bzw. 44 Gene) zur Klärung der klinischen Bedeutung von Varianten unsicherer Signifikanz (VUS) nach Alter.",
+    result:"16 P/LP-Varianten, 135 VUS identifiziert. P/LP-Raten vergleichbar (~4%), VUS-Rate mit 44-Gen-Panel doppelt so hoch. Hochwahrscheinliche VUS klinisch actionabel hauptsächlich bei Onset &lt;40 Jahren; deren Anteil nahm mit Alter ab. 44-Gen-Panel erhöhte Detektion klinisch actionabler Varianten bei Onset &gt;40 Jahren von 11 % auf 22 % (p=0,01), nicht bei &lt;40 Jahren (30 % vs. 32 %, p=0,76).",
+    transfer:"Korea-Kohorte; Stratifizierung nach Erkrankungsalter auf deutsches Gesundheitswesen übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "21.12.2026";
+const RADAR_STAND = "22.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#genom";
 const RADAR_EIGENES = 19;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2515,7 +2505,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "22.12.2026";
+const NEWS_STAND = "23.12.2026";
 const NEWS = [
   {titel:"Erbliche Krebsrisiken und Liquid Biopsy: Med Uni Graz zur Männergesundheit", datum:"2026-11-03", url:"https://www.monitor-versorgungsforschung.de/news/erbliche-krebsrisiken-und-liquid-biopsy-med-uni-graz-zur-maennergesundheit/"},
   {titel:"Versorgung von Frauen mit Seltenen Erkrankungen: Chiesi-Fachdialog", datum:"2026-10-26", url:"https://www.monitor-versorgungsforschung.de/news/versorgung-von-frauen-mit-seltenen-erkrankungen-chiesi-fachdialog/"},
