@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43231510",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Cesnakova L et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.2196/99599",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "International, qualitative Evidenz zu Patientenprioritäten ist systemübergreifend anwendbar",
+  "title": "Digitale Outcome-Standards für pädiatrische Seltene Erkrankungen: Delphi-Konsens zu funktionaler Unabhängigkeit und Lebensqualität",
+  "sum": "Scoping Review von 123 Quellen zu 73 Seltenen Erkrankungen plus modifizierte Delphi-Befragung mit 29 Multiprofessionellen zur Priorisierung digitaler Outcommaße: Harmonisierung krankenheitsübergreifender Messinstrumente.",
+  "result": "Aus 1.335 Patientenzitaten wurden Cross-cutting Themes identifiziert: Bewegung/motorische Funktion, Kommunikation/Kognition, Verhalten/psychische Funktion, Anfallslast. Delphi-Konsens stützte digitale Domänen: Mobilität/Gang, Oberlimben, Ernährung/Unabhängigkeit, Sprache, Kognition, Schlaf, Anfallslast. Modular-anpassbarer Open-Source-Rahmen entwickelt.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229336",
+  "journal": "Hum Genomics",
+  "year": "2026",
+  "author": "Gruden Š et al.",
+  "pubdate": "04.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s40246-026-01051-5",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Europa, vergleichbare nationale Gesundheitssysteme und regulatorische Anforderungen",
+  "title": "Europäische Genomik-Initiativen: nationale und koordinierte Ansätze für Versorgungsintegration",
+  "sum": "Systematische Übersicht über nationale und europäische Sequenzierungs­initiativen und ihre Versorgungsintegration: Unterschiede in Zielen, Infrastruktur, Governance, Finanzierung und klinischer Umsetzung werden analysiert.",
+  "result": "Erfolgreiche Genomik-Programme erfordern nicht nur Sequenzierungskapazität, sondern Alignment von wissenschaftlichen Zielen mit repräsentativer Rekrutierung, nachhaltiger Infrastruktur, interoperablen Datensystemen und klinischen Implementierungswegen. Long-read-Sequenzierung und KI gewinnen zunehmend an Bedeutung.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43228056",
+  "journal": "Eur J Pharm Sci",
+  "year": "2026",
+  "author": "Hong C et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.ejps.2026.107756",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Regulierung, europäische Implementierungshindernisse ähnlich",
+  "title": "Individualisierte RNA-Therapeutika: regulatorische Divergenz über Jurisdiktionen, fünf Harmonisierungsprioritäten identifiziert",
+  "sum": "Systematische Analyse regulatorischer Anforderungen für N-of-1-RNA-Therapeutika (ASO, mRNA) in USA, Europa, Japan, Südkorea über 22 Parameter in 8 Domänen; 25 identifizierte Individualisierungs­programme.",
+  "result": "Nur FDA hatte spezialisierte Guidance für N-of-1-Therapeutika. Vier Parameter harmonisiert (Produktklassifizierung, Investigator-Autorisierung, Pre-Submission, beschleunigtes Sicherheitsreporting). Sieben regulatorische Lücken identifiziert. Prioritäten für Harmonisierung: dedizierte Guidance, Platform-Bewertung, beschleunigte Single-Patient-Zugangsweg, koordiniertes Follow-up, Incentives für Non-Profit-Entwicklung.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43227389",
+  "journal": "JCO Glob Oncol",
+  "year": "2026",
+  "author": "Berressem S et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1200/GO-26-00316",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, NRW-Klinikdaten zu Zentrumsstruktur und Zuweisungswegen",
+  "title": "Molekulare Tumorboards in Nordrhein-Westfalen: 79,4% der Regionen erreicht, geografische Lücken identifiziert",
+  "sum": "Auswertung von 2.522 Fällen in Molekularen Tumorboards (MTBs) an sechs zertifizierten Zentren für Personalisierte Medizin (ZPM) in NRW im Jahr 2024: geografische Erreichbarkeit und Versorgungslücken werden kartographiert.",
+  "result": "79,4% (687 von 865) aller Postleitzahlenbereiche in NRW reichten mindestens einen Fall an zertifizierte MTBs ein. 178 Postleitzahlenbereiche ohne Meldungen wurden in vier geografischen Clustern identifiziert (Ruhrgebiet, Bielefeld/Paderborn, Sauerland, Leverkusen), teilweise in Regionen mit >1.000 Krebsfällen jährlich ohne MTB-Zugang.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43223391",
+  "journal": "Drug Discov Today",
+  "year": "2026",
+  "author": "Rodríguez DF et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.drudis.2026.104884",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "USA FDA-Daten, Trend gilt für europäische Zulassungslandschaft ähnlich",
+  "title": "Waisenarzneimittel führen FDA-Zulassungen an: 123 Orphan-Drugs 2021–2025, 51% First-in-class",
+  "sum": "Analyse von 123 Waisenarzneimitteln mit FDA-Zulassung 2021–2025 zu Häufigkeit von First-in-class-Approvals, therapeutischen Modalitäten und Nutzung expedierter Regulierungswege.",
+  "result": "First-in-class-Approvals waren bei Orphan-Drugs häufiger als bei Standard-Arzneimitteln, besonders bei genetischen Erkrankungen. First-in-class-Orphan-Drugs profitierten häufiger von mindestens einem FDA-Expedierungsprogramm als Non-first-in-class-Orphan-Drugs. Waisenarzneimittel prägen gegenwärtige Arzneimittelinnovation deutlich.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43222222",
+  "journal": "JAMA Pediatr",
+  "year": "2026",
+  "author": "Elefant N et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1001/jamapediatrics.2026.6253",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Prinzip der Exom-gestützten Pharmakogemomik in Pädiatrie übertragbar",
+  "title": "Pharmakogemomische Arzneimittel bei kritisch erkrankten Kindern: Exom-gestützte Phänotypisierung zur Prädiktion von Arzneimittelrisiken",
+  "sum": "Cross-sektionale Studie zur Häufigkeit von Medikamenten mit etablierten pharmakogemomischen Handlungsempfehlungen bei kritisch erkrankten Kindern an einem Zentrum; Exom-Varianten für pharmakogemomische Phänotypisierung.",
+  "result": "Viele kritisch kranke Kinder erhalten Arzneimittel mit etablierten pharmakogemomischen Empfehlungen. Exom-abgeleitete pharmakogemomische Phänotypen identifizieren Patienten mit erhöhtem Toxizitätsrisiko und könnten klinische Entscheidungsfindung unterstützen. Konkrete Fallzahlen im Abstract nicht genannt.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43225175",
   "journal": "Genet Med Open",
   "year": "2026",
