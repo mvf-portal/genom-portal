@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43238444",
+  "journal": "Int J Neonatal Screen",
+  "year": "2026",
+  "author": "Jafri L et al.",
+  "pubdate": "17.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/ijns12040118",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Pakistan, weniger ressourcenreiche Länder; Modell für Neugeborenenscreening in Schwellenländern relevant",
+  "title": "Expandiertes Neugeborenenscreening in Pakistan: 1,98% positive Ergebnisse, 0,57% Bestätigung",
+  "sum": "Pakistanische Implementierungsstudie eines erweiterten Neugeborenenscreenings für angeborene Stoffwechselstörungen an der Aga Khan University Hospital mit Validierung einer LC-MS/MS-Methode und Kapazitätsaufbau.",
+  "result": "17 445 Neugeborene gescreent (Programmlauf bis Juni 2026), 346 (1,98%) positive Screening-Ergebnisse, in Bestätigungstests wurden Stoffwechselstörungen in 2 Neugeborenen identifiziert (positive prädiktive Wert 0,57% unter Screen-Positiven). Mittlere Laborbearbeitungszeit 48–72 Stunden.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43238440",
+  "journal": "Int J Neonatal Screen",
+  "year": "2026",
+  "author": "Malbos M et al.",
+  "pubdate": "09.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/ijns12040114",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, vergleichbare europäische Versorgungsstruktur und Dokumentation",
+  "title": "Genomsequenzierung bei Neugeborenen auf Intensivstation: 65% diagnostische Ausbeute über 6 Jahre",
+  "sum": "Prospektive französische Kohortenstudie mit 92 Neugeborenen/Säuglingen auf Intensivstationen, die einer beschleunigten Genomsequenzierung unterzogen wurden mit Reanalyse über bis zu 6 Jahre Follow-up.",
+  "result": "Die initiale beschleunigte Genomsequenzierung identifizierte eine Diagnose in 50% (46/92), mit angepasstem Management in 50% dieser Fälle (23/46). Nach Follow-up stieg die Quote auf 62% (57/92), durch Reanalyse und weitere Techniken auf 65% (60/92; 55/60 durch Genomsequenzierung). Kein erhöhtes Risiko für verpasste Diagnosen gegenüber klassischen Settings.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43238434",
+  "journal": "Int J Neonatal Screen",
+  "year": "2026",
+  "author": "Bzdok J et al.",
+  "pubdate": "25.11.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/ijns12040108",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, etabliertes Neugeborenenscreening mit verfügbaren DNA-Eluaten",
+  "title": "Hochmultiplex-Mutationstests für Metachromatische Leukodystrophie im Neugeborenenscreening: 92% Sensitivität",
+  "sum": "Deutsche Konzeptstudie zur Etablierung eines DNA-basierten Screeningverfahrens (HMMT) für die metachromatische Leukodystrophie mittels Multiplex-Allel-spezifischer Amplifikation von 13 häufigen ARSA-Varianten in Bluttrockenflecken.",
+  "result": "HMMT zeigte modelliert eine Sensitivität von ca. 92% für europäische MLD-Varianten. Retrospektive Testung von 3078 Bluttrockenflecken identifizierte Varianten in 9 Proben (0,3%), bestätigt durch Allel-spezifische Differenzierung und NGS. Als erste Screening-Stufe geeignet, wenn biochemisches Screening nicht umsetzbar.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43237228",
+  "journal": "Genet Med",
+  "year": "2026",
+  "author": "Carrasco E et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.gim.2026.102852",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, europäische Strukturen; Modell für deutschsprachige Zentren anwendbar",
+  "title": "Konsensus für Krebsprädispositionsgene im Neugeborenenscreening: RB1 und WT1 befürwortet",
+  "sum": "Spanisches CANGUR-Projekt mit 46 multidisziplinären Experten, das mittels zwei Delphi-Runden einen Konsens zur Aufnahme pädiatrischer Krebsprädispositionsgene ins Neugeborenenscreening entwickelt.",
+  "result": "RB1 erreichte höchsten Konsens (≥91%). Starker Konsens auch für WT1. Moderate Zustimmung (50–79%) für SUFU, bialleles FANCA und hochrisiko-RET-Varianten. CANGUR-Roadmap wird Grundlage für künftige Pilot-Machbarkeitsstudien.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235361",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Ji D et al.",
+  "pubdate": "09.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12889-026-29790-z",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "China, andere Versorgungsstruktur; Epidemiologie Seltener Erkrankungen und Kostenentwicklung prinzipiell übertragbar",
+  "title": "Steigende Lastkurve Seltener Erkrankungen im Krankenhaus: Von 0,38% aller Fälle, höchste Kosten bei perinatalen Erkrankungen",
+  "sum": "Chinesische retrospektive Beobachtungsstudie von Seltenen-Erkrankungen-Patienten an Universitätskrankenhaus Henan 2018–2025 mit 3496 Fällen mittels ICD-10-Kodierung der nationalen Kataloge.",
+  "result": "3496 Fälle Seltener Erkrankungen (0,38% aller Hospitalisierungen), 55,6% männlich, Durchschnittsalter 49,56 ± 24,52 Jahre. Fälle stiegen jährlich bis 2025 auf 1098 (31,4%). Häufigste: Nervensystemerkrankungen (29,1%), Atemwegserkrankungen (21,4%), idiopathische Lungenfibrose (21,3%). Höchste durchschnittliche Gesamthospitalisierungskosten für perinatale Erkrankungen (35 800 ± 26 037 CNY), Tumor-bedingte auch sehr hoch (20 353 ± 19 955 CNY). ARIMA-Modelle zeigen anhaltenden Aufwärtstrend.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235238",
+  "journal": "Hum Genomics",
+  "year": "2026",
+  "author": "Yuan P et al.",
+  "pubdate": "06.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s40246-026-01054-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, unterschiedliches System; Ertrag-Daten auf vergleichbare Populationen übertragbar",
+  "title": "NGS-Neugeborenenscreening: 2,2% zusätzliche Detektion rare genetischer Erkrankungen",
+  "sum": "Chinesische prospektive Kohortenstudie mit 1125 Neugeborenen, die parallel konventionelles und NGS-basiertes Neugeborenenscreening (NBSure-Panel mit 358 Genen/411 Erkrankungen) erhielten mit klinischem Follow-up.",
+  "result": "Konventionelles Screening identifizierte 4 positive Fälle, NGS 29, ein zusätzlicher Ertrag von 2,2% (25/1125; 95%-KI 1,4–3,1%). 15 mit SNV/InDels, 14 mit CNV. Bei 72,4% (21/29) verfolgbar entwickelten 4 Neugeborene klinische Manifestationen, 2 molekular bestätigt. NGS bot zusätzlichen Wert für familiale Risikoeinschätzung und genetische Beratung.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43231510",
   "journal": "J Med Internet Res",
   "year": "2026",
