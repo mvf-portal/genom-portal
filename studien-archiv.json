@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43241289",
+  "journal": "Expert Opin Drug Metab Toxicol",
+  "year": "2026",
+  "author": "Ranasinghe P et al.",
+  "pubdate": "24.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1080/17425255.2026.2784020",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Globale Perspektive; Migration und genetische Vermischung machen Befunde auch für Deutschland relevant",
+  "title": "Pharmakogenetik: CYP-, TPMT-, DPYD-Varianten in Südasien unterrepräsentiert",
+  "sum": "Narrative Übersichtsarbeit zu etablierten und neuen pharmakogenetischen Varianten (CYP, VKORC1, SLCO1B1, TPMT, NUDT15, DPYD, HLA) in südasiatischen Populationen und deren globale Relevanz; Analyse der Allelefrequenz-Unterschiede und klinischen Folgen.",
+  "result": "Bestehende PGx-Evidenz, Datenbanken und Test-Panels unterrepräsentieren südasiatische genetische Vielfalt erheblich. Mehrere Gen-Arzneimittel-Paare unterstützen bereits selektive Implementierung; zukünftig erforderlich: breitere Sequenzierung, funktionale Validierung, prospektive Implementierungsstudien, erschwingliche klinische Entscheidungshilfen.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43238442",
+  "journal": "Int J Neonatal Screen",
+  "year": "2026",
+  "author": "Crisp G et al.",
+  "pubdate": "15.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/ijns12040116",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien; vergleichbare Neugeborenenscreening-Infrastruktur, methodisch übertragbar",
+  "title": "Galaktosämie-Screening: TGAL:GALT-Ratio reduziert falsch-positive Fälle um 73%",
+  "sum": "Retrospektive Auswertung von 55 Neugeborenen mit positiven Galaktosämie-Screenings aus Queensland; Prüfung, ob ein Verhältnistest klassische von Duarte-Variante unterscheidet.",
+  "result": "Mit TGAL:GALT-Ratio (90. Perzentile) ließen sich 7 genetisch bestätigte klassische Galaktosämie-Fälle von 17 Duarte-Varianten differenzieren; Reduktion falsch-positiver Ergebnisse um etwa 73%, erwartete PPV-Verbesserung.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43238437",
+  "journal": "Int J Neonatal Screen",
+  "year": "2026",
+  "author": "Benamour M et al.",
+  "pubdate": "01.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/ijns12040111",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Vergleichbares europäisches Sozialversicherungssystem, Fachrichtlinien übertragbar",
+  "title": "Sichelzellenscreening: 1 auf 1.373 Neugeborene in Belgien detektiert",
+  "sum": "Nach Einführung universellen Neugeborenenscreenings auf Sichelzellenkrankheit (SZK) in der französischsprachigen belgischen Region wurden Inzidenz, Trägerfrequenz und geografische Verteilung über 3 Jahre dokumentiert.",
+  "result": "108 Neugeborene mit SZK (1 auf 1.373 Geburten, Inzidenz 4,56/10.000); 107 durch Screening erkannt, ein HbSS-Fall außerhalb erfasst (Fehler bei Kartenverwaltung). Trägerfrequenz HbS-Varianten: 1,48%; Fälle konzentrierten sich in großen Städten, aber nicht ausschließlich.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43238274",
+  "journal": "Am J Med Genet B Neuropsychiatr Genet",
+  "year": "2026",
+  "author": "Mundo MI et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1002/ajmg.b.70049",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA; Beratungsansprüche in Deutschland (GenDG) unterscheiden sich; Trainingsaspekte aber übertragbar",
+  "title": "Psychische Erkrankungen: Patienten bevorzugen Gespräche mit Fachkompetenz und Autonomie",
+  "sum": "Qualitative semi-strukturierte Interviews mit 12 Personen mit Depressionsgeschichte, die standardisierte PGx-Beratungsgespräche von Arzt, Apotheker und genetischem Berater beurteilten; Analyse der Wahrnehmung von Glaubwürdigkeit und Kommunikationsstil.",
+  "result": "Patienten beurteilten Fachkompetenz des Beraters und bestimmte Kommunikationspraktiken ('hochwertige Kommunikation') als entscheidend für Autonomie und Engagement. Variabilität in Gesprächsqualität hatte messbare Effekte. Patienten sollten als aktive Akteure in Entscheidungen über PGx-Tests wahrgenommen werden.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235615",
+  "journal": "Zhonghua Fu Chan Ke Za Zhi",
+  "year": "2026",
+  "author": "Huang RC et al.",
+  "pubdate": "25.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3760/cma.j.cn112141-20260910-00472",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China (Shenzhen); Schritt-für-Schritt-Ansatz methodisch auf Deutschland übertragbar",
+  "title": "CMA+Exom bei Nierenmissbildungen: 5,3% chromosomale, 20,3% genetische Befunde",
+  "sum": "Prospektive Studie mit 225 Feten mit angeborenen Nieren-/Harnwegsanomalien (CAKUT): CMA gefolgt von Exomsequenzierung bei negativen CMA-Ergebnissen; Vergleich isolierter und nicht-isolierter Fälle.",
+  "result": "CMA: 5,3% (12/225) pathogene/wahrscheinlich pathogene Kopienzahlvarianten, insgesamt 5,6% chromosomale Anomalien bei isolierter CAKUT vs. 15,2% bei nicht-isolierter (p=0,027). WES bei 64 CMA-negativen Feten: 20,3% (13/64) pathogene Varianten in PKD1, PKD2, PKHD1 u.a.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43233923",
+  "journal": "ESMO Open",
+  "year": "2026",
+  "author": "Munster PN et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1016/j.esmoop.2026.108754",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, diverse Bevölkerung; Repräsentation in Genomforschung begrenzt, Übertragbarkeit eingeschränkt",
+  "title": "Bevölkerungsweites genetisches Screening: 7,2% actionable Varianten außerhalb Leitlinien",
+  "sum": "In der San Francisco Bay Area wurden 1.000 asymptomatische Personen ohne Krebshistorie auf Keimbahnvarianten gescreent; wieviele erfüllten klinische Kriterien und trugen pathogene Varianten.",
+  "result": "72 von 1.000 Personen (7,2%) hatten klinisch actionable Befunde; 44,4% der Träger hochpenetranter Varianten hätten nach NCCN-Kriterien nicht identifiziert werden dürfen. Varianten unbekannter Signifikanz traten bei nicht-europäischen Teilnehmern häufiger auf (28,7% vs. 15,9%).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43238444",
   "journal": "Int J Neonatal Screen",
   "year": "2026",
