@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43243302",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Assamad D et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-120831",
+  "pubtype": [
+   "Journal Article",
+   "Pragmatic Clinical Trial",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Kanada mit englischsprachigen Standards; Genomic-Health-Services-Praxis in Ontario, begrenzt übertragbar auf deutsches Versicherungssystem mit Beratungspflicht.",
+  "title": "Digitale Plattform für genetisches Screening in Onkologie: kanadische RCT zu Belastung und Wissensgewinn",
+  "sum": "Pragmatische RCT testet, ob die digitale Plattform GA-Mainstream Stresstestbelastung und Wissensstand bei Patienten mit onkologischer Anfrage auf genetische Testung verbessert, verglichen mit Standardversorgung.",
+  "result": "Geplant: ~180 englischsprachige Erwachsene in Ontario mit Anfrage zu Exomen bei Ovarial-, Pankreas-, Mamma-, Prostata- oder Gastrointestinalkarzinomen. Primärer Endpunkt: testspezifische Belastung gemessen mit MICRA-Skala (zwei Wochen nach Ergebnismitteilung). Sekundär: Wissen, Empowerment, generalisierte Belastung, Risikoperception, Lebensqualität, Verhaltensabsichten. Intervention: GA-Mainstream-Nutzung; Kontrolle: Standardcare. NCT07387263.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43243285",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Oliveira RDR et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-126068",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Luxemburg mit deutschem Advisory-Mitglied; vergleichbares europäisches Sozialversicherungssystem.",
+  "title": "Integriertes Diagnose-Modell für Seltene Erkrankungen bei Kindern: Luxemburg testet koordinierte Pfade",
+  "sum": "Multinationale Studie entwickelt ein Modell für bessere diagnostische Versorgung von Kindern mit undiagnostizierten Seltenen Erkrankungen, integriert dabei Patientenerfahrungen und ärztliche Expertise.",
+  "result": "Phase 1 (Scoping Review): November 2024 bis Dezember 2026. Phase 2 (qualitative Interviews und Fokusgruppen): Oktober 2025 bis Dezember 2026. Phase 3 (Konsensfindung mit Advisory Committee): Januar bis Juni 2027. Das Modell soll nationale Unterschiede berücksichtigen und Anforderungen bestehender Versorgungssysteme abbilden.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43243280",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Chaix C et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-123596",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich und Partnerländer europäisch; Treatable-Traits-Ansatz prinzipiell auf deutsches ICU-System übertragbar.",
+  "title": "PALETTE-Studie: Bayesianische Plattform-Studie zu personalisierten Sepsis-Therapien in Europa",
+  "sum": "Internationale adaptive Plattform-RCT testet biomarker-geführte Sepsis-Behandlung in Kind und Erwachsenen, basierend auf Identifikation definierbarer ‚treatable traits' wie Hyperinflammation, Immunsuppression, Koagulopathie und Makrophagen-Aktivierungs-ähnliches Syndrom.",
+  "result": "Multinationale Kohortenstudie mit Bayesianischer Adaptive Design und balancierten Randomisierung pro Merkmal. Co-primäre Endpunkte: Sterblichkeit und beatmungsfreie Tage an Tag 28. Plattform erlaubt prospektive Hinzunahme oder Ausschluss neuer Interventionen und Merkmaldomänen. Master-Protokoll genehmigt 24.11.2025 (ANSM, Frankreich); Regulatory/Ethik-Approvals pro Land. NCT06381661.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43233283",
+  "journal": "Sci Transl Med",
+  "year": "2026",
+  "author": "Qin X et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1126/scitranslmed.aeb6273",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Proof-of-Concept; bislang Tiermodelle; unzureichend für klinische Aussage zur Übertragbarkeit.",
+  "title": "Orale Kontrolle von Gen- und CAR-T-Therapien durch nicht-kanonische Aminosäure möglich",
+  "sum": "Experimentelle Entwicklung eines humanisierten Genetic-Code-Expansion-Systems mittels mitochondrialer Translation für nicht-invasive Steuerung von Gentherapien und CAR-T-Zellen in vivo durch orale Gabe einer synthetischen Aminosäure.",
+  "result": "In Mausmodellen mit AAV-DJ-Vektoren (intraperitoneale Injektion): Orale Gabe von 2-Aminocaprylic Acid (AMOA) ermöglichte dosisabhängige Luciferase-Expression und Kontrolle über Withdrawal. Biologische Folgen: (1) Insulin-Produktion bei Typ-1-Diabetes: Nüchternblutzucker reduziert, Glukosetoleranz verbessert in 12-wöchiger Studie. (2) CAR-T-Zell-Aktivität in B-ALL-Xenograft-Modell: Tumorbürde kontrolliert. Minimale Immunogenität in humanen Zellen (PBMCs, primären T-Zellen).",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43230737",
+  "journal": "J Cachexia Sarcopenia Muscle",
+  "year": "2026",
+  "author": "Anker MS et al.",
+  "pubdate": "Dez. 2026",
+  "added": "23.12.2026",
+  "doi": "10.1002/jcsm.70465",
+  "pubtype": [
+   "Systematic Review",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "EU-Daten direkt übertragbar; Schwellwerte und Regelwerk identisch mit europäischen Bestimmungen.",
+  "title": "Krebskachexie erfüllt Kriterien für Waisenarzneimittel-Status in EU und USA",
+  "sum": "Systematische Übersicht prüft, ob Krebskachexie bei einzelnen Tumorentitäten die epidemiologischen Schwellwerte für Orphan-Disease-Status erfüllt.",
+  "result": "939.200 Patienten mit Krebskachexie in der EU und 596.100 in den USA im Jahr 2022. Pro Tumorentität liegt Prävalenz zwischen 0,4 (Melanom) und 4,1 pro 10.000 (Kolorektales Karzinom) in der EU, 0,6 bis 2,5 pro 10.000 in den USA – alle unter dem Schwellwert von 5 pro 10.000 für Waisenarzneimittel. Folgerung: Bei separater Betrachtung jeder Tumorentität wäre Orphan-Status berechtigt.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43228488",
+  "journal": "Indian J Tuberc",
+  "year": "2026",
+  "author": "Sharma S et al.",
+  "pubdate": "30.07.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.ijtb.2026.07.036",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Indien, öffentliches TB-Programm; diagnostische Standards sind international anerkannt und auf ähnlich ressourcenlimitierte Systeme übertragbar.",
+  "title": "Stool-Probe als Ergänzung zur Atemwegs-Probe bei Lungen-TB im Kindesalter: Xpert Ultra 76,5 % Sensitivität",
+  "sum": "Vergleichende Studie der diagnostischen Leistung von Xpert MTB/Rif und Xpert Ultra in Atemwegs- und Stuhlproben bei 200 Kindern mit Verdacht auf Lungentuberkulose, Referenzstandard: MGIT-Kultur.",
+  "result": "Xpert Ultra in Atemwegsproben: Sensitivität 77,5 %, Spezifität 100 %. Xpert Ultra in Stuhlproben: Sensitivität 76,5 %, Spezifität 84,7 %. Rifampicin-Resistenz detektiert: Atemwege-Xpert Ultra 92,8 % Sensitivität (13 von 14 Fällen), Stuhl-Xpert Ultra 64,2 %. Zusatznutzen Stuhlprobe besonders unter 5 Jahren und bei schwieriger Atemwegs-Probenentnahme.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43242342",
   "journal": "Genet Res (Camb)",
   "year": "2026",
