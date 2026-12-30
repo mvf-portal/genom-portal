@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43252818",
+  "journal": "Pharmacotherapy",
+  "year": "2027",
+  "author": "Peretti Q et al.",
+  "pubdate": "Jan. 2027",
+  "added": "29.12.2026",
+  "doi": "10.1002/phar.70239",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Französisches Universitätskrankenhaus, vergleichbar deutsche Versorgungsstruktur, CPIC-Standards international.",
+  "title": "Farmakogenetik-Implementierung in Klinik: Nutzungsdaten identifizieren Prioritäten",
+  "sum": "Retrospektive Analyse der Arzneimittelnutzung über 12 Monate zur Priorisierung einer Farmakogenetik-Implementierung in einem französischen Universitätskrankenhaus.",
+  "result": "Von 571 PGx-relevanten Medikamenten wurden 273 verwendet; 49 hatten CPIC-Level A/B, umfassend 68 Gen-Medikament-Paare (überwiegend CYP2D6, CYP2C19). Hämatologie zeigte höchste PGx-bezogene Nutzung pro Aufenthalt (10,6 DDD). Kombinierte Nutzungsdaten mit Actionability und Relevanz identifizierten spezifische Implementierungspriorität – Ergänzung präemptiver Tests mit zielgerichteten Interventionen für Hochrisiko-Therapien empfohlen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43252659",
+  "journal": "Front Biosci (Schol Ed)",
+  "year": "2026",
+  "author": "Fuschillo G et al.",
+  "pubdate": "13.11.2026",
+  "added": "29.12.2026",
+  "doi": "10.31083/FBS51203",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Konzeptstudie Europäischer Zentren, Mechanismus-basiert, Versorgungstauglichkeit noch zu zeigen.",
+  "title": "Liquid Biopsy bei Morbus Crohn: Zirkulierende Biomarker zur Überwachung und Therapiesteuerung",
+  "sum": "Narrativer Review zur Anwendung von Liquid Biopsy (zellfreie DNA, Exosomen, Inflammation-Marker) für nicht-invasive Krankheitsbeurteilung und personalisierte Therapie bei Morbus Crohn.",
+  "result": "Liquid Biopsy ermöglicht objektive kontinuierliche Krankheitsaktivitäts-Messung gegenüber subjektiven Endoskopie-Scores. Multi-Omics-Integration (Fragmentomik, miRNA, ccfDNA) mit Machine-Learning könnten hochspezifische, individualisierte Biomarker für Therapieresponse entwickeln – Ergebnis aber noch experimentell, keine Validierungszahlen im Abstract.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43252598",
+  "journal": "J Integr Neurosci",
+  "year": "2026",
+  "author": "Yang H et al.",
+  "pubdate": "21.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.31083/JIN49772",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Konzeptuelle Grundlage für stratifizierte Therapie, Versorgungstauglichkeit erfordert prospektive Validierung.",
+  "title": "Chronischer Schmerz und Schlafstörung: Gemeinsame Mechanismen und stratifizierte Therapie",
+  "sum": "Narrativer Review zu gemeinsamen neurobiologischen Mechanismen der Schmerz-Schlaf-Komorbidität, insbesondere Adenosin-, Melatonin- und Immunregulation, und Ansätze für präzisionsmedizinische Therapie.",
+  "result": "Bidirektionaler Schmerz-Schlaf-Zyklus über multiple Systeme (Adenosin, Melatonin/BDNF, Inflammasom-NLRP3, zirkadiane Rhythmen) vermittelbar. Vorgeschlagen: Adenosin-Modulation, Vagusstimulation, Chronotherapie zur Neuimmun-Balance – alle noch mechanistisch, keine Phase-II/III-Daten; Risikoschichtung über Kinematik und sensorische Tests skizziert.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251987",
+  "journal": "Front Immunol",
+  "year": "2026",
+  "author": "Liu X et al.",
+  "pubdate": "14.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.3389/fimmu.2026.2013930",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "NHS/USA Transfusionszentren, Implementierungshürden in kleineren deutschen Zentren erheblich.",
+  "title": "Präzisionsmedizin in Transfusionspraxis: Blutgruppen-Genotypisierung gegen Alloimmunisierung",
+  "sum": "Narrativer Review zur molekularen Blutgruppen-Genotypisierung zur Verbesserung der Transfusionssicherheit und Prävention von Alloimmunisierung insbesondere bei chronisch transfundierten Patienten (Sichelzell, Thalassämie).",
+  "result": "Molekulare DNA-Mikroarray und Next-Gen-Sequenzierung ermöglichen Auflösung von RB-Allel-Varianten und serologischen Diskrepanzen. Prädiktive Biomarker-Strategien für alloimmunisierungsrisiko identifiziert (z. B. HLA-Genotyp), aber klinische Validierung fehlt; Implementierungsbarrieren: Spendervielfalt, Inventar, unvollständige Klinische Validierung benannt.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251156",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Andersson T et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1136/openhrt-2026-004563",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schwedische Routineversorgung, vergleichbar mit deutschem Zentrumsscreening und Beratungspflicht.",
+  "title": "Familienscreening bei Hypertrophischer Kardiomyopathie: 9,1 % HCM-Quote unter Verwandten",
+  "sum": "Retrospektive Kohortenstudie zu genetischen Tests und Familienscreening bei Patienten mit hypertropher Kardiomyopathie (HCM) über 15 Jahre in einem schwedischen Zentrum.",
+  "result": "Pathogene/wahrscheinlich pathogene Varianten wurden in 33 % der Probanden identifiziert. Bei 318 verfolgten Verwandten diagnostiziert: 29 HCM-Fälle (9,1 %). Bei genotyp-positiven Personen: 19 % HCM-Quote vs. 6,4 % bei P/LP-negative Verwandten (p=0,01). Höchste diagnostische Ausbeute beim initialen Screening; begrenzter Zusatznutzen wiederholter Follow-up in P/LP-negativen Familien.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43241773",
+  "journal": "Mol Genet Genomic Med",
+  "year": "2027",
+  "author": "Ibrahim HY et al.",
+  "pubdate": "Jan. 2027",
+  "added": "25.12.2026",
+  "doi": "10.1002/mgg3.70383",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Rein experimentelle Mechanismus-Arbeiten, kein Versorgungsbezug, Gentherapie-Framework aber relevant.",
+  "title": "Down-Syndrom: XIST- und CRISPR-basierte Chromosomen-Stummschaltung in präklinischen Modellen",
+  "sum": "Narrativer Review zu experimentellen Ansätzen zur Korrektur der genetischen Basis des Down-Syndroms durch Chromosome-21-Stummschaltung (XIST) oder CRISPR-Editierung in Stammzell- und neuronalen Modellen.",
+  "result": "XIST kann Chromosom 21 epigenetisch stummschalten und Genexpression in Stamm- und Neural-Modellen normalisieren (präklinisch). CRISPR entfernt Chromosom oder moduliert Dosage-sensitive Gene (DYRK1A, APP, SOD1). Beide Ansätze zeigen nur präklinische Feasibility; keine Sicherheits- oder Wirksamkeitsdaten in lebenden Patienten. Fragen: Lieferung, Genomstabilität, Langzeitsicherheit, Ethik offen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43249163",
   "journal": "J Allergy Clin Immunol Glob",
   "year": "2026",
