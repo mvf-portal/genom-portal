@@ -72,6 +72,25 @@
   "aufgenommen": "2026-12-31"
  },
  {
+  "pmid": "43241046",
+  "journal": "Best Pract Res Clin Gastroenterol",
+  "year": "2026",
+  "author": "Mallet A et al.",
+  "pubdate": "17.05.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.bpg.2026.102114",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, Litauen – Versorgungsmodell für europäische Zentren übertragbar",
+  "title": "Gallenwegskrebs: Präzisionsonkologie ersetzt Eins-für-alle-Therapie",
+  "sum": "Systematische Übersicht zur Versorgung von Patienten mit fortgeschrittenem Gallenwegskrebs, die über die letzten zehn Jahre von unselektierten Chemotherapie-Protokollen zur molekular gesteuerten Präzisionsmedizin übergegangen ist.",
+  "result": "Gemcitabin-Cisplatin bleibt Erstlinien-Standard. Checkpoint-Inhibitoren (Durvalumab, Pembrolizumab) verbessern Langzeitüberleben über alle Subtypen. Zielgerichtete Therapien wirken bei FGFR2-Fusionen, IDH1-Mutationen, HER2-Amplifikationen, BRAF V600E, NTRK-Fusionen und KRAS G12C. Routinemäßig wird NGS (DNA und RNA) empfohlen, um actionable Mutationen zu identifizieren.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43197252",
   "journal": "Eur J Nucl Med Mol Imaging",
   "year": "2026",

@@ -2427,29 +2427,9 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "31. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "31. Dez. 2026, 05:28 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
-  {
-    journal:"Mol Genet Metab", year:"2026", pmid:"43254002",
-    author:"Husain RA et al.", pubdate:"25.12.2026",
-    added:"29.12.2026", doi:"10.1016/j.ymgme.2026.110780",
-    pubtype:["Journal Article"], errata:[],
-    title:"UQCRB-Mangel: Acht Patienten mit Gründermutation, metabolische Krisen behandelbar",
-    sum:"Fallserie von 10 Patienten mit UQCRB-Varianten (8 mit Gründermutation c.310G&gt;T) aus europäischen Zentren, charakterisiert durch Exom-/Genomsequenzierung und biochemische Analysen.",
-    result:"Acht Patienten trugen die homozygote Variante c.310G&gt;T (p.Glu104Ter), die als Gründermutation identifiziert wurde. Neonatale metabolische Dekomposition mit Laktatazidose und Hyperammonämie, später rezidivierende metabolische Krisen; diese sprachen auf symptomatische Therapie an. Neurologische Outcomes variierten, ein Patient entwickelte kavitatierende Leukenzephalopathie mit Todesfolge. Biochemische Analysen bestätigten Complex-III-Mangel und Funktionsverlust durch Trunkierungsvarianten.",
-    transfer:"Deutschsprachige Zentren beteiligt, vergleichbare klinische Strukturen für Seltene Erkrankungen"
-  },
-  {
-    journal:"Eur J Nucl Med Mol Imaging", year:"2026", pmid:"43197252",
-    author:"Singleton TA et al.", pubdate:"16.12.2026",
-    added:"16.12.2026", doi:"10.1007/s00259-026-08348-6",
-    pubtype:["Journal Article"], errata:[],
-    title:"GRPR-Theranostikum FTX-426: Erstes klinisches Ansprechen bei kastrations-resistentem Prostatakarzinom",
-    sum:"Präklinische Evaluierung eines GRPR-gezielten Theranostikums mit chemisch matched 18F/177Lu-Paar plus Fallbericht einer Einzelpatienten-Behandlung (Individueller Heilversuch nach deutschem AMG §13(2b)) mit metastasiertem kastrations-resistentem Prostatakarzinom.",
-    result:"Präklinisch: FTX-426 zeigte niedriges nanomolares GRPR-Affinität (IC50 7,1 nM, Kd 1,4 nM). [18F]FTX-426 Radiochemie &gt;97 % Reinheit, Tumorbusaufnahme 15,8±2,0 %ID/g, unter Blockade 2,3±0,4 %ID/g. [177Lu]FTX-426 Tumorbusaufnahme 10,3±1,0 %ID/g (90 min), 5,4±1,9 (24 h), 1,9±0,3 (48 h). Klinisch: First-in-human [177Lu]FTX-426 (5,56 GBq) ohne unmittelbare Nebenwirkungen, Scintigraphie zeigte Läsionen-assoziierte Retention.",
-    transfer:"Theranostik-Prinzipien deutschlandweit anwendbar, Fallbericht illustriert individualisierte Heilversuche"
-  },
   {
     journal:"Front Pharmacol", year:"2026", pmid:"43255591",
     author:"Dong Q et al.", pubdate:"15.12.2026",
@@ -2459,6 +2439,16 @@ const STUDIES = [
     sum:"Klinische Kohortenstudie mit 120 Patienten plus Monitoring-Kohort (n=18) zum Einfluss des funktionellen FCGR3A-Polymorphismus (V158/F158 Varianten) auf Rituximab-Aktivität und Therapieantwort.",
     result:"F158-assoziierter Phänotyp (TT-Genotyp) zeigte erhöhte Wahrscheinlichkeit für Rituximab-Nonresponse. Bei GG-Patienten nach 6 Monaten höhere periphere NK-Zellzahlen, niedrigere B-Zellzahlen und niedrigere anti-PLA2R-Antikörper als bei GT/TT. In vitro zeigte sich niedrigere Rituximab-induzierte Caspase-3/7-Aktivierung in Zellen mit F158-exprimierenden NK-92 Zellen versus V158. Genotyp war mit Unterschieden in CD16a-abhängiger NK-Aktivität assoziiert.",
     transfer:"Funktionelle Farmakogenetik zur Vorhersage monoklinaler Antikörper-Ansprechen, Prinzipien auf deutsches System übertragbar"
+  },
+  {
+    journal:"Mol Genet Metab", year:"2026", pmid:"43254002",
+    author:"Husain RA et al.", pubdate:"25.12.2026",
+    added:"29.12.2026", doi:"10.1016/j.ymgme.2026.110780",
+    pubtype:["Journal Article"], errata:[],
+    title:"UQCRB-Mangel: Acht Patienten mit Gründermutation, metabolische Krisen behandelbar",
+    sum:"Fallserie von 10 Patienten mit UQCRB-Varianten (8 mit Gründermutation c.310G&gt;T) aus europäischen Zentren, charakterisiert durch Exom-/Genomsequenzierung und biochemische Analysen.",
+    result:"Acht Patienten trugen die homozygote Variante c.310G&gt;T (p.Glu104Ter), die als Gründermutation identifiziert wurde. Neonatale metabolische Dekomposition mit Laktatazidose und Hyperammonämie, später rezidivierende metabolische Krisen; diese sprachen auf symptomatische Therapie an. Neurologische Outcomes variierten, ein Patient entwickelte kavitatierende Leukenzephalopathie mit Todesfolge. Biochemische Analysen bestätigten Complex-III-Mangel und Funktionsverlust durch Trunkierungsvarianten.",
+    transfer:"Deutschsprachige Zentren beteiligt, vergleichbare klinische Strukturen für Seltene Erkrankungen"
   },
   {
     journal:"Therapie", year:"2026", pmid:"43251370",
@@ -2480,20 +2470,40 @@ const STUDIES = [
     result:"Präzisions-stratifizierte Betreuung führte zu größerer MENQOL-Verbesserung (β = −0,47; p &lt; 0,001). Verbesserung bei Vasomotorsymptomen (β = −0,44), psychologischer Belastung (β = −0,39) und Schlafstörungen (β = −0,36; alle p &lt; 0,001). Risikostratifizierung reduzierte Hormontherapie-Nebenwirkungen um 62 % und erhöhte Adhärenz auf 91,2 %. Drei distinct Phänotypen mit unterschiedlichen Therapieantworten identifiziert.",
     transfer:"Stratifizierungsprinzip übertragbar, aber indonesisches Versorgungssystem anderer Ressourcenlage als Deutschland"
   },
+  {
+    journal:"Eur J Nucl Med Mol Imaging", year:"2026", pmid:"43197252",
+    author:"Singleton TA et al.", pubdate:"16.12.2026",
+    added:"16.12.2026", doi:"10.1007/s00259-026-08348-6",
+    pubtype:["Journal Article"], errata:[],
+    title:"GRPR-Theranostikum FTX-426: Erstes klinisches Ansprechen bei kastrations-resistentem Prostatakarzinom",
+    sum:"Präklinische Evaluierung eines GRPR-gezielten Theranostikums mit chemisch matched 18F/177Lu-Paar plus Fallbericht einer Einzelpatienten-Behandlung (Individueller Heilversuch nach deutschem AMG §13(2b)) mit metastasiertem kastrations-resistentem Prostatakarzinom.",
+    result:"Präklinisch: FTX-426 zeigte niedriges nanomolares GRPR-Affinität (IC50 7,1 nM, Kd 1,4 nM). [18F]FTX-426 Radiochemie &gt;97 % Reinheit, Tumorbusaufnahme 15,8±2,0 %ID/g, unter Blockade 2,3±0,4 %ID/g. [177Lu]FTX-426 Tumorbusaufnahme 10,3±1,0 %ID/g (90 min), 5,4±1,9 (24 h), 1,9±0,3 (48 h). Klinisch: First-in-human [177Lu]FTX-426 (5,56 GBq) ohne unmittelbare Nebenwirkungen, Scintigraphie zeigte Läsionen-assoziierte Retention.",
+    transfer:"Theranostik-Prinzipien deutschlandweit anwendbar, Fallbericht illustriert individualisierte Heilversuche"
+  },
+  {
+    journal:"Best Pract Res Clin Gastroenterol", year:"2026", pmid:"43241046",
+    author:"Mallet A et al.", pubdate:"17.05.2026",
+    added:"24.12.2026", doi:"10.1016/j.bpg.2026.102114",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Gallenwegskrebs: Präzisionsonkologie ersetzt Eins-für-alle-Therapie",
+    sum:"Systematische Übersicht zur Versorgung von Patienten mit fortgeschrittenem Gallenwegskrebs, die über die letzten zehn Jahre von unselektierten Chemotherapie-Protokollen zur molekular gesteuerten Präzisionsmedizin übergegangen ist.",
+    result:"Gemcitabin-Cisplatin bleibt Erstlinien-Standard. Checkpoint-Inhibitoren (Durvalumab, Pembrolizumab) verbessern Langzeitüberleben über alle Subtypen. Zielgerichtete Therapien wirken bei FGFR2-Fusionen, IDH1-Mutationen, HER2-Amplifikationen, BRAF V600E, NTRK-Fusionen und KRAS G12C. Routinemäßig wird NGS (DNA und RNA) empfohlen, um actionable Mutationen zu identifizieren.",
+    transfer:"Frankreich, Litauen – Versorgungsmodell für europäische Zentren übertragbar"
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "28.12.2026";
+const RADAR_STAND = "31.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#genom";
 const RADAR_EIGENES = 19;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-29", "2027-02-11"], ["2027-01-14"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-03-05"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26", "2027-01-08"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], [], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-11", "2027-01-29"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-01", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "30.12.2026";
+const ZUL_STAND = "31.12.2026";
 const ZUL_EIGENE = 18;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 5;
