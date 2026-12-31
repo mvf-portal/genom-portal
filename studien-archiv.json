@@ -1,5 +1,95 @@
 [
  {
+  "pmid": "43255591",
+  "journal": "Front Pharmacol",
+  "year": "2026",
+  "author": "Dong Q et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fphar.2026.1997566",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Funktionelle Farmakogenetik zur Vorhersage monoklinaler Antikörper-Ansprechen, Prinzipien auf deutsches System übertragbar",
+  "title": "FCGR3A rs396991 steuert Rituximab-Ansprechen bei membranöser Nephropathie",
+  "sum": "Klinische Kohortenstudie mit 120 Patienten plus Monitoring-Kohort (n=18) zum Einfluss des funktionellen FCGR3A-Polymorphismus (V158/F158 Varianten) auf Rituximab-Aktivität und Therapieantwort.",
+  "result": "F158-assoziierter Phänotyp (TT-Genotyp) zeigte erhöhte Wahrscheinlichkeit für Rituximab-Nonresponse. Bei GG-Patienten nach 6 Monaten höhere periphere NK-Zellzahlen, niedrigere B-Zellzahlen und niedrigere anti-PLA2R-Antikörper als bei GT/TT. In vitro zeigte sich niedrigere Rituximab-induzierte Caspase-3/7-Aktivierung in Zellen mit F158-exprimierenden NK-92 Zellen versus V158. Genotyp war mit Unterschieden in CD16a-abhängiger NK-Aktivität assoziiert.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254002",
+  "journal": "Mol Genet Metab",
+  "year": "2026",
+  "author": "Husain RA et al.",
+  "pubdate": "25.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1016/j.ymgme.2026.110780",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschsprachige Zentren beteiligt, vergleichbare klinische Strukturen für Seltene Erkrankungen",
+  "title": "UQCRB-Mangel: Acht Patienten mit Gründermutation, metabolische Krisen behandelbar",
+  "sum": "Fallserie von 10 Patienten mit UQCRB-Varianten (8 mit Gründermutation c.310G>T) aus europäischen Zentren, charakterisiert durch Exom-/Genomsequenzierung und biochemische Analysen.",
+  "result": "Acht Patienten trugen die homozygote Variante c.310G>T (p.Glu104Ter), die als Gründermutation identifiziert wurde. Neonatale metabolische Dekomposition mit Laktatazidose und Hyperammonämie, später rezidivierende metabolische Krisen; diese sprachen auf symptomatische Therapie an. Neurologische Outcomes variierten, ein Patient entwickelte kavitatierende Leukenzephalopathie mit Todesfolge. Biochemische Analysen bestätigten Complex-III-Mangel und Funktionsverlust durch Trunkierungsvarianten.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43251370",
+  "journal": "Therapie",
+  "year": "2026",
+  "author": "Locher C et al.",
+  "pubdate": "05.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.therap.2026.11.010",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Französische HAS-Methodik, direkt anwendbar auf deutsche Nutzenbewertungen und Zulassungsverfahren",
+  "title": "Beweis für Nutzen prädiktiver Marker: Duale Demonstration in Marker-positiven und -negativen Patienten erforderlich",
+  "sum": "Französisches Konsenspapier (Arbeitsgruppe Haute Autorité de Santé) zur methodologischen Validierung therapeutischer Zielmarker, entwickelt als Rahmen für klinische Bewertung und regulatorische Anforderungen.",
+  "result": "Kern: Medizinischer Nutzen erfordert duale Demonstration – klinischer Benefit in Marker-positiven (Mk+) und Ausschluss von Benefit in Marker-negativen (Mk−) Patienten. Interaktionsdesign (marker-stratifiziert) ist Goldstandard, aber ressourcenintensiv. Marker-Strategy-Trials sind pragmatischer, messen aber keine formale Interaktion. Hierarchische konfirmatorische Subgruppenanalysen zeigen oft Mk+ Benefit, versäumen aber Nachweis fehlenden Mk− Effekts. Targeted Design nur rechtfertigt bei starker Evidenz selektiver Zielaffinität.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43249969",
+  "journal": "Prz Menopauzalny",
+  "year": "2026",
+  "author": "Ruqaiyah R et al.",
+  "pubdate": "02.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.5114/pm.2026.167101",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Stratifizierungsprinzip übertragbar, aber indonesisches Versorgungssystem anderer Ressourcenlage als Deutschland",
+  "title": "Menopause-Stratifizierung nach Symptomclustern und Risikoprofilen senkt Hormontherapie-Nebenwirkungen um 62 %",
+  "sum": "Multizentrische Studie in 7 indonesischen Krankenhäusern (Mai 2023 – Oktober 2025), 500 Frauen (45–60 Jahre) mit moderate-schweren Symptomen, randomisiert zu präzisions-stratifizierter versus Standardbetreuung mit Symptomclustern und Kardiovaskulär-/Brustkrebs-/Osteoporoserisiko.",
+  "result": "Präzisions-stratifizierte Betreuung führte zu größerer MENQOL-Verbesserung (β = −0,47; p < 0,001). Verbesserung bei Vasomotorsymptomen (β = −0,44), psychologischer Belastung (β = −0,39) und Schlafstörungen (β = −0,36; alle p < 0,001). Risikostratifizierung reduzierte Hormontherapie-Nebenwirkungen um 62 % und erhöhte Adhärenz auf 91,2 %. Drei distinct Phänotypen mit unterschiedlichen Therapieantworten identifiziert.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43197252",
+  "journal": "Eur J Nucl Med Mol Imaging",
+  "year": "2026",
+  "author": "Singleton TA et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1007/s00259-026-08348-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Theranostik-Prinzipien deutschlandweit anwendbar, Fallbericht illustriert individualisierte Heilversuche",
+  "title": "GRPR-Theranostikum FTX-426: Erstes klinisches Ansprechen bei kastrations-resistentem Prostatakarzinom",
+  "sum": "Präklinische Evaluierung eines GRPR-gezielten Theranostikums mit chemisch matched 18F/177Lu-Paar plus Fallbericht einer Einzelpatienten-Behandlung (Individueller Heilversuch nach deutschem AMG §13(2b)) mit metastasiertem kastrations-resistentem Prostatakarzinom.",
+  "result": "Präklinisch: FTX-426 zeigte niedriges nanomolares GRPR-Affinität (IC50 7,1 nM, Kd 1,4 nM). [18F]FTX-426 Radiochemie >97 % Reinheit, Tumorbusaufnahme 15,8±2,0 %ID/g, unter Blockade 2,3±0,4 %ID/g. [177Lu]FTX-426 Tumorbusaufnahme 10,3±1,0 %ID/g (90 min), 5,4±1,9 (24 h), 1,9±0,3 (48 h). Klinisch: First-in-human [177Lu]FTX-426 (5,56 GBq) ohne unmittelbare Nebenwirkungen, Scintigraphie zeigte Läsionen-assoziierte Retention.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43252818",
   "journal": "Pharmacotherapy",
   "year": "2027",
