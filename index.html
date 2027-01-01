@@ -2427,68 +2427,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "31. Dez. 2026, 05:28 Uhr";
+const SNAP_DATE = "1. Jan. 2027, 05:02 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Front Pharmacol", year:"2026", pmid:"43255591",
-    author:"Dong Q et al.", pubdate:"15.12.2026",
-    added:"30.12.2026", doi:"10.3389/fphar.2026.1997566",
+    journal:"J Genet Couns", year:"2027", pmid:"43259242",
+    author:"Bauer SA et al.", pubdate:"Feb. 2027",
+    added:"30.12.2026", doi:"10.1002/jgc4.70354",
     pubtype:["Journal Article"], errata:[],
-    title:"FCGR3A rs396991 steuert Rituximab-Ansprechen bei membranöser Nephropathie",
-    sum:"Klinische Kohortenstudie mit 120 Patienten plus Monitoring-Kohort (n=18) zum Einfluss des funktionellen FCGR3A-Polymorphismus (V158/F158 Varianten) auf Rituximab-Aktivität und Therapieantwort.",
-    result:"F158-assoziierter Phänotyp (TT-Genotyp) zeigte erhöhte Wahrscheinlichkeit für Rituximab-Nonresponse. Bei GG-Patienten nach 6 Monaten höhere periphere NK-Zellzahlen, niedrigere B-Zellzahlen und niedrigere anti-PLA2R-Antikörper als bei GT/TT. In vitro zeigte sich niedrigere Rituximab-induzierte Caspase-3/7-Aktivierung in Zellen mit F158-exprimierenden NK-92 Zellen versus V158. Genotyp war mit Unterschieden in CD16a-abhängiger NK-Aktivität assoziiert.",
-    transfer:"Funktionelle Farmakogenetik zur Vorhersage monoklinaler Antikörper-Ansprechen, Prinzipien auf deutsches System übertragbar"
+    title:"61 % der unversicherten Amerikaner hätten Nutzen von genetischer Beratung – Arbeitsausfallzeitseien Hauptbarriere",
+    sum:"Pilotbefragung von 102 unversicherten Patienten einer Primärversorgungsklinik in North Carolina mit standardisiertem Screening-Tool zur Beratungsbedürftigkeit und Zugangshindernissen.",
+    result:"61 % der Befragten zeigten Bedarf für genetische Beratung (hauptsächlich wegen Diabetes oder Krebs). Häufigste Barriere: Arbeitsausfallzeit (47 %). 24 % berichteten keine Hürden. Teilnehmer empfahlen Termine außerhalb regulärer Geschäftszeiten; persönliche Besuche wurden leicht bevorzugt, trotz höherer Hürden.",
+    transfer:"USA, anderes Versicherungssystem; zeigt aber universales Problem: Beratungskapazität und Erreichbarkeit auch in Deutschland kritisch."
   },
   {
-    journal:"Mol Genet Metab", year:"2026", pmid:"43254002",
-    author:"Husain RA et al.", pubdate:"25.12.2026",
-    added:"29.12.2026", doi:"10.1016/j.ymgme.2026.110780",
+    journal:"Am J Med Genet A", year:"2026", pmid:"43261762",
+    author:"Ibrahim Bakhsh R et al.", pubdate:"31.12.2026",
+    added:"31.12.2026", doi:"10.1002/ajmg.a.70338",
     pubtype:["Journal Article"], errata:[],
-    title:"UQCRB-Mangel: Acht Patienten mit Gründermutation, metabolische Krisen behandelbar",
-    sum:"Fallserie von 10 Patienten mit UQCRB-Varianten (8 mit Gründermutation c.310G&gt;T) aus europäischen Zentren, charakterisiert durch Exom-/Genomsequenzierung und biochemische Analysen.",
-    result:"Acht Patienten trugen die homozygote Variante c.310G&gt;T (p.Glu104Ter), die als Gründermutation identifiziert wurde. Neonatale metabolische Dekomposition mit Laktatazidose und Hyperammonämie, später rezidivierende metabolische Krisen; diese sprachen auf symptomatische Therapie an. Neurologische Outcomes variierten, ein Patient entwickelte kavitatierende Leukenzephalopathie mit Todesfolge. Biochemische Analysen bestätigten Complex-III-Mangel und Funktionsverlust durch Trunkierungsvarianten.",
-    transfer:"Deutschsprachige Zentren beteiligt, vergleichbare klinische Strukturen für Seltene Erkrankungen"
+    title:"Pränataldiagnostik in Katar: 42 von 350 Feten mit bestätigter genetischer Diagnose",
+    sum:"Retrospektive Auswertung von 350 Schwangerschaften in einer pränataldiagnostischen Sprechstunde; invasive Diagnostik wurde 143 von 219 Frauen angeboten, genetische Diagnosen bestätigt in 42 Fällen (12,0%).",
+    result:"Von 350 Schwangerschaften erhielten 219 Frauen ein Diagnostik-Angebot, 143 (65,3%) ließen sich invasiv testen. Bestätigte genetische Diagnosen: 42 Feten (12,0% aller Fälle). Schwangerschaftsergebnisse: 225 Lebendgeburten (64,3%), 70 intrauterine Fruchttode/Totgeburten (20,0%), 32 Schwangerschaftsabbrüche (9,1%). Die integrierte pränataldiagnostische Beratung unterstützte Schwangerschaftsmanagement und Entscheidungsfindung.",
+    transfer:"Hohe Konsanguinität (59,7%) und diverse Ethnien wie in Migration nach Deutschland; reproduktiver Zugang zu Beratung zentral."
   },
   {
-    journal:"Therapie", year:"2026", pmid:"43251370",
-    author:"Locher C et al.", pubdate:"05.12.2026",
-    added:"28.12.2026", doi:"10.1016/j.therap.2026.11.010",
+    journal:"Rev Recent Clin Trials", year:"2026", pmid:"43261624",
+    author:"Wu H et al.", pubdate:"28.12.2026",
+    added:"31.12.2026", doi:"10.2174/0115748871537433261218132718",
     pubtype:["Journal Article"], errata:[],
-    title:"Beweis für Nutzen prädiktiver Marker: Duale Demonstration in Marker-positiven und -negativen Patienten erforderlich",
-    sum:"Französisches Konsenspapier (Arbeitsgruppe Haute Autorité de Santé) zur methodologischen Validierung therapeutischer Zielmarker, entwickelt als Rahmen für klinische Bewertung und regulatorische Anforderungen.",
-    result:"Kern: Medizinischer Nutzen erfordert duale Demonstration – klinischer Benefit in Marker-positiven (Mk+) und Ausschluss von Benefit in Marker-negativen (Mk−) Patienten. Interaktionsdesign (marker-stratifiziert) ist Goldstandard, aber ressourcenintensiv. Marker-Strategy-Trials sind pragmatischer, messen aber keine formale Interaktion. Hierarchische konfirmatorische Subgruppenanalysen zeigen oft Mk+ Benefit, versäumen aber Nachweis fehlenden Mk− Effekts. Targeted Design nur rechtfertigt bei starker Evidenz selektiver Zielaffinität.",
-    transfer:"Französische HAS-Methodik, direkt anwendbar auf deutsche Nutzenbewertungen und Zulassungsverfahren"
+    title:"Genetisches Screening bei Autismus: Diagnostische Ausbeute 15–25 %, aber Unterstützung bei Therapie und Familienplanung",
+    sum:"Konzeptanalytische Literatursynthese von 132 Studien zu genetischer Testung bei Autismus-Spektrum-Störung (ASD): Definition, Durchführungsmerkmale, Konsequenzen und ethische Fragen.",
+    result:"Genetische Testung identifiziert in 15–25 % eine zugrunde liegende genetische Ursache bei ASD. Empfohlene Verfahren: chromosomale Mikroarray, Sequenzierung (Exom/Panel), targeted molecular testing. Konsequenzen: medizinisches Management, personalisierte Versorgung, Familienplanung. Hauptbarrieren: unzureichendes Wissen der Anbieter, mangelhafte Patientenedukation, Disparitäten beim Zugang zu genetischen Fachleuten. Multiple Fachgesellschaften empfehlen genetische Testung für alle ASD-Diagnosen.",
+    transfer:"Deutschland: Genetische Beratung verpflichtend (GenDG), aber kapazitätsbegrenzt; Test-Unternutzung durch Wissensgaps."
   },
   {
-    journal:"Prz Menopauzalny", year:"2026", pmid:"43249969",
-    author:"Ruqaiyah R et al.", pubdate:"02.12.2026",
-    added:"28.12.2026", doi:"10.5114/pm.2026.167101",
+    journal:"Front Pediatr", year:"2026", pmid:"43260395",
+    author:"Xu Y et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fped.2026.2041808",
     pubtype:["Journal Article"], errata:[],
-    title:"Menopause-Stratifizierung nach Symptomclustern und Risikoprofilen senkt Hormontherapie-Nebenwirkungen um 62 %",
-    sum:"Multizentrische Studie in 7 indonesischen Krankenhäusern (Mai 2023 – Oktober 2025), 500 Frauen (45–60 Jahre) mit moderate-schweren Symptomen, randomisiert zu präzisions-stratifizierter versus Standardbetreuung mit Symptomclustern und Kardiovaskulär-/Brustkrebs-/Osteoporoserisiko.",
-    result:"Präzisions-stratifizierte Betreuung führte zu größerer MENQOL-Verbesserung (β = −0,47; p &lt; 0,001). Verbesserung bei Vasomotorsymptomen (β = −0,44), psychologischer Belastung (β = −0,39) und Schlafstörungen (β = −0,36; alle p &lt; 0,001). Risikostratifizierung reduzierte Hormontherapie-Nebenwirkungen um 62 % und erhöhte Adhärenz auf 91,2 %. Drei distinct Phänotypen mit unterschiedlichen Therapieantworten identifiziert.",
-    transfer:"Stratifizierungsprinzip übertragbar, aber indonesisches Versorgungssystem anderer Ressourcenlage als Deutschland"
+    title:"TBX2-Varianten bei angeborenen Herzfehlern: 3 von 210 Fällen (1,43 %), Loss-of-Function in vitro bestätigt",
+    sum:"Sanger-Sequenzierung von TBX2-Kodiersequenzen bei 210 Kindern mit sporadischen angeborenen Herzfehlern; funktionale Charakterisierung mit Dual-Luciferase-Reporterassays.",
+    result:"3 heterozygote seltene Missense-Varianten identifiziert (1,43 %, 3/210): c.1243G&gt;C (p.Gly415Arg), c.1606G&gt;C (p.Gly536Arg), c.1660C&gt;T (p.Leu554Phe) – alle ultra-selten in gnomAD (&lt;0,05 %), vorher nicht in angeborenen Herzfehlern gemeldet. Alle drei zeigten hochkonservierte Positionen in der C-terminalen Regulatory-Region. Dual-Luciferase-Tests: signifikante Reduktion der Transaktivierungsaktivität (p&lt;0,001) für alle Mutanten – Loss-of-Function-Effekt.",
+    transfer:"Grundlagen seltener genetischer Varianten bei angeborenen Herzfehlern; relevanter für genetische Beratung und Prognose."
   },
   {
-    journal:"Eur J Nucl Med Mol Imaging", year:"2026", pmid:"43197252",
-    author:"Singleton TA et al.", pubdate:"16.12.2026",
-    added:"16.12.2026", doi:"10.1007/s00259-026-08348-6",
+    journal:"Front Endocrinol (Lausanne)", year:"2026", pmid:"43260477",
+    author:"Huang L et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fendo.2026.1969552",
     pubtype:["Journal Article"], errata:[],
-    title:"GRPR-Theranostikum FTX-426: Erstes klinisches Ansprechen bei kastrations-resistentem Prostatakarzinom",
-    sum:"Präklinische Evaluierung eines GRPR-gezielten Theranostikums mit chemisch matched 18F/177Lu-Paar plus Fallbericht einer Einzelpatienten-Behandlung (Individueller Heilversuch nach deutschem AMG §13(2b)) mit metastasiertem kastrations-resistentem Prostatakarzinom.",
-    result:"Präklinisch: FTX-426 zeigte niedriges nanomolares GRPR-Affinität (IC50 7,1 nM, Kd 1,4 nM). [18F]FTX-426 Radiochemie &gt;97 % Reinheit, Tumorbusaufnahme 15,8±2,0 %ID/g, unter Blockade 2,3±0,4 %ID/g. [177Lu]FTX-426 Tumorbusaufnahme 10,3±1,0 %ID/g (90 min), 5,4±1,9 (24 h), 1,9±0,3 (48 h). Klinisch: First-in-human [177Lu]FTX-426 (5,56 GBq) ohne unmittelbare Nebenwirkungen, Scintigraphie zeigte Läsionen-assoziierte Retention.",
-    transfer:"Theranostik-Prinzipien deutschlandweit anwendbar, Fallbericht illustriert individualisierte Heilversuche"
+    title:"Präimplantationsdiagnostik bei älteren Frauen: PGT-A mit 82 % vergleichbarer kumulativer Lebendgeburtsrate, aber 46 % niedrigere klinische Schwangerschaftsrate",
+    sum:"Retrospektive Kohortenstudie: 2017–2024, 478 gefrorene Embryotransfers nach PGT-A (278 mit Aneuploidie-Screening); Frage, ob Ovarielles Ansprechen (DOR vs. normal) das Ergebnis modifiziert.",
+    result:"Nach stratifizierter inverser Wahrscheinlichkeitsgewichtung (IPW): PGT-A vs. konventionelle IVF/ICSI. Kumulativer Ergebnis auf Patientinnenbasis: vergleichbare kumulativer Lebendgeburtsrate (cLBR, adjustiert HR 0,82; 95 % CI 0,64–1,05; p=0,115), aber niedrigere kumulativer klinische Schwangerschaftsrate (cCPR: aHR 0,54; 95 % CI 0,43–0,67; p&lt;0,001). Pro Transfer: PGT-A mit höherem live birth rate (OR 3,31; 95 % CI 2,33–4,68; p&lt;0,001) und niedrigerem Fehlgeburtsrisiko (OR 0,25; 95 % CI 0,13–0,48; p&lt;0,001). Ovarielles Ansprechen modifizierte kumulative Ergebnisse nicht signifikant (p=0,679 für cLBR).",
+    transfer:"Reproduktionsmedizin mit Genetik; höherer Transfer-Erfolg durch Selektion, aber Wartezeiten auf Euploid-Embryonen kumulativ nicht nachteilsfrei."
   },
   {
-    journal:"Best Pract Res Clin Gastroenterol", year:"2026", pmid:"43241046",
-    author:"Mallet A et al.", pubdate:"17.05.2026",
-    added:"24.12.2026", doi:"10.1016/j.bpg.2026.102114",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Gallenwegskrebs: Präzisionsonkologie ersetzt Eins-für-alle-Therapie",
-    sum:"Systematische Übersicht zur Versorgung von Patienten mit fortgeschrittenem Gallenwegskrebs, die über die letzten zehn Jahre von unselektierten Chemotherapie-Protokollen zur molekular gesteuerten Präzisionsmedizin übergegangen ist.",
-    result:"Gemcitabin-Cisplatin bleibt Erstlinien-Standard. Checkpoint-Inhibitoren (Durvalumab, Pembrolizumab) verbessern Langzeitüberleben über alle Subtypen. Zielgerichtete Therapien wirken bei FGFR2-Fusionen, IDH1-Mutationen, HER2-Amplifikationen, BRAF V600E, NTRK-Fusionen und KRAS G12C. Routinemäßig wird NGS (DNA und RNA) empfohlen, um actionable Mutationen zu identifizieren.",
-    transfer:"Frankreich, Litauen – Versorgungsmodell für europäische Zentren übertragbar"
+    journal:"Pediatr Neurol", year:"2026", pmid:"43258220",
+    author:"Kara İS et al.", pubdate:"09.12.2026",
+    added:"30.12.2026", doi:"10.1016/j.pediatrneurol.2026.12.001",
+    pubtype:["Journal Article"], errata:[],
+    title:"Zerebrale Kreatinmangeldefekte: 9,1 % Diagnoseausbeute bei 44 Patienten, MR-Spektroskopie entscheidend",
+    sum:"Retrospektive Auswertung von 44 Kindern mit Verdacht auf zerebrale Kreatinmangeldefekte (CCDS), untersucht mit Biochemie, Neuroimaging, MR-Spektroskopie und genetischer Testung.",
+    result:"CCDS bestätigt in 4/44 Kindern (9,1 %), alle mit Guanidinoacetatmethyltransferase-Mangel und phenotypischer Uniformität (schwere Entwicklungsverzögerung, Sprachstörung, Anfälle). Proton-MR-Spektroskopie zeigte fehlende/reduzierte zerebrale Kreatinpeaks (überlegen zur Biochemie). Genetische Testung essentiell für Diagnose. Klinische Zeichen (Sprachstörung 90,9 %, Entwicklungsverzögerung 81,8 %) sind unspezifisch.",
+    transfer:"Seltene metabolische Störung; MR-Spektroskopie + genetische Analyse als diagnostischer Standard übertragbar."
+  },
+  {
+    journal:"medRxiv", year:"2026", pmid:"43259726",
+    author:"D'Gama AM et al.", pubdate:"08.12.2026",
+    added:"31.12.2026", doi:"10.64898/2026.12.05.26369739",
+    pubtype:["Journal Article", "Preprint"], errata:[],
+    title:"Schnelle Genomsequenzierung in unterversorgten NICUs: virtuelles Modell erreicht 71 % Penetration, 30,5 % diagnostische Ausbeute",
+    sum:"Implementierungsstudie in 9 safety-net-NICUs (&gt;40 % hispanisch/afroamerikanisch) ohne Routinezugang zu schneller Genomsequenzierung; virtuelle Vermittlung von Sequenzierung und genetischer Beratung durch Referenzzentrum.",
+    result:"225 von 315 berechtigten Neugeborenen (71,4 %) schlossen schnelle Genomsequenzierung ab (228 angemeldet, 226 sequenziert, 225 Ergebnis-Disclosure). Durchschnittliche Zeit Referral bis Disclosure: 23 Tage (IQR 17–30). Diagnostische Ausbeute: 30,5 % (69/226). Klinischer Nutzen nach Clinical Interpretive Report: 42,0 % (95/226) der Sequenzen, nach Arzt-Befragung: 46,1 % (89/193). Penetration unterschied sich nicht nach Rasse/Ethnizität oder Muttersprache; Equity bestätigt.",
+    transfer:"USA; virtuelles Modell übertragbar auf Länder ohne dezentralisierte genetische Expertise; aber Kapazität deutscher genetischer Beratung limitiert."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2513,7 +2523,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "31.12.2026";
+const NEWS_STAND = "01.01.2027";
 const NEWS = [
   {titel:"Erbliche Krebsrisiken und Liquid Biopsy: Med Uni Graz zur Männergesundheit", datum:"2026-11-03", url:"https://www.monitor-versorgungsforschung.de/news/erbliche-krebsrisiken-und-liquid-biopsy-med-uni-graz-zur-maennergesundheit/"},
   {titel:"Versorgung von Frauen mit Seltenen Erkrankungen: Chiesi-Fachdialog", datum:"2026-10-26", url:"https://www.monitor-versorgungsforschung.de/news/versorgung-von-frauen-mit-seltenen-erkrankungen-chiesi-fachdialog/"},

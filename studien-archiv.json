@@ -1,5 +1,132 @@
 [
  {
+  "pmid": "43261762",
+  "journal": "Am J Med Genet A",
+  "year": "2026",
+  "author": "Ibrahim Bakhsh R et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1002/ajmg.a.70338",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Hohe Konsanguinität (59,7%) und diverse Ethnien wie in Migration nach Deutschland; reproduktiver Zugang zu Beratung zentral.",
+  "title": "Pränataldiagnostik in Katar: 42 von 350 Feten mit bestätigter genetischer Diagnose",
+  "sum": "Retrospektive Auswertung von 350 Schwangerschaften in einer pränataldiagnostischen Sprechstunde; invasive Diagnostik wurde 143 von 219 Frauen angeboten, genetische Diagnosen bestätigt in 42 Fällen (12,0%).",
+  "result": "Von 350 Schwangerschaften erhielten 219 Frauen ein Diagnostik-Angebot, 143 (65,3%) ließen sich invasiv testen. Bestätigte genetische Diagnosen: 42 Feten (12,0% aller Fälle). Schwangerschaftsergebnisse: 225 Lebendgeburten (64,3%), 70 intrauterine Fruchttode/Totgeburten (20,0%), 32 Schwangerschaftsabbrüche (9,1%). Die integrierte pränataldiagnostische Beratung unterstützte Schwangerschaftsmanagement und Entscheidungsfindung.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43261624",
+  "journal": "Rev Recent Clin Trials",
+  "year": "2026",
+  "author": "Wu H et al.",
+  "pubdate": "28.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.2174/0115748871537433261218132718",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland: Genetische Beratung verpflichtend (GenDG), aber kapazitätsbegrenzt; Test-Unternutzung durch Wissensgaps.",
+  "title": "Genetisches Screening bei Autismus: Diagnostische Ausbeute 15–25 %, aber Unterstützung bei Therapie und Familienplanung",
+  "sum": "Konzeptanalytische Literatursynthese von 132 Studien zu genetischer Testung bei Autismus-Spektrum-Störung (ASD): Definition, Durchführungsmerkmale, Konsequenzen und ethische Fragen.",
+  "result": "Genetische Testung identifiziert in 15–25 % eine zugrunde liegende genetische Ursache bei ASD. Empfohlene Verfahren: chromosomale Mikroarray, Sequenzierung (Exom/Panel), targeted molecular testing. Konsequenzen: medizinisches Management, personalisierte Versorgung, Familienplanung. Hauptbarrieren: unzureichendes Wissen der Anbieter, mangelhafte Patientenedukation, Disparitäten beim Zugang zu genetischen Fachleuten. Multiple Fachgesellschaften empfehlen genetische Testung für alle ASD-Diagnosen.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260477",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Huang L et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fendo.2026.1969552",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Reproduktionsmedizin mit Genetik; höherer Transfer-Erfolg durch Selektion, aber Wartezeiten auf Euploid-Embryonen kumulativ nicht nachteilsfrei.",
+  "title": "Präimplantationsdiagnostik bei älteren Frauen: PGT-A mit 82 % vergleichbarer kumulativer Lebendgeburtsrate, aber 46 % niedrigere klinische Schwangerschaftsrate",
+  "sum": "Retrospektive Kohortenstudie: 2017–2024, 478 gefrorene Embryotransfers nach PGT-A (278 mit Aneuploidie-Screening); Frage, ob Ovarielles Ansprechen (DOR vs. normal) das Ergebnis modifiziert.",
+  "result": "Nach stratifizierter inverser Wahrscheinlichkeitsgewichtung (IPW): PGT-A vs. konventionelle IVF/ICSI. Kumulativer Ergebnis auf Patientinnenbasis: vergleichbare kumulativer Lebendgeburtsrate (cLBR, adjustiert HR 0,82; 95 % CI 0,64–1,05; p=0,115), aber niedrigere kumulativer klinische Schwangerschaftsrate (cCPR: aHR 0,54; 95 % CI 0,43–0,67; p<0,001). Pro Transfer: PGT-A mit höherem live birth rate (OR 3,31; 95 % CI 2,33–4,68; p<0,001) und niedrigerem Fehlgeburtsrisiko (OR 0,25; 95 % CI 0,13–0,48; p<0,001). Ovarielles Ansprechen modifizierte kumulative Ergebnisse nicht signifikant (p=0,679 für cLBR).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260395",
+  "journal": "Front Pediatr",
+  "year": "2026",
+  "author": "Xu Y et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fped.2026.2041808",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Grundlagen seltener genetischer Varianten bei angeborenen Herzfehlern; relevanter für genetische Beratung und Prognose.",
+  "title": "TBX2-Varianten bei angeborenen Herzfehlern: 3 von 210 Fällen (1,43 %), Loss-of-Function in vitro bestätigt",
+  "sum": "Sanger-Sequenzierung von TBX2-Kodiersequenzen bei 210 Kindern mit sporadischen angeborenen Herzfehlern; funktionale Charakterisierung mit Dual-Luciferase-Reporterassays.",
+  "result": "3 heterozygote seltene Missense-Varianten identifiziert (1,43 %, 3/210): c.1243G>C (p.Gly415Arg), c.1606G>C (p.Gly536Arg), c.1660C>T (p.Leu554Phe) – alle ultra-selten in gnomAD (<0,05 %), vorher nicht in angeborenen Herzfehlern gemeldet. Alle drei zeigten hochkonservierte Positionen in der C-terminalen Regulatory-Region. Dual-Luciferase-Tests: signifikante Reduktion der Transaktivierungsaktivität (p<0,001) für alle Mutanten – Loss-of-Function-Effekt.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43259726",
+  "journal": "medRxiv",
+  "year": "2026",
+  "author": "D'Gama AM et al.",
+  "pubdate": "08.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.64898/2026.12.05.26369739",
+  "pubtype": [
+   "Journal Article",
+   "Preprint"
+  ],
+  "errata": [],
+  "transfer": "USA; virtuelles Modell übertragbar auf Länder ohne dezentralisierte genetische Expertise; aber Kapazität deutscher genetischer Beratung limitiert.",
+  "title": "Schnelle Genomsequenzierung in unterversorgten NICUs: virtuelles Modell erreicht 71 % Penetration, 30,5 % diagnostische Ausbeute",
+  "sum": "Implementierungsstudie in 9 safety-net-NICUs (>40 % hispanisch/afroamerikanisch) ohne Routinezugang zu schneller Genomsequenzierung; virtuelle Vermittlung von Sequenzierung und genetischer Beratung durch Referenzzentrum.",
+  "result": "225 von 315 berechtigten Neugeborenen (71,4 %) schlossen schnelle Genomsequenzierung ab (228 angemeldet, 226 sequenziert, 225 Ergebnis-Disclosure). Durchschnittliche Zeit Referral bis Disclosure: 23 Tage (IQR 17–30). Diagnostische Ausbeute: 30,5 % (69/226). Klinischer Nutzen nach Clinical Interpretive Report: 42,0 % (95/226) der Sequenzen, nach Arzt-Befragung: 46,1 % (89/193). Penetration unterschied sich nicht nach Rasse/Ethnizität oder Muttersprache; Equity bestätigt.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43259242",
+  "journal": "J Genet Couns",
+  "year": "2027",
+  "author": "Bauer SA et al.",
+  "pubdate": "Feb. 2027",
+  "added": "30.12.2026",
+  "doi": "10.1002/jgc4.70354",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, anderes Versicherungssystem; zeigt aber universales Problem: Beratungskapazität und Erreichbarkeit auch in Deutschland kritisch.",
+  "title": "61 % der unversicherten Amerikaner hätten Nutzen von genetischer Beratung – Arbeitsausfallzeitseien Hauptbarriere",
+  "sum": "Pilotbefragung von 102 unversicherten Patienten einer Primärversorgungsklinik in North Carolina mit standardisiertem Screening-Tool zur Beratungsbedürftigkeit und Zugangshindernissen.",
+  "result": "61 % der Befragten zeigten Bedarf für genetische Beratung (hauptsächlich wegen Diabetes oder Krebs). Häufigste Barriere: Arbeitsausfallzeit (47 %). 24 % berichteten keine Hürden. Teilnehmer empfahlen Termine außerhalb regulärer Geschäftszeiten; persönliche Besuche wurden leicht bevorzugt, trotz höherer Hürden.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43258220",
+  "journal": "Pediatr Neurol",
+  "year": "2026",
+  "author": "Kara İS et al.",
+  "pubdate": "09.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1016/j.pediatrneurol.2026.12.001",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Seltene metabolische Störung; MR-Spektroskopie + genetische Analyse als diagnostischer Standard übertragbar.",
+  "title": "Zerebrale Kreatinmangeldefekte: 9,1 % Diagnoseausbeute bei 44 Patienten, MR-Spektroskopie entscheidend",
+  "sum": "Retrospektive Auswertung von 44 Kindern mit Verdacht auf zerebrale Kreatinmangeldefekte (CCDS), untersucht mit Biochemie, Neuroimaging, MR-Spektroskopie und genetischer Testung.",
+  "result": "CCDS bestätigt in 4/44 Kindern (9,1 %), alle mit Guanidinoacetatmethyltransferase-Mangel und phenotypischer Uniformität (schwere Entwicklungsverzögerung, Sprachstörung, Anfälle). Proton-MR-Spektroskopie zeigte fehlende/reduzierte zerebrale Kreatinpeaks (überlegen zur Biochemie). Genetische Testung essentiell für Diagnose. Klinische Zeichen (Sprachstörung 90,9 %, Entwicklungsverzögerung 81,8 %) sind unspezifisch.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43255591",
   "journal": "Front Pharmacol",
   "year": "2026",
