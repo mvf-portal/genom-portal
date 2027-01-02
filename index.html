@@ -2432,78 +2432,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "1. Jan. 2027, 05:02 Uhr";
+const SNAP_DATE = "2. Jan. 2027, 05:02 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Genet Couns", year:"2027", pmid:"43259242",
-    author:"Bauer SA et al.", pubdate:"Feb. 2027",
-    added:"30.12.2026", doi:"10.1002/jgc4.70354",
-    pubtype:["Journal Article"], errata:[],
-    title:"61 % der unversicherten Amerikaner hätten Nutzen von genetischer Beratung – Arbeitsausfallzeitseien Hauptbarriere",
-    sum:"Pilotbefragung von 102 unversicherten Patienten einer Primärversorgungsklinik in North Carolina mit standardisiertem Screening-Tool zur Beratungsbedürftigkeit und Zugangshindernissen.",
-    result:"61 % der Befragten zeigten Bedarf für genetische Beratung (hauptsächlich wegen Diabetes oder Krebs). Häufigste Barriere: Arbeitsausfallzeit (47 %). 24 % berichteten keine Hürden. Teilnehmer empfahlen Termine außerhalb regulärer Geschäftszeiten; persönliche Besuche wurden leicht bevorzugt, trotz höherer Hürden.",
-    transfer:"USA, anderes Versicherungssystem; zeigt aber universales Problem: Beratungskapazität und Erreichbarkeit auch in Deutschland kritisch."
+    journal:"Iran J Basic Med Sci", year:"2027", pmid:"43246135",
+    author:"Singh NSS et al.", pubdate:"2027",
+    added:"28.12.2026", doi:"10.22038/ijbms.2026.96883.20836",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"CRISPR-Cas9 für Retinoblastom: RB1-Genkorrektur und Therapieresistenzüberwindung",
+    sum:"Narrative Review zu CRISPR-Cas9-Anwendungen in Retinoblastom-Forschung und -therapie, Fokus auf RB1-gerichtete Genome Editing, Basis- und Prime Editing sowie funktionale Genomik.",
+    result:"RB1-Inaktivierung verursacht genomische Instabilität, fehlerhafte DNA-Reparatur und erhöhte Metastasierungspotenz. Cas9-Varianten ermöglichen gezielten RB1-Knockdown, Basis-Editing mit geringeren Off-Target-Effekten, transkriptionale Regulation über CRISPRi/CRISPRa. Patient-abgeleitete iPSC-Retinaorganoid-Modelle imitieren Tumorinitiierung; synthetische Letalität-Screening identifiziert Schwachstellen (Mitose-Regulatoren, DNA-Reparatur). Hindernis für Translation: Retinale Zielsteuerung, Sicherheit, Skalierbarkeit, ethische Fragen.",
+    transfer:"Grundlagen-Review; klinische Translation steht noch aus; Modellsysteme teilweise Zellen/Organoids."
   },
   {
-    journal:"Am J Med Genet A", year:"2026", pmid:"43261762",
-    author:"Ibrahim Bakhsh R et al.", pubdate:"31.12.2026",
-    added:"31.12.2026", doi:"10.1002/ajmg.a.70338",
+    journal:"Public Health Wkly Rep", year:"2026", pmid:"43263997",
+    author:"Bae BS et al.", pubdate:"31.12.2026",
+    added:"01.01.2027", doi:"10.56786/PHWR.2026.19.50.3",
     pubtype:["Journal Article"], errata:[],
-    title:"Pränataldiagnostik in Katar: 42 von 350 Feten mit bestätigter genetischer Diagnose",
-    sum:"Retrospektive Auswertung von 350 Schwangerschaften in einer pränataldiagnostischen Sprechstunde; invasive Diagnostik wurde 143 von 219 Frauen angeboten, genetische Diagnosen bestätigt in 42 Fällen (12,0%).",
-    result:"Von 350 Schwangerschaften erhielten 219 Frauen ein Diagnostik-Angebot, 143 (65,3%) ließen sich invasiv testen. Bestätigte genetische Diagnosen: 42 Feten (12,0% aller Fälle). Schwangerschaftsergebnisse: 225 Lebendgeburten (64,3%), 70 intrauterine Fruchttode/Totgeburten (20,0%), 32 Schwangerschaftsabbrüche (9,1%). Die integrierte pränataldiagnostische Beratung unterstützte Schwangerschaftsmanagement und Entscheidungsfindung.",
-    transfer:"Hohe Konsanguinität (59,7%) und diverse Ethnien wie in Migration nach Deutschland; reproduktiver Zugang zu Beratung zentral."
+    title:"Südkorea: Ganze-Genom-Sequenzierung für Seltene Erkrankungen verdoppelt Fallzahlen, Diagnose in 26 Tagen",
+    sum:"Nationale Programmevaluation zur WGS-basierten Diagnostik Seltener Erkrankungen in Südkorea: 810 verdachtsfallpatienten über 34 Krankenhäuser, Vergleich 2024 vs. 2025.",
+    result:"WGS-Diagnose 35,2% (285/810); gegenüber 2024 verdoppelt sich Fallzahl von 410 auf 810, Diagnoserate steigt 31,5% auf 35,2% (+3,7 Prozentpunkte). Mittlere Berichtsdauer 26,1 Tage (alle 35 Tage), von Baseline 28 Tagen. 74,0% Diagnosepatienten (211/285) zur Sozialversicherungs-Reduktion berechtigt; 14,4% (41) mit verfügbaren Behandlungen. Varianten-Reklassifikation durch Familientests bei 57 Patienten, 10 zusätzliche Diagnosen.",
+    transfer:"Großes asiatisches Krankenversicherungssystem; Modell für nationale Zentrumsvernetzung relevant."
   },
   {
-    journal:"Rev Recent Clin Trials", year:"2026", pmid:"43261624",
-    author:"Wu H et al.", pubdate:"28.12.2026",
-    added:"31.12.2026", doi:"10.2174/0115748871537433261218132718",
+    journal:"Eur J Cancer", year:"2026", pmid:"43262819",
+    author:"Kron A et al.", pubdate:"26.12.2026",
+    added:"31.12.2026", doi:"10.1016/j.ejca.2026.118272",
     pubtype:["Journal Article"], errata:[],
-    title:"Genetisches Screening bei Autismus: Diagnostische Ausbeute 15–25 %, aber Unterstützung bei Therapie und Familienplanung",
-    sum:"Konzeptanalytische Literatursynthese von 132 Studien zu genetischer Testung bei Autismus-Spektrum-Störung (ASD): Definition, Durchführungsmerkmale, Konsequenzen und ethische Fragen.",
-    result:"Genetische Testung identifiziert in 15–25 % eine zugrunde liegende genetische Ursache bei ASD. Empfohlene Verfahren: chromosomale Mikroarray, Sequenzierung (Exom/Panel), targeted molecular testing. Konsequenzen: medizinisches Management, personalisierte Versorgung, Familienplanung. Hauptbarrieren: unzureichendes Wissen der Anbieter, mangelhafte Patientenedukation, Disparitäten beim Zugang zu genetischen Fachleuten. Multiple Fachgesellschaften empfehlen genetische Testung für alle ASD-Diagnosen.",
-    transfer:"Deutschland: Genetische Beratung verpflichtend (GenDG), aber kapazitätsbegrenzt; Test-Unternutzung durch Wissensgaps."
+    title:"Netzwerk Genomische Medizin: 26% Überlebensvorteil bei Lungenkrebs durch strukturierte Präzisionsonkologie",
+    sum:"Matched-Cohort-Studie zu Langzeiteffekten eines deutschen Netzwerks für genomische Medizin in der Lungenkrebsversorgung: 666 NGM-Patienten versus 3330 matched-Kontrollen von 2014–2023.",
+    result:"Median-Gesamtüberleben NGM vs. Kontrollen: 1,02 vs. 0,65 Jahre (HR 0,74, 95%-KI 0,68–0,81; p&lt;0,001); 1-Jahres-OS 50,6% vs. 35,9%, 5-Jahres-OS 11,4% vs. 7,1%. Tyrosinkinasehemmer häufiger in NGM-Gruppe (5,9% vs. 3,5%, p=0,004); Median-OS unter TKI-Therapie 2,35 vs. 1,07 Jahre (p=0,008). Strukturierte Präzisionsonkologie führte zu substanziellem, persistentem Überlebensvorteil auf Populationsebene.",
+    transfer:"Deutsche Gesundheitsdaten (AOK-Versicherte), Cologne NGM; Zentrumsmodell übertragbar."
   },
   {
-    journal:"Front Pediatr", year:"2026", pmid:"43260395",
-    author:"Xu Y et al.", pubdate:"16.12.2026",
-    added:"31.12.2026", doi:"10.3389/fped.2026.2041808",
-    pubtype:["Journal Article"], errata:[],
-    title:"TBX2-Varianten bei angeborenen Herzfehlern: 3 von 210 Fällen (1,43 %), Loss-of-Function in vitro bestätigt",
-    sum:"Sanger-Sequenzierung von TBX2-Kodiersequenzen bei 210 Kindern mit sporadischen angeborenen Herzfehlern; funktionale Charakterisierung mit Dual-Luciferase-Reporterassays.",
-    result:"3 heterozygote seltene Missense-Varianten identifiziert (1,43 %, 3/210): c.1243G&gt;C (p.Gly415Arg), c.1606G&gt;C (p.Gly536Arg), c.1660C&gt;T (p.Leu554Phe) – alle ultra-selten in gnomAD (&lt;0,05 %), vorher nicht in angeborenen Herzfehlern gemeldet. Alle drei zeigten hochkonservierte Positionen in der C-terminalen Regulatory-Region. Dual-Luciferase-Tests: signifikante Reduktion der Transaktivierungsaktivität (p&lt;0,001) für alle Mutanten – Loss-of-Function-Effekt.",
-    transfer:"Grundlagen seltener genetischer Varianten bei angeborenen Herzfehlern; relevanter für genetische Beratung und Prognose."
+    journal:"Genet Med Open", year:"2026", pmid:"43265036",
+    author:"Hsue E et al.", pubdate:"12.11.2026",
+    added:"01.01.2027", doi:"10.1016/j.gimo.2026.104521",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Genetische Testung in unterrepräsentierten Bevölkerungen: Scoping Review zu subjektivem Nutzen",
+    sum:"Systematischer Scoping Review zu persönlichem Nutzen genetischer Testung in unterrepräsentierten Populationen: 81 Studien (2015–2026) zu Asiaten, Schwarzen, Hispanoamerikanern, Indigenen und Nahostlern in Onkologie, klinischer Genetik und Pränatales.",
+    result:"13 Elemente über 5 Nutzensdomänen identifiziert. Wissenszuwachs (Erkrankung) in 65,5% Hispanier-Studien; Coping/mentale Vorbereitung in 63,2% Asiaten-, 58,6% Hispanoamerikaner-, 62,5% Nahostler-Studien; soziale Unterstützung in 50,0% Nahostler-Studien berichtet. Zeigt kulturelle Unterschiede in Utility-Elementen; 8 von 13 in 25–47% Studien, 2 unter 20% Studien vorkommend.",
+    transfer:"Internationale Multikultur-Perspektive; für Deutschland relevant bei Diversifizierung der Genetik-Forschung."
   },
   {
-    journal:"Front Endocrinol (Lausanne)", year:"2026", pmid:"43260477",
-    author:"Huang L et al.", pubdate:"16.12.2026",
-    added:"31.12.2026", doi:"10.3389/fendo.2026.1969552",
-    pubtype:["Journal Article"], errata:[],
-    title:"Präimplantationsdiagnostik bei älteren Frauen: PGT-A mit 82 % vergleichbarer kumulativer Lebendgeburtsrate, aber 46 % niedrigere klinische Schwangerschaftsrate",
-    sum:"Retrospektive Kohortenstudie: 2017–2024, 478 gefrorene Embryotransfers nach PGT-A (278 mit Aneuploidie-Screening); Frage, ob Ovarielles Ansprechen (DOR vs. normal) das Ergebnis modifiziert.",
-    result:"Nach stratifizierter inverser Wahrscheinlichkeitsgewichtung (IPW): PGT-A vs. konventionelle IVF/ICSI. Kumulativer Ergebnis auf Patientinnenbasis: vergleichbare kumulativer Lebendgeburtsrate (cLBR, adjustiert HR 0,82; 95 % CI 0,64–1,05; p=0,115), aber niedrigere kumulativer klinische Schwangerschaftsrate (cCPR: aHR 0,54; 95 % CI 0,43–0,67; p&lt;0,001). Pro Transfer: PGT-A mit höherem live birth rate (OR 3,31; 95 % CI 2,33–4,68; p&lt;0,001) und niedrigerem Fehlgeburtsrisiko (OR 0,25; 95 % CI 0,13–0,48; p&lt;0,001). Ovarielles Ansprechen modifizierte kumulative Ergebnisse nicht signifikant (p=0,679 für cLBR).",
-    transfer:"Reproduktionsmedizin mit Genetik; höherer Transfer-Erfolg durch Selektion, aber Wartezeiten auf Euploid-Embryonen kumulativ nicht nachteilsfrei."
+    journal:"Zhonghua Xue Ye Xue Za Zhi", year:"2026", pmid:"43255028",
+    author:"Wang C et al.", pubdate:"14.10.2026",
+    added:"30.12.2026", doi:"10.3760/cma.j.cn121090-20260604-00278",
+    pubtype:["English Abstract", "Journal Article"], errata:[],
+    title:"China: Zell- und Gentherapie-Politiken von 2003–2025 zu 85% Umwelt-, 13% Angebots-, 2% Nachfrage-Instrumenten",
+    sum:"Inhaltsanalyse von 61 nationalen chinesischen CGT-Politiktexten (2003–2025) mit drei-dimensionalem Rahmen: Politikinstrumente, Interessensgruppen, Politikziele.",
+    result:"910 Policy-Kodierungsreferenzen: 85,49% (778) Umweltinstrumente (Regulierung), 12,75% (116) Angebotsseite (F&amp;E-Förderung), 1,76% (16) Nachfrageseite (Erstattung). Nach Interessensgruppen: Herstellerbetriebe 31,43%, F&amp;E-Institute 23,45%, Regierungsstellen 18,08%. Nach Zielen: Standardisierung klinischer Anwendung 37,23%, Optimierung Regulatorisches System 29,24%. Hämatologie-spezifische CGT-Politiken (6) vs. allgemeine (55): erstere haben weniger Stakeholder (5 vs. 7), aber höherer Nachfrageanteil [7,00% vs. 1,56%] und Patientenrechtsschutz [30,00% vs. 16,18%].",
+    transfer:"China, national; internationale Perspektive auf Politikgestaltung für Gentechnik; begrenzte deutsche Übertragbarkeit, aber Modell relevant."
   },
   {
-    journal:"Pediatr Neurol", year:"2026", pmid:"43258220",
-    author:"Kara İS et al.", pubdate:"09.12.2026",
-    added:"30.12.2026", doi:"10.1016/j.pediatrneurol.2026.12.001",
+    journal:"Kidney Med", year:"2026", pmid:"43264858",
+    author:"Gacki-Smith J et al.", pubdate:"13.10.2026",
+    added:"01.01.2027", doi:"10.1016/j.xkme.2026.101578",
     pubtype:["Journal Article"], errata:[],
-    title:"Zerebrale Kreatinmangeldefekte: 9,1 % Diagnoseausbeute bei 44 Patienten, MR-Spektroskopie entscheidend",
-    sum:"Retrospektive Auswertung von 44 Kindern mit Verdacht auf zerebrale Kreatinmangeldefekte (CCDS), untersucht mit Biochemie, Neuroimaging, MR-Spektroskopie und genetischer Testung.",
-    result:"CCDS bestätigt in 4/44 Kindern (9,1 %), alle mit Guanidinoacetatmethyltransferase-Mangel und phenotypischer Uniformität (schwere Entwicklungsverzögerung, Sprachstörung, Anfälle). Proton-MR-Spektroskopie zeigte fehlende/reduzierte zerebrale Kreatinpeaks (überlegen zur Biochemie). Genetische Testung essentiell für Diagnose. Klinische Zeichen (Sprachstörung 90,9 %, Entwicklungsverzögerung 81,8 %) sind unspezifisch.",
-    transfer:"Seltene metabolische Störung; MR-Spektroskopie + genetische Analyse als diagnostischer Standard übertragbar."
-  },
-  {
-    journal:"medRxiv", year:"2026", pmid:"43259726",
-    author:"D'Gama AM et al.", pubdate:"08.12.2026",
-    added:"31.12.2026", doi:"10.64898/2026.12.05.26369739",
-    pubtype:["Journal Article", "Preprint"], errata:[],
-    title:"Schnelle Genomsequenzierung in unterversorgten NICUs: virtuelles Modell erreicht 71 % Penetration, 30,5 % diagnostische Ausbeute",
-    sum:"Implementierungsstudie in 9 safety-net-NICUs (&gt;40 % hispanisch/afroamerikanisch) ohne Routinezugang zu schneller Genomsequenzierung; virtuelle Vermittlung von Sequenzierung und genetischer Beratung durch Referenzzentrum.",
-    result:"225 von 315 berechtigten Neugeborenen (71,4 %) schlossen schnelle Genomsequenzierung ab (228 angemeldet, 226 sequenziert, 225 Ergebnis-Disclosure). Durchschnittliche Zeit Referral bis Disclosure: 23 Tage (IQR 17–30). Diagnostische Ausbeute: 30,5 % (69/226). Klinischer Nutzen nach Clinical Interpretive Report: 42,0 % (95/226) der Sequenzen, nach Arzt-Befragung: 46,1 % (89/193). Penetration unterschied sich nicht nach Rasse/Ethnizität oder Muttersprache; Equity bestätigt.",
-    transfer:"USA; virtuelles Modell übertragbar auf Länder ohne dezentralisierte genetische Expertise; aber Kapazität deutscher genetischer Beratung limitiert."
+    title:"APOL1-Genetik: Chatbot steigert informierte Zustimmung bei Nierenspendern, 75% nutzen Gia",
+    sum:"Interventionsarm einer nicht-randomisierten Studie zur Akzeptanz eines klinischen Chatbots (Gia) für informierte Entscheidung über APOL1-Genetiktests bei potenziellen lebenden Nierenspendern afrikanischer Abstammung.",
+    result:"Von 205 Spendern vollendeten 153 (74,63%) die Befragung; 115/153 (75,16%) berichten Chatbot-Nutzung. 47,83% (55/115) sagen, Gia beeinflusste Gedanken positiv durch mehr Information; 38,26% (44/115) berichten keine Beeinflussung. Hohe Mittelwerte für Akzeptabilität (4,04), Angemessenheit (4,15), Machbarkeit (4,27); System Usability Score 84,78; Vorbereitung auf Entscheidung 66,78. Von 88, die Gia abschlossen, 62,50% (55/88) unter 15 Min. Bearbeitungszeit. Chatbot ist in Spendendonor-Evaluation machbar; stützt Skalierung von APOL1-Tests.",
+    transfer:"USA, Transplantationszentren; Chatbot-Modell für Beratung bei genetischer Testung übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2528,7 +2518,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "01.01.2027";
+const NEWS_STAND = "02.01.2027";
 const NEWS = [
   {titel:"Erbliche Krebsrisiken und Liquid Biopsy: Med Uni Graz zur Männergesundheit", datum:"2026-11-03", url:"https://www.monitor-versorgungsforschung.de/news/erbliche-krebsrisiken-und-liquid-biopsy-med-uni-graz-zur-maennergesundheit/"},
   {titel:"Versorgung von Frauen mit Seltenen Erkrankungen: Chiesi-Fachdialog", datum:"2026-10-26", url:"https://www.monitor-versorgungsforschung.de/news/versorgung-von-frauen-mit-seltenen-erkrankungen-chiesi-fachdialog/"},

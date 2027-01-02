@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43265036",
+  "journal": "Genet Med Open",
+  "year": "2026",
+  "author": "Hsue E et al.",
+  "pubdate": "12.11.2026",
+  "added": "01.01.2027",
+  "doi": "10.1016/j.gimo.2026.104521",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Multikultur-Perspektive; für Deutschland relevant bei Diversifizierung der Genetik-Forschung.",
+  "title": "Genetische Testung in unterrepräsentierten Bevölkerungen: Scoping Review zu subjektivem Nutzen",
+  "sum": "Systematischer Scoping Review zu persönlichem Nutzen genetischer Testung in unterrepräsentierten Populationen: 81 Studien (2015–2026) zu Asiaten, Schwarzen, Hispanoamerikanern, Indigenen und Nahostlern in Onkologie, klinischer Genetik und Pränatales.",
+  "result": "13 Elemente über 5 Nutzensdomänen identifiziert. Wissenszuwachs (Erkrankung) in 65,5% Hispanier-Studien; Coping/mentale Vorbereitung in 63,2% Asiaten-, 58,6% Hispanoamerikaner-, 62,5% Nahostler-Studien; soziale Unterstützung in 50,0% Nahostler-Studien berichtet. Zeigt kulturelle Unterschiede in Utility-Elementen; 8 von 13 in 25–47% Studien, 2 unter 20% Studien vorkommend.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43264858",
+  "journal": "Kidney Med",
+  "year": "2026",
+  "author": "Gacki-Smith J et al.",
+  "pubdate": "13.10.2026",
+  "added": "01.01.2027",
+  "doi": "10.1016/j.xkme.2026.101578",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Transplantationszentren; Chatbot-Modell für Beratung bei genetischer Testung übertragbar.",
+  "title": "APOL1-Genetik: Chatbot steigert informierte Zustimmung bei Nierenspendern, 75% nutzen Gia",
+  "sum": "Interventionsarm einer nicht-randomisierten Studie zur Akzeptanz eines klinischen Chatbots (Gia) für informierte Entscheidung über APOL1-Genetiktests bei potenziellen lebenden Nierenspendern afrikanischer Abstammung.",
+  "result": "Von 205 Spendern vollendeten 153 (74,63%) die Befragung; 115/153 (75,16%) berichten Chatbot-Nutzung. 47,83% (55/115) sagen, Gia beeinflusste Gedanken positiv durch mehr Information; 38,26% (44/115) berichten keine Beeinflussung. Hohe Mittelwerte für Akzeptabilität (4,04), Angemessenheit (4,15), Machbarkeit (4,27); System Usability Score 84,78; Vorbereitung auf Entscheidung 66,78. Von 88, die Gia abschlossen, 62,50% (55/88) unter 15 Min. Bearbeitungszeit. Chatbot ist in Spendendonor-Evaluation machbar; stützt Skalierung von APOL1-Tests.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263997",
+  "journal": "Public Health Wkly Rep",
+  "year": "2026",
+  "author": "Bae BS et al.",
+  "pubdate": "31.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.56786/PHWR.2026.19.50.3",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großes asiatisches Krankenversicherungssystem; Modell für nationale Zentrumsvernetzung relevant.",
+  "title": "Südkorea: Ganze-Genom-Sequenzierung für Seltene Erkrankungen verdoppelt Fallzahlen, Diagnose in 26 Tagen",
+  "sum": "Nationale Programmevaluation zur WGS-basierten Diagnostik Seltener Erkrankungen in Südkorea: 810 verdachtsfallpatienten über 34 Krankenhäuser, Vergleich 2024 vs. 2025.",
+  "result": "WGS-Diagnose 35,2% (285/810); gegenüber 2024 verdoppelt sich Fallzahl von 410 auf 810, Diagnoserate steigt 31,5% auf 35,2% (+3,7 Prozentpunkte). Mittlere Berichtsdauer 26,1 Tage (alle 35 Tage), von Baseline 28 Tagen. 74,0% Diagnosepatienten (211/285) zur Sozialversicherungs-Reduktion berechtigt; 14,4% (41) mit verfügbaren Behandlungen. Varianten-Reklassifikation durch Familientests bei 57 Patienten, 10 zusätzliche Diagnosen.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43262819",
+  "journal": "Eur J Cancer",
+  "year": "2026",
+  "author": "Kron A et al.",
+  "pubdate": "26.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.ejca.2026.118272",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Gesundheitsdaten (AOK-Versicherte), Cologne NGM; Zentrumsmodell übertragbar.",
+  "title": "Netzwerk Genomische Medizin: 26% Überlebensvorteil bei Lungenkrebs durch strukturierte Präzisionsonkologie",
+  "sum": "Matched-Cohort-Studie zu Langzeiteffekten eines deutschen Netzwerks für genomische Medizin in der Lungenkrebsversorgung: 666 NGM-Patienten versus 3330 matched-Kontrollen von 2014–2023.",
+  "result": "Median-Gesamtüberleben NGM vs. Kontrollen: 1,02 vs. 0,65 Jahre (HR 0,74, 95%-KI 0,68–0,81; p<0,001); 1-Jahres-OS 50,6% vs. 35,9%, 5-Jahres-OS 11,4% vs. 7,1%. Tyrosinkinasehemmer häufiger in NGM-Gruppe (5,9% vs. 3,5%, p=0,004); Median-OS unter TKI-Therapie 2,35 vs. 1,07 Jahre (p=0,008). Strukturierte Präzisionsonkologie führte zu substanziellem, persistentem Überlebensvorteil auf Populationsebene.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43255028",
+  "journal": "Zhonghua Xue Ye Xue Za Zhi",
+  "year": "2026",
+  "author": "Wang C et al.",
+  "pubdate": "14.10.2026",
+  "added": "30.12.2026",
+  "doi": "10.3760/cma.j.cn121090-20260604-00278",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, national; internationale Perspektive auf Politikgestaltung für Gentechnik; begrenzte deutsche Übertragbarkeit, aber Modell relevant.",
+  "title": "China: Zell- und Gentherapie-Politiken von 2003–2025 zu 85% Umwelt-, 13% Angebots-, 2% Nachfrage-Instrumenten",
+  "sum": "Inhaltsanalyse von 61 nationalen chinesischen CGT-Politiktexten (2003–2025) mit drei-dimensionalem Rahmen: Politikinstrumente, Interessensgruppen, Politikziele.",
+  "result": "910 Policy-Kodierungsreferenzen: 85,49% (778) Umweltinstrumente (Regulierung), 12,75% (116) Angebotsseite (F&E-Förderung), 1,76% (16) Nachfrageseite (Erstattung). Nach Interessensgruppen: Herstellerbetriebe 31,43%, F&E-Institute 23,45%, Regierungsstellen 18,08%. Nach Zielen: Standardisierung klinischer Anwendung 37,23%, Optimierung Regulatorisches System 29,24%. Hämatologie-spezifische CGT-Politiken (6) vs. allgemeine (55): erstere haben weniger Stakeholder (5 vs. 7), aber höherer Nachfrageanteil [7,00% vs. 1,56%] und Patientenrechtsschutz [30,00% vs. 16,18%].",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43246135",
+  "journal": "Iran J Basic Med Sci",
+  "year": "2027",
+  "author": "Singh NSS et al.",
+  "pubdate": "2027",
+  "added": "28.12.2026",
+  "doi": "10.22038/ijbms.2026.96883.20836",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Grundlagen-Review; klinische Translation steht noch aus; Modellsysteme teilweise Zellen/Organoids.",
+  "title": "CRISPR-Cas9 für Retinoblastom: RB1-Genkorrektur und Therapieresistenzüberwindung",
+  "sum": "Narrative Review zu CRISPR-Cas9-Anwendungen in Retinoblastom-Forschung und -therapie, Fokus auf RB1-gerichtete Genome Editing, Basis- und Prime Editing sowie funktionale Genomik.",
+  "result": "RB1-Inaktivierung verursacht genomische Instabilität, fehlerhafte DNA-Reparatur und erhöhte Metastasierungspotenz. Cas9-Varianten ermöglichen gezielten RB1-Knockdown, Basis-Editing mit geringeren Off-Target-Effekten, transkriptionale Regulation über CRISPRi/CRISPRa. Patient-abgeleitete iPSC-Retinaorganoid-Modelle imitieren Tumorinitiierung; synthetische Letalität-Screening identifiziert Schwachstellen (Mitose-Regulatoren, DNA-Reparatur). Hindernis für Translation: Retinale Zielsteuerung, Sicherheit, Skalierbarkeit, ethische Fragen.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43261762",
   "journal": "Am J Med Genet A",
   "year": "2026",
